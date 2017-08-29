@@ -63,7 +63,7 @@ Config options are organized by namespaces.
     Enables / disables code completion popup when typing in a supported file type.
 
 - **editor.errors.slideOnFocus** (default: `true`)  
-    (?)
+    Enables / disables showing details when cursor is over an error.
 
 - **editor.formatting.formatOnSwitchToNormalMode** (default: `false`)  
     Perform language-specific "formatting" operation when returning to Normal mode
