@@ -12,7 +12,7 @@ module.exports = {
 ```
 
 ### `oni`
-- **oni.audio.bellUrl** (default: `None`)  
+- **oni.audio.bellUrl** (default: `null`)  
     Set a custom sound effect for the `bell` (`:help bell`). The value should be an _absolute path_ to a supported audio file, such as a WAV file.
 
 - **oni.useDefaultConfig** (default: `true`)  
@@ -24,12 +24,35 @@ module.exports = {
 - **oni.exclude** (default: `["**/node_modules/**"]`)  
     Glob pattern of files to exclude from Fuzzy Finder (Ctrl-P).
 
+- **oni.bookmarks** (default: `[]`)  
+    Array of files to show in fuzzy finder if Oni is launched via application icon (no working directory).
+
 - **oni.hideMenu** (default: `false`)  
     If true, hide menu bar.  When hidden, menu bar can still be displayed with `Alt`.
 
+- **oni.useExternalPopupMenu** (default: `true`)  
+    Sets the `popupmenu_external` option in Neovim.  This will override the default UI to show a consistent popupmenu, whether using Oni's completion mechanisms or VIM's.  
+    Use caution when changing the `menuopt` parameters if using a custom init.vim, as that may cause problematic behavior
+
+
 ### `editor`
 - **editor.clipboard.enabled** (default: `true`)  
-    Enables / disables system [clipboard integration](#clipboard-integration).
+    Enables / disables system [Clipboard Integration](#clipboard-integration).
+
+- **editor.quickInfo.enabled** (default: `true`)  
+    Enables / disables QuickInfo popup when hovering over known method or variable in a supported file type.
+
+- **editor.quickInfo.delay** (default: `500`)  
+    Delay (in ms) for showing QuickInfo when the cursor is on a term.
+
+- **editor.completions.enabled** (default: `true`)  
+    Enables / disables code completion popup when typing in a supported file type.
+
+- **editor.errors.slideOnFocus** (default: `true`)  
+    (?)
+
+- **editor.formatting.formatOnSwitchToNormalMode** (default: `false`)  
+    Perform language-specific "formatting" operation when returning to Normal mode
 
 - **editor.fontSize** (default: Windows `11px`, OSX `10px`, Linux `11px`)  
     Font size
@@ -40,14 +63,35 @@ module.exports = {
 - **editor.fontLigatures** (default: `true`)  
     If true, ligatures are enabled.
 
-- **editor.backgroundImageUrl** (default: `None`)  
+- **editor.backgroundImageUrl** (default: `null`)  
     Path to a custom background image
 
-- **editor.backgroundImageSize** (default: `None`)  
+- **editor.backgroundImageSize** (default: `initial`)  
     Specifies stretch factor for background image (`initial`, `cover`, `contain`)
+
+- **editor.backgroundOpacity** (default: `1.0`)  
+    Opacity of background image.
 
 - **editor.scrollBar.visible** (default: `true`)  
     Sets whether the buffer scrollbar is visible
+
+- **editor.quickOpen.execCommand** (default: `null`)  
+    If specified, executes a custom command to populate the fuzzy finder.  For example, `fzf` or `ls`.  Value should contain a placeholder `${search}` which will be replaced with user's input to fuzzy finder.
+
+- **editor.fullScreenOnStart** (default: `false`)  
+    If `true`, launch Oni in fullscreen mode by default.
+
+- **editor.cursorLine** (default: `true`)  
+    Enables / disables cursor line highlight.
+
+- **editor.cursorLineOpacity** (default: `0.1`)  
+    Defines opacity of cursor line highlight.
+
+- **editor.cursorColumn** (default: `false`)  
+    Enables / disables cursor column highlight.
+
+- **editor.cursorColumnOpacity** (default: `0.1`)
+    Defines opacity of cursor column highlight.
 
 - **environment.additionalPaths** (default: `[]` on Windows, `['/usr/bin', '/usr/local/bin']` on OSX and Linux)  
     Sets additional paths for binaries. This may be necessary to configure, if using plugins or a Language Server that is not in the default set of runtime paths. Note that depending on where you launch Oni, there may be a different set of runtime paths sent to it - you can always check by opening the developer tools and running `process.env.PATH` in the console.
