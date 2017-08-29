@@ -11,6 +11,13 @@ module.exports = {
 }
 ```
 
+Config options are organized by namespaces.
+- [`oni`](#oni)
+- [`editor`](#editor)
+- [`statusbar`](#statusbar)
+- [`tabs`](#tabs)
+- [`environment`](#environment)
+
 ### `oni`
 - **oni.audio.bellUrl** (default: `null`)  
     Set a custom sound effect for the `bell` (`:help bell`). The value should be an _absolute path_ to a supported audio file, such as a WAV file.
@@ -85,14 +92,31 @@ module.exports = {
     Enables / disables cursor line highlight.
 
 - **editor.cursorLineOpacity** (default: `0.1`)  
-    Defines opacity of cursor line highlight.
+    Defines opacity of cursor line highlight.  Only valid when `editor.cursorLine: true`.
 
 - **editor.cursorColumn** (default: `false`)  
     Enables / disables cursor column highlight.
 
 - **editor.cursorColumnOpacity** (default: `0.1`)
-    Defines opacity of cursor column highlight.
+    Defines opacity of cursor column highlight.  Only valid when `editor.cursorColumn: true`.
 
+### `statusbar`
+
+- **statusbar.enabled** (default: `true`)  
+    Enable / disable Oni's status bar to replace Neovim's.
+
+- **statusbar.fontSize** (default: Windows `11px`, OSX `11px`, Linux `11px`)  
+    Font size for Oni's status bar.  Only valid when `statusbar.enabled: true`.
+
+### `tabs`
+
+- **tabs.enabled** (default: `true`)  
+    Enables / disables display of Oni tabs.  Note that _tabs_ are different than _buffers_ in Neovim.
+
+- **tabs.showVimTabs** (default: `false`)  
+    Enables / disables display of Neovim tabs.
+
+### `environment`
 - **environment.additionalPaths** (default: `[]` on Windows, `['/usr/bin', '/usr/local/bin']` on OSX and Linux)  
     Sets additional paths for binaries. This may be necessary to configure, if using plugins or a Language Server that is not in the default set of runtime paths. Note that depending on where you launch Oni, there may be a different set of runtime paths sent to it - you can always check by opening the developer tools and running `process.env.PATH` in the console.
 
