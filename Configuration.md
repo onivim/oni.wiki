@@ -1,3 +1,12 @@
+- [Options](#Options)
+   - [`oni`](#oni)
+   - [`editor`](#editor)
+   - [`statusbar`](#statusbar)
+   - [`tabs`](#tabs)
+   - [`environment`](#environment)
+   - [Clipboard Integration](#clipboard-integration)
+- [init.vim](#initvim) support
+
 > ONI is configurable via a 'config.js' located in $HOME/.oni
 
 Here's an example config.js:
@@ -11,12 +20,10 @@ module.exports = {
 }
 ```
 
+## Options
+
 Config options are organized by namespaces.
-- [`oni`](#oni)
-- [`editor`](#editor)
-- [`statusbar`](#statusbar)
-- [`tabs`](#tabs)
-- [`environment`](#environment)
+
 
 ### `oni`
 - **oni.audio.bellUrl** (default: `null`)  
@@ -132,6 +139,6 @@ The behavior is as follows:
 
 If you have custom behavior or functionality bound to `<C-c>`, `<C-v>` (or `<M-c>`, `<M-v>` on OSX), you may wish to disable this behavior by setting `editor.clipboard.enabled` to `false`.
 
-### init.vim
+## init.vim
 
 In VimL, the `g:gui_oni` variable will be set to `1`, and can be validated with `if exists("g:gui_oni")` in VimL.
