@@ -35,8 +35,8 @@ In VimL, the `g:gui_oni` variable will be set to `1`, and can be validated with 
 Oni, by default, integrates with the system clipboard. This is controlled by the `editor.clipboard.enabled` option.
 
 The behavior is as follows:
-- All _yanks or deletes_ will be pushed to the system clipboard.
-- Pressing <C-c> on Windows/Linux (<M-c> on OSX) in _visual mode_ will copy the selected text to the system clipboard.
-- Pressing <C-v> on Windows/Linux (<M-v> on OSX) in _insert mode_ will paste the text from the system clipboard.
+- All `yanks` or `deletes` will be pushed to the system clipboard.
+- Pressing `<C-c>` on Windows/Linux (`<M-c>` on OSX) in _visual mode_ will copy the selected text to the system clipboard.
+- Pressing `<C-v>` on Windows/Linux (`<M-v>` on OSX) in _insert mode_ will paste the text from the system clipboard.
 
 If you have custom behavior or functionality bound to `<C-c>`, `<C-v>` (or `<M-c>`, `<M-v>` on OSX), you may wish to disable this behavior by setting `editor.clipboard.enabled` to `false`.
