@@ -1,13 +1,8 @@
+Oni does not require the use of a plugin-manager such as pathogen or vundle (although you may use one if you wish, and this will be necessary if you are sharing a configuration between Neovim and Oni).  Oni will attempt to load all plugins found in the `$HOME/.oni/plugins` directory.  
+
 - [Installing a Vim Plugin](#installing-a-vim-plugin)
 - [Installing an Oni Plugin](#installing-an-oni-plugin)
-- Recommended
-    - [C# Language Plugin](http://github.com/extr0py/oni-language-csharp)
-    - [TSLint Language Plugin](http://github.com/extr0py/oni-plugin-tslint)
 - [API](#api)
-
-Oni does not require the use of a plugin-manager such as pathogen or vundle (although you may use one if you wish, and this will be necessary if you are sharing a configuration between Neovim and Oni).
-
-Oni will, by default, load all plugins in the `$HOME/.oni/plugins` directory.
 
 ### Installing a Vim Plugin
 
@@ -29,6 +24,10 @@ Restart Oni, and execute `:colorscheme solarized8_light`, and enjoy your new the
 ### Installing an Oni Plugin
 
 Installing an Oni plugin is much the same as installing a Vim plugin. However, because they potentially have JavaScript extension code in addition to VimL, you often need to install NPM dependencies.
+
+Oni currently has the following plugins:
+- [C# Language Plugin](http://github.com/extr0py/oni-language-csharp)
+- [TSLint Language Plugin](http://github.com/extr0py/oni-plugin-tslint)
 
 > Prerequisite: Make sure the `npm` command is available. If not, install the [latest node](https://nodejs.org/en/download/)
 
