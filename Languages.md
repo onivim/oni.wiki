@@ -1,3 +1,5 @@
+Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/language-server-protocol) to provide common IDE functionality for any arbitrary programming language.  This enables features like code completion, go-to definition, and method signature help.
+
 - [JavaScript and TypeScript](#javascript-and-typescript)
 - [C#](#c)
 - [Go](#go)
