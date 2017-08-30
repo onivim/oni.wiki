@@ -104,7 +104,7 @@ Config options are organized by namespaces.
 - **editor.cursorColumn** (default: `false`)  
     Enables / disables cursor column highlight.
 
-- **editor.cursorColumnOpacity** (default: `0.1`)
+- **editor.cursorColumnOpacity** (default: `0.1`)  
     Defines opacity of cursor column highlight.  Only valid when `editor.cursorColumn: true`.
 
 ### `statusbar`
