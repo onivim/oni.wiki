@@ -172,9 +172,7 @@ The `bind` function binds a key to an action. This could take the following form
 
 - `oni.input.bind("<C-enter>", () => alert("hello world"))`
 
-You can also bind multiple keys, for example:
-
-> `oni.input.bind(["<down>", "<up>"], () => alert("don't use arrow keys!"))`
+> __TIP:__ You can also pass an array to bind multiple keys, for example: `oni.input.bind(["<down>", "<up>"], () => alert("don't use arrow keys!"))`
 
 #### Filtering
 
