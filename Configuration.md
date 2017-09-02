@@ -6,6 +6,8 @@
    - [`environment`](#environment)
    - [Clipboard Integration](#clipboard-integration)
 - [Keyboard Bindings](#keyboard-bindings)
+   - [bind](#bind)
+   - [unbind](#unbind)
 - [init.vim](#initvim) support
 
 > ONI is configurable via a 'config.js' located in $HOME/.oni
