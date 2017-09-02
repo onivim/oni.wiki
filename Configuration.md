@@ -16,9 +16,10 @@ const activate = (oni) => {
    // access the Oni plugin API here
    
    // for example, unbind the default `<c-p>` action:
-   // oni.input.unbind("<c-p>")
+   oni.input.unbind("<c-p>")
+
    // or bind a new action:
-   // oni.input.bind("<c-enter>", () => alert("Pressed control enter"));
+   oni.input.bind("<c-enter>", () => alert("Pressed control enter"));
 };
 
 module.exports = {
