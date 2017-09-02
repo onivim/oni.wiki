@@ -5,13 +5,25 @@
    - [`tabs`](#tabs)
    - [`environment`](#environment)
    - [Clipboard Integration](#clipboard-integration)
+- [Keyboard Bindings](#keyboard-bindings)
 - [init.vim](#initvim) support
 
 > ONI is configurable via a 'config.js' located in $HOME/.oni
 
 Here's an example config.js:
 ```
+const activate = (oni) => {
+   // access the Oni plugin API here
+   
+   // for example, unbind the default `<c-p>` action:
+   // oni.input.unbind("<c-p>")
+   // or bind a new action:
+   // oni.input.bind("<c-enter>", () => alert("Pressed control enter"));
+};
+
 module.exports = {
+    activate,
+    // change configuration values here:
     "oni.useDefaultConfig": true,
     "oni.loadInitVim": true,
     "editor.fontSize": "14px",
@@ -138,6 +150,56 @@ The behavior is as follows:
 - Pressing `<C-v>` on Windows/Linux (`<M-v>` on OSX) in _insert mode_ will paste the text from the system clipboard.
 
 If you have custom behavior or functionality bound to `<C-c>`, `<C-v>` (or `<M-c>`, `<M-v>` on OSX), you may wish to disable this behavior by setting `editor.clipboard.enabled` to `false`.
+
+## Keyboard Bindings
+
+Keyboard bindings are customizable via the `oni.input` API.
+
+> Make sure these are used in the `activate` method of your `config.js`!
+
+This API supports multiple methods:
+
+### `bind` - bind a key to an action
+
+The `bind` function binds a key to an action. This could take the following forms:
+
+#### Bind a key to a command
+
+> `oni.input.bind("<C-enter>", "quickOpen.show")`
+
+#### Bind a key to a function
+
+- `oni.input.bind("<C-enter>", () => alert("hello world"))`
+
+You can also bind multiple keys, for example:
+
+> `oni.input.bind(["<down>", "<up>"], () => alert("don't use arrow keys!"))`
+
+#### Filtering
+
+Often, you want a key binding to be available in certain modes, but not other modes. Vim handles this by exposing several variations of its `map` command (like `nmap`, `imap`, `vmap`, `noremap`, etc). 
+
+In Oni, you can pass an optional third argument as a _filter function_. If it returns `true`, the input binding is enabled. This is helpful, for example, to enable certain key bindings in certain modes.
+
+Here's an example of enabling a command only in normal mode:
+
+```
+const isNormalMode = () => editors.activeEditor.mode === "normal";
+const isVisualMode = () => editors.activeEditor.mode === "visual";
+
+oni.input.bind("<esc>", () => alert("Escape pressed in normal mode!"), isNormalMode);
+oni.input.bind("<esc>", () => alert("Escape pressed in visual mode!"), isVisualMode);
+```
+
+In this case, the `isNormalMode` and `isVisualMode` are filters - they return `true` when they are in normal or visual mode, respectively. This means the input bindings are only enabled in those specific cases, and pressing `Esc` in insert mode would have no effect.
+
+For more examples, and to see the set of default bindings, check out [KeyBindings.ts](https://github.com/extr0py/oni/tree/master/browser/src/Input/KeyBindings.ts).
+
+### `unbind` - unbind a key from an action
+
+`unbind` is useful for removing the default functionality. When your config is loaded, the default keybindings are applied, but you can opt-out in order to restore default functionality.
+
+For example, if I would prefer to use the [CtrlP](https://github.com/ctrlpvim/ctrlp.vim) plugin, you could [install that plugin], and then use `oni.input.unbind("<c-p>")` to prevent Oni from opening the bundled file opener. When there are no keybindings present, the input sequence is passed through to Neovim to handle.
 
 ## init.vim
 
