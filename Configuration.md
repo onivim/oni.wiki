@@ -162,7 +162,7 @@ Keyboard bindings are customizable via the `oni.input` API.
 
 This API supports multiple methods:
 
-### `bind` - bind a key to an action
+## Bind
 
 The `bind` function binds a key to an action. This could take the following forms:
 
@@ -196,7 +196,9 @@ In this case, the `isNormalMode` and `isVisualMode` are filters - they return `t
 
 For more examples, and to see the set of default bindings, check out [KeyBindings.ts](https://github.com/extr0py/oni/tree/master/browser/src/Input/KeyBindings.ts).
 
-### `unbind` - unbind a key from an action
+### Unbind
+
+`unbind` removes any keybindings present on a key.
 
 `unbind` is useful for removing the default functionality. When your config is loaded, the default keybindings are applied, but you can opt-out in order to restore default functionality.
 
