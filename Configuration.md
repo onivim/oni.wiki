@@ -202,7 +202,7 @@ For more examples, and to see the set of default bindings, check out [KeyBinding
 
 `unbind` is useful for removing the default functionality. When your config is loaded, the default keybindings are applied, but you can opt-out in order to restore default functionality.
 
-For example, if I would prefer to use the [CtrlP](https://github.com/ctrlpvim/ctrlp.vim) plugin, you could [install that plugin], and then use `oni.input.unbind("<c-p>")` to prevent Oni from opening the bundled file opener. When there are no keybindings present, the input sequence is passed through to Neovim to handle.
+For example, if I would prefer to use the [CtrlP](https://github.com/ctrlpvim/ctrlp.vim) plugin, you could [install that plugin](https://github.com/extr0py/oni/wiki/Plugins#installing-a-vim-plugin), and then use `oni.input.unbind("<c-p>")` to prevent Oni from opening the bundled file opener. When there are no keybindings present, the input sequence is passed through to Neovim to handle.
 
 ## init.vim
 
