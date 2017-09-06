@@ -1,3 +1,5 @@
+- [init.vim](#initvim) support
+- [config.js](#configjs) format
 - [Options](#Options)
    - [`oni`](#oni)
    - [`editor`](#editor)
@@ -6,9 +8,16 @@
    - [`environment`](#environment)
    - [Clipboard Integration](#clipboard-integration)
 - [Keyboard Bindings](#keyboard-bindings)
-   - [bind](#bind)
-   - [unbind](#unbind)
-- [init.vim](#initvim) support
+   - [Bind](#bind)
+   - [Unbind](#unbind)
+   - [Default Bindings](#default-bindings)
+
+
+## init.vim
+
+In VimL, the `g:gui_oni` variable will be set to `1`, and can be validated with `if exists("g:gui_oni")` in VimL.
+
+## config.js
 
 > ONI is configurable via a 'config.js' located in $HOME/.oni
 
@@ -162,7 +171,7 @@ Keyboard bindings are customizable via the `oni.input` API.
 
 This API supports multiple methods:
 
-## Bind
+### Bind
 
 The `bind` function binds a key to an action. This could take the following forms:
 
@@ -204,6 +213,34 @@ For more examples, and to see the set of default bindings, check out [KeyBinding
 
 For example, if I would prefer to use the [CtrlP](https://github.com/ctrlpvim/ctrlp.vim) plugin, you could [install that plugin](https://github.com/extr0py/oni/wiki/Plugins#installing-a-vim-plugin), and then use `oni.input.unbind("<c-p>")` to prevent Oni from opening the bundled file opener. When there are no keybindings present, the input sequence is passed through to Neovim to handle.
 
-## init.vim
+### Default Bindings
 
-In VimL, the `g:gui_oni` variable will be set to `1`, and can be validated with `if exists("g:gui_oni")` in VimL.
+Oni currently supports the following binding destinations:
+```
+commands.show
+completion.complete
+completion.next
+completion.previous
+editor.clipboard.paste
+editor.clipboard.yank
+language.formatter.formatDocument
+menu.close
+menu.next
+menu.previous
+oni.config.openConfigJs
+oni.config.openInitVim
+oni.debug.openDevTools
+oni.debug.reload
+oni.editor.findAllReferences
+oni.editor.gotoDefinition
+oni.editor.maximize
+oni.editor.showLogs
+oni.openFolder
+oni.process.cycleNext
+oni.process.cyclePrevious
+quickOpen.openFile
+quickOpen.openFileHorizontal
+quickOpen.openFileVertical
+quickOpen.show
+quickOpen.showBufferLines
+```
