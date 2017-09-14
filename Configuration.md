@@ -145,7 +145,9 @@ Config options are organized by namespaces.
     Enables / disables display of Oni tabs.  Note that _tabs_ are different than _buffers_ in Neovim.
 
 - **tabs.showVimTabs** (default: `false`)  
-    Enables / disables display of Neovim tabs.
+    Enables / disables display of Vim-style neovim tabs. If you use tabs as part of your Vim workflow, you'll likely want to set this to true. See #602 and #657 for discussion around
+
+> __NOTE:__ `tabs.showVimTabs` requires Neovim version `0.2.1` to function correctly.
 
 ### `environment`
 - **environment.additionalPaths** (default: `[]` on Windows, `['/usr/bin', '/usr/local/bin']` on OSX and Linux)  
