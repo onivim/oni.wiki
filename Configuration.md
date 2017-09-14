@@ -164,6 +164,7 @@ The behavior is as follows:
 If you have custom behavior or functionality bound to `<C-c>`, `<C-v>` (or `<M-c>`, `<M-v>` on OSX), you may wish to disable this behavior by setting `editor.clipboard.enabled` to `false`.
 
 ## Keyboard Bindings
+> __NOTE:__ Requires Oni 0.2.9+
 
 Keyboard bindings are customizable via the `oni.input` API.
 
