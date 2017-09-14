@@ -1,6 +1,7 @@
 - [Debug build](#debug-build)
 - [Production build](#production-build)
 - [Hot-reload build](#hot-reload-build)
+- [Open DevTools](#open-devtools)
 
 ## Debug build
 
@@ -46,3 +47,13 @@ Then, the flow is to make the code changes in the "coding" instance, and see the
 
 Here's an example of using hot-reloading to edit the cursor (albeit in not very useful ways) in real time:
 ![cursor-hot-reload](http://i.imgur.com/pabtP0H.gif)
+
+### Open DevTools
+
+You can open up Chrome's developer tools at any time using the following steps:
+- `Control+Shift+P` - open command palette
+- Select `Open DevTools`
+
+![debug tools](https://user-images.githubusercontent.com/13532591/30431261-e30a42cc-9912-11e7-866b-40c88bf6503b.gif)
+
+Chrome's developer tools are great for profiling and debugging - you can read more [here](https://developer.chrome.com/devtools)
