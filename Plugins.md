@@ -1,6 +1,7 @@
 Oni does not require the use of a plugin-manager such as pathogen or vundle (although you may use one if you wish, and this will be necessary if you are sharing a configuration between Neovim and Oni).  Oni will attempt to load all plugins found in the `$HOME/.oni/plugins` directory.  
 
 - [Installing a Vim Plugin](#installing-a-vim-plugin)
+  - [Included Vim Plugins](#included-vim-plugins)
 - [Installing an Oni Plugin](#installing-an-oni-plugin)
 - [API](#api)
 
@@ -20,6 +21,20 @@ To install a Vim plugin, you just need to create a directory inside `$HOME/.oni/
 This will clone the `vim-solarized8` plugin and create an `~/.oni/plugins/vim-solarized8` folder.
 
 Restart Oni, and execute `:colorscheme solarized8_light`, and enjoy your new theme!
+
+#### Included Vim Plugins
+
+Several plugins are included by default with Oni:
+
+These are:
+- [targets.vim](https://github.com/wellle/targets.vim)
+- [typescript-vim](https://github.com/leafgarland/typescript-vim)
+- [vim-commentary](https://github.com/tpope/vim-commentary)
+- [vim-unimpaired](https://github.com/tpope/vim-unimpaired)
+
+As well as some color-schemes:
+- [vim-monokai](https://github.com/sickill/vim-monokai)
+- [onedark.vim](https://github.com/joshdick/onedark.vim)
 
 ### Installing an Oni Plugin
 
