@@ -2,8 +2,10 @@
 
 #### Why isn't my init.vim loaded?
 
-> _TL;DR_ - Set the `oni.useDefaultConfig` configuration value to _false_
+> _TL;DR_ - Set the `oni.loadInitVim` flag to `true`. 
 
-By default, Oni has an opinionated, prescribed set of plugins, in order to facilitate a predictable out-of-box experience that highlights the additional UI integration points. However, this will likely have conflicts with a Vim/Neovim veteran's finely-honed configuration.
+Oni does not load your `init.vim` by default; this is to minimize conflicts with the default configuration. However, you can opt-in to loading your `init.vim` by setting the `oni.loadInitVim` configuration value to `true`.
 
-To avoid loading the Oni defaults, and instead use your `init.vim`, set `oni.useDefaultConfig` to false in `$HOME/.oni/config.js`.  See [Configuration](https://github.com/bryphe/oni/wiki/Configuration) for more details on configuring Oni.
+If you find that Oni's defaults conflict with yours, you can also set another configuration value - `oni.useDefaultConfig` to `false`. This will prevent loading Oni's default set of plugins and settings, in order to minimize conflicts with your configuration.
+
+See [Configuration](https://github.com/bryphe/oni/wiki/Configuration) for more details on configuring Oni.
