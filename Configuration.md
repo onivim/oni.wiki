@@ -101,8 +101,8 @@ Config options are organized by namespaces.
 - **editor.fontLigatures** (default: `true`)  
     If true, ligatures are enabled.
 
-- **editor.linePadding** (default: 2)
-   Padding between lines, in pixels.
+- **editor.linePadding** (default: `2`)  
+    Padding between lines, in pixels.
 
 - **editor.backgroundImageUrl** (default: `null`)  
     Path to a custom background image
