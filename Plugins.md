@@ -25,8 +25,6 @@ Restart Oni, and execute `:colorscheme solarized8_light`, and enjoy your new the
 #### Included Vim Plugins
 
 Several plugins are included by default with Oni:
-
-These are:
 - [targets.vim](https://github.com/wellle/targets.vim)
 - [typescript-vim](https://github.com/leafgarland/typescript-vim)
 - [vim-commentary](https://github.com/tpope/vim-commentary)
