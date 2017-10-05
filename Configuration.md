@@ -245,6 +245,7 @@ oni.openFolder
 oni.process.cycleNext
 oni.process.cyclePrevious
 quickOpen.openFile
+quickOpen.openFileNewTab
 quickOpen.openFileHorizontal
 quickOpen.openFileVertical
 quickOpen.show
