@@ -1,7 +1,41 @@
+- [Setup](#setup)
+   - [Install Dependencies](#install-dependencies)
+   - [First Build](#first-build)
 - [Debug build](#debug-build)
 - [Production build](#production-build)
 - [Hot-reload build](#hot-reload-build)
 - [Open DevTools](#open-devtools)
+
+## Setup
+
+### Install Dependencies
+
+#### All Platforms
+- Install the latest [Node](https://nodejs.org/en/) if you don't have it already
+
+#### Windows
+- Run `npm install --global --production windows-build-tools` from an elevated PowerShell or CMD.exe (run as Administrator)
+
+### Linux
+- `python` (`v2.7` is required)
+- `make`
+- `sudo apt install libxkbfile-dev` (this is required for building the `keyboard-layout` module)
+
+#### OS X
+- `python` (`v2.7` is required)
+- [XCode](https://developer.apple.com/xcode/download/)
+   - You also need to install the Command Line Tools via Xcode. You can find this under the menu Xcode -> Preferences -> Downloads
+   - This step will install gcc and the related toolchain containing make
+- `sudo apt install libxkbfile-dev` (this is required for building the `keyboard-layout` module)
+
+### First build
+- Clone the repository: `git clone https://github.com/bryphe/oni.git`
+- `cd oni` to navigate to the root folder
+- `npm install` to install NPM dependencies
+- `npm run build` to build the project
+- `npm link` to register the `oni` command in the shell, against the local build.
+
+Test it out by running `oni` at the command line.
 
 ## Debug build
 
@@ -23,15 +57,15 @@ A production build removes sourcemaps and applies minification, so it's worth te
 
 ## Hot-reload build
 
-The optimal way to debug ONI is to use:
+The optimal way to debug Oni is to use:
 
 ```
 npm run start
 ```
 
-This enables hot-reload of CSS styles, React components, and will automatically reload ONI when other javascript has changed. Also, the hot-reload webpack config has source maps enabled.
+This enables hot-reload of CSS styles, React components, and will automatically reload Oni when other javascript has changed. Also, the hot-reload webpack config has source maps enabled.
 
-If you use the hot-reload build of ONI to make changes - you'll end up reloading your editor every time you make a javascript change. For that reason, I recommend keeping two instances open - one for development and one to see the changes.
+If you use the hot-reload build of Oni to make changes - you'll end up reloading your editor every time you make a javascript change. For that reason, I recommend keeping two instances open - one for development and one to see the changes.
 
 ### Coding instance
 
