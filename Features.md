@@ -7,6 +7,8 @@
 
 ## Code Completion
 
+![completion-demo](http://i.imgur.com/exdasXs.gif)
+
 Code completion is a commonly requested add-on to Vim, and the most common solutions are to use a plugin like [YouCompleteMe](https://github.com/Valloric/YouCompleteMe), [deoplete](https://github.com/Shougo/deoplete.nvim), or [AutoComplPop](https://github.com/vim-scripts/AutoComplPop).
 
 These are all great plugins - but they all have the same fundamental issue that they are bounded by the limitations of the Vim terminal UI, and as such, can never be quite up-to-par with new editors that do not have such limitations. In addition, some require an involved installation process. The goal of code completion in ONI is to be able to break free of these restrictions, and provide the same richness that modern editors like Atom or VSCode provide for completion.
@@ -30,6 +32,8 @@ If a [language extension](#language-extensibility) is available for a language, 
 
 
 ## Fuzzy Finder
+
+![fuzzy-finder-demo](http://i.imgur.com/wYnvcT6.gif)
 
 Fuzzy Finder is a quick and easy way to switch between files. It's similar in goal to the Ctrl-P plugin, and the built-in functionality editors like VSCode and Atom provide.
 
@@ -69,6 +73,8 @@ Currently, the Command Palette includes items from:
 
 ## Quick Info
 
+![quick-info-demo](http://i.imgur.com/0vJ8KgU.gif)
+
 Quick Info gives a quick summary of an identifier when the cursor is held on it. JavaScript and TypeScript is supported out of the box.
 
 ### Entry point
@@ -82,6 +88,8 @@ Leave the cursor hovering over an identifier.
 
 
 ## Status Bar
+
+![status-bar-demo](http://i.imgur.com/2grzeN1.gif)
 
 Oni features a rich status bar, designed as a replacement for vim-powerline and vim-airline.
 
