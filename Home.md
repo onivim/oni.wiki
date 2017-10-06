@@ -9,4 +9,4 @@ Oni [Roadmap](Roadmap)
  - [Plugins](Plugins) - Additional plugins for Oni
 
 ### Contributing
- - [Debugging](Debugging) - How to debug Oni
+ - [Development](Development) - How to build & debug Oni
