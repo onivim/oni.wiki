@@ -64,10 +64,6 @@ _Supported Language features_
 | --- | --- | --- | --- | --- | --- |--- | --- |
 | __+__ | __+__ | - | - | __+__ | - | - | - |
 
-_Known Issues_
-
-- Windows support is blocked by this issue: [palantir/python-language-server#53](https://github.com/palantir/python-language-server/issues/53).
-
 ## Reason and OCaml
 
 _Configuration_
