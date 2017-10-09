@@ -8,14 +8,14 @@
    - [`environment`](#environment)
    - [Clipboard Integration](#clipboard-integration)
 - [API](#api)
-   - [input](#input)
-      - [bind](#bind)
-      - [unbind](#unbind)
-      - [Default Bindings](#default-bindings)
-   - [Recorder](#recorder)
-      - [takeScreenshot](#takeScreenshot)
-      - [startRecording](#startRecording)
-      - [stopRecording](#stopRecording]
+   - [`input`](#input)
+      - [`bind`](#bind)
+      - [`unbind`](#unbind)
+      - [`Default Bindings`](#default-bindings)
+   - [`recorder`](#recorder)
+      - [`takeScreenshot`](#takeScreenshot)
+      - [`startRecording`](#startRecording)
+      - [`stopRecording`](#stopRecording)
      
 ## init.vim
 
@@ -179,32 +179,30 @@ If you have custom behavior or functionality bound to `<C-c>`, `<C-v>` (or `<M-c
 
 ## API
 
-Oni provides an extensible javascript API that is accessible via the `activate` method in your `config.js`.
+Oni provides an extensible javascript API that is accessible via the `activate` method in your `config.js`. The same API surface area that is provided to Oni plugins is accessible via the `config.js` file. This means that it is easy to 'prototype' a plugin in your config, and then refactor it out into a reusable plugin later if necessary.
 
 ### Input
 > __NOTE:__ Requires Oni 0.2.9+
 
-Keyboard bindings are customizable via the `oni.input` API.
-
-> Make sure these are used in the `activate` method of your `config.js`!
+The `input` API is available via `oni.input`, and keyboarding bindings are customizable via this API.
 
 This API supports multiple methods:
 
-### Bind
+#### Bind
 
 The `bind` function binds a key to an action. This could take the following forms:
 
-#### Bind a key to a command
+##### Bind a key to a command
 
 > `oni.input.bind("<C-enter>", "quickOpen.show")`
 
-#### Bind a key to a function
+##### Bind a key to a function
 
 - `oni.input.bind("<C-enter>", () => alert("hello world"))`
 
 > __TIP:__ You can also pass an array to bind multiple keys, for example: `oni.input.bind(["<down>", "<up>"], () => alert("don't use arrow keys!"))`
 
-#### Filtering
+##### Filtering
 
 Often, you want a key binding to be available in certain modes, but not other modes. Vim handles this by exposing several variations of its `map` command (like `nmap`, `imap`, `vmap`, `noremap`, etc). 
 
@@ -224,7 +222,7 @@ In this case, the `isNormalMode` and `isVisualMode` are filters - they return `t
 
 For more examples, and to see the set of default bindings, check out [KeyBindings.ts](https://github.com/extr0py/oni/tree/master/browser/src/Input/KeyBindings.ts).
 
-### Unbind
+#### Unbind
 
 `unbind` removes any keybindings present on a key.
 
@@ -232,7 +230,7 @@ For more examples, and to see the set of default bindings, check out [KeyBinding
 
 For example, if I would prefer to use the [CtrlP](https://github.com/ctrlpvim/ctrlp.vim) plugin, you could [install that plugin](https://github.com/extr0py/oni/wiki/Plugins#installing-a-vim-plugin), and then use `oni.input.unbind("<c-p>")` to prevent Oni from opening the bundled file opener. When there are no keybindings present, the input sequence is passed through to Neovim to handle.
 
-### Default Bindings
+#### Default Bindings
 
 Oni currently supports the following binding destinations:
 ```
@@ -264,3 +262,8 @@ quickOpen.openFileVertical
 quickOpen.show
 quickOpen.showBufferLines
 ```
+
+### recorder
+
+The `recorder` API enables the taking a screenshot or recording a video. The output defaults to the temporary directory `os.tmpdir()`, but can be overridden via the `recorder.outputPath` option.
+
