@@ -13,7 +13,6 @@
 ##### Windows
 - [node](https://nodejs.org/en/) v7 or higher
 - Run `npm install --global --production windows-build-tools` from an elevated PowerShell or CMD.exe (run as Administrator)
-- `python` (`v2.7` is required)
 
 ##### Linux
 - [node](https://nodejs.org/en/) v7 or higher
