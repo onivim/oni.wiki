@@ -1,4 +1,4 @@
-- [Introduction]
+- [Introduction](#Introduction)
 - [`input`](#input)
   - [`bind`](#bind)
   - [`unbind`](#unbind)
