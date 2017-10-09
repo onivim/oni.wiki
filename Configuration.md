@@ -1,4 +1,3 @@
-- [init.vim](#initvim) support
 - [config.js](#configjs) format
 - [Options](#Options)
    - [`oni`](#oni)
@@ -7,10 +6,8 @@
    - [`tabs`](#tabs)
    - [`environment`](#environment)
    - [Clipboard Integration](#clipboard-integration)
-
-## init.vim
-
-In VimL, the `g:gui_oni` variable will be set to `1`, and can be validated with `if exists("g:gui_oni")` in VimL.
+- [Programmability](#Programmability)
+- [init.vim](#initvim) support
 
 ## config.js
 
@@ -156,7 +153,6 @@ Config options are organized by namespaces.
 - **environment.additionalPaths** (default: `[]` on Windows, `['/usr/bin', '/usr/local/bin']` on OSX and Linux)  
     Sets additional paths for binaries. This may be necessary to configure, if using plugins or a Language Server that is not in the default set of runtime paths. Note that depending on where you launch Oni, there may be a different set of runtime paths sent to it - you can always check by opening the developer tools and running `process.env.PATH` in the console.
 
-
 #### Clipboard Integration
 
 Oni, by default, integrates with the system clipboard. This is controlled by the `editor.clipboard.enabled` option.
@@ -168,5 +164,11 @@ The behavior is as follows:
 
 If you have custom behavior or functionality bound to `<C-c>`, `<C-v>` (or `<M-c>`, `<M-v>` on OSX), you may wish to disable this behavior by setting `editor.clipboard.enabled` to `false`.
 
+## Programmability
 
+Coming soon
+
+## init.vim
+
+In VimL, the `g:gui_oni` variable will be set to `1`, and can be validated with `if exists("g:gui_oni")` in VimL.
 
