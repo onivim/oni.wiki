@@ -7,12 +7,16 @@
    - [`tabs`](#tabs)
    - [`environment`](#environment)
    - [Clipboard Integration](#clipboard-integration)
-- [Keyboard Bindings](#keyboard-bindings)
-   - [Bind](#bind)
-   - [Unbind](#unbind)
-   - [Default Bindings](#default-bindings)
-
-
+- [API](#api)
+   - [input](#input)
+      - [bind](#bind)
+      - [unbind](#unbind)
+      - [Default Bindings](#default-bindings)
+   - [Recorder](#recorder)
+      - [takeScreenshot](#takeScreenshot)
+      - [startRecording](#startRecording)
+      - [stopRecording](#stopRecording]
+     
 ## init.vim
 
 In VimL, the `g:gui_oni` variable will be set to `1`, and can be validated with `if exists("g:gui_oni")` in VimL.
@@ -173,7 +177,11 @@ The behavior is as follows:
 
 If you have custom behavior or functionality bound to `<C-c>`, `<C-v>` (or `<M-c>`, `<M-v>` on OSX), you may wish to disable this behavior by setting `editor.clipboard.enabled` to `false`.
 
-## Keyboard Bindings
+## API
+
+Oni provides an extensible javascript API that is accessible via the `activate` method in your `config.js`.
+
+### Input
 > __NOTE:__ Requires Oni 0.2.9+
 
 Keyboard bindings are customizable via the `oni.input` API.
