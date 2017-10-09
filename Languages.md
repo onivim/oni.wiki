@@ -1,7 +1,7 @@
 Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/language-server-protocol) to provide common IDE functionality for any arbitrary programming language.  This enables features like code completion, go-to definition, and method signature help.
 
 - [JavaScript and TypeScript](#javascript-and-typescript)
-- [C/C++](#c-cpp)
+- [C/C++](#cc)
 - [C#](#c)
 - [Go](#go)
 - [Python](#python)
@@ -13,7 +13,7 @@ _Configuration_
 
 JavaScript and TypeScript support is enabled out-of-the-box using the [TypeScript Standalone Server](https://github.com/Microsoft/TypeScript/wiki/Standalone-Server-(tsserver)). No setup and configuration is necessary, however, you will get better results if you use a `tsconfig.json` or a `jsconfig.json` to structure your project.
 
-## C / CPP
+## C/C++
 
 _Configuration_
 
