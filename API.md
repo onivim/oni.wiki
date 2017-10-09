@@ -10,7 +10,8 @@
   - [`startRecording`](#startRecording)
   - [`stopRecording`](#stopRecording)
 - [Examples]
-  - [Bind key to take a screenshot](
+  - [Bind key to take a screenshot]
+  - [Bind key to start / stop recording]
 
 ## Introduction
 
@@ -107,3 +108,5 @@ The `recorder` API enables the taking a screenshot or recording a video. The out
 ### stopRecording
 
 ### takeScreenshot
+
+## Examples
