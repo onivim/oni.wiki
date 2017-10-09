@@ -1,3 +1,5 @@
+> __NOTE:__ This documentation is a WIP. The current API is defined in [Plugins/API/Oni.ts](https://github.com/bryphe/oni/blob/master/browser/src/Plugins/Api/Oni.ts)
+
 - [Introduction](#Introduction)
 - [API Methods](#api-methods)
   - [`input`](#input)
