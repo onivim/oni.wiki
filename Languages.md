@@ -1,6 +1,7 @@
 Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/language-server-protocol) to provide common IDE functionality for any arbitrary programming language.  This enables features like code completion, go-to definition, and method signature help.
 
 - [JavaScript and TypeScript](#javascript-and-typescript)
+- [C/C++](#c-cpp)
 - [C#](#c)
 - [Go](#go)
 - [Python](#python)
@@ -12,11 +13,11 @@ _Configuration_
 
 JavaScript and TypeScript support is enabled out-of-the-box using the [TypeScript Standalone Server](https://github.com/Microsoft/TypeScript/wiki/Standalone-Server-(tsserver)). No setup and configuration is necessary, however, you will get better results if you use a `tsconfig.json` or a `jsconfig.json` to structure your project.
 
-_Supported Language features_
+## C / CPP
 
-| Completion | Goto Definition | Formatting | Enhanced Syntax Highlighting | Quick Info | Signature Help | Live Evaluation | Debugging |
-| --- | --- | --- | --- | --- | --- |--- | --- |
-| __+__ | __+__ | __+__ | __+__ | __+__ | __+__ | __+__ | - |
+_Configuration_
+
+C and C++ language supports requires `clangd` in your path. See [usage instructions](https://github.com/bryphe/oni/tree/master/vim/core/oni-plugin-cpp) for details.
 
 ## C#
 
@@ -26,12 +27,6 @@ C# language support requires the [oni-language-csharp](https://github.com/extr0p
 
 Follow the [installation instructions](https://github.com/extr0py/oni-language-csharp#usage) to get started.
 
-_Supported Language features_
-
-| Completion | Goto Definition | Formatting | Enhanced Syntax Highlighting | Quick Info | Signature Help | Live Evaluation | Debugging |
-| --- | --- | --- | --- | --- | --- |--- | --- |
-| __+__ | __+__ | - | - | __+__ | - | - | - |
-
 ## Go
 
 _Configuration_
@@ -39,12 +34,6 @@ _Configuration_
 Go language support depends on the [go-langserver](https://github.com/sourcegraph/go-langserver) by [SourceGraph](https://sourcegraph.com), which provides language support for Go. Follow their installation instructions as this language server is not bundled out-of-the-box with Oni.
 
 > `go-langserver` must be available in your PATH. You can override this by setting the `golang.langServerCommand` configuration value.
-
-_Supported Language features_
-
-| Completion | Goto Definition | Formatting | Enhanced Syntax Highlighting | Quick Info | Signature Help | Live Evaluation | Debugging |
-| --- | --- | --- | --- | --- | --- |--- | --- |
-| - | __+__ | - | - | __+__ | - | - | - |
 
 _Known Issues_
 
@@ -57,12 +46,6 @@ _Configuration_
 Python language support depends on [pyls](https://github.com/palantir/python-language-server) by [Palantir](https://www.palantir.com/), which provides language support for Python. Follow their installation instructions as this language server is not bundled out-of-the-box with Oni.
 
 > `pyls` must be available in your PATH. You can override this by setting the `python.langServerCommand` configuration value.
-
-_Supported Language features_
-
-| Completion | Goto Definition | Formatting | Enhanced Syntax Highlighting | Quick Info | Signature Help | Live Evaluation | Debugging |
-| --- | --- | --- | --- | --- | --- |--- | --- |
-| __+__ | __+__ | - | - | __+__ | - | - | - |
 
 ## Reason and OCaml
 
@@ -79,9 +62,3 @@ You will need to build the language server locally, as the currently published N
 6. `npm link`
 
 > __NOTE:__ Once the NPM package is updated with a fix for [#22](https://github.com/freebroccolo/ocaml-language-server/issues/22), steps 2-6 can be replaced with `npm install -g ocaml-language-server`.
-
-_Supported Language features_
-
-| Completion | Goto Definition | Formatting | Enhanced Syntax Highlighting | Quick Info | Signature Help | Live Evaluation | Debugging |
-| --- | --- | --- | --- | --- | --- |--- | --- |
-| __+__ | __+__ | - | __+__ | __+__ | - | - | - |
