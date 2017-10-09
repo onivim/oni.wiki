@@ -101,8 +101,16 @@ Config options are organized by namespaces.
 - **editor.fontLigatures** (default: `true`)  
     If true, ligatures are enabled.
 
+- **editor.fullScreenOnStart** (default: `false`)  
+    If `true`, launch Oni in fullscreen mode by default.
+
 - **editor.linePadding** (default: `2`)  
     Padding between lines, in pixels.
+
+- **editor.maximizeScreenOnStart** (default: `false`)  
+    If `true`, maximize Oni on launch. 
+
+> _NOTE:_ If both `editor.fullScreenOnStart` and `editor.maximizeScreenOnStart` are specified, `editor.fullScreenOnStart` will take precedence.
 
 - **editor.backgroundImageUrl** (default: `null`)  
     Path to a custom background image
@@ -118,9 +126,6 @@ Config options are organized by namespaces.
 
 - **editor.quickOpen.execCommand** (default: `null`)  
     If specified, executes a custom command to populate the fuzzy finder.  For example, `fzf` or `ls`.  Value should contain a placeholder `${search}` which will be replaced with user's input to fuzzy finder.
-
-- **editor.fullScreenOnStart** (default: `false`)  
-    If `true`, launch Oni in fullscreen mode by default.
 
 - **editor.cursorLine** (default: `true`)  
     Enables / disables cursor line highlight.
