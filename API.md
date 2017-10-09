@@ -1,5 +1,3 @@
-# Oni API
-
 - [Introduction]
 - [`input`](#input)
   - [`bind`](#bind)
