@@ -106,10 +106,16 @@ The `recorder` API enables the taking a screenshot or recording a video. The out
 
 #### isRecording
 
+Returns `true` if a recording is in progress, `false` otherwise.
+
 #### startRecording
+
+Starts a `.webm` recording.
 
 #### stopRecording
 
+Stops a `.webm` recording, and saves the file in `recorder.outputPath`.
+
 #### takeScreenshot
 
-### Examples
+Saves a `.png` screenshot in `recorder.outputPath`.
