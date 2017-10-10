@@ -40,7 +40,6 @@ module.exports = {
 
 Config options are organized by namespaces.
 
-
 ### `oni`
 - **oni.audio.bellUrl** (default: `null`)  
     Set a custom sound effect for the `bell` (`:help bell`). The value should be an _absolute path_ to a supported audio file, such as a WAV file.
@@ -166,7 +165,24 @@ If you have custom behavior or functionality bound to `<C-c>`, `<C-v>` (or `<M-c
 
 ## Programmability
 
-Coming soon
+You can use the [API](https://github.com/bryphe/oni/wiki/API) surface area exposed by the `oni` object in your configuration.
+
+The `oni` object is exposed in the `activate` method, so all calls must be within that method.
+
+### Examples
+
+#### Bind a key to take a screenshot
+
+```
+const activate = (oni) => {
+   // access the Oni plugin API here
+...
+   oni.input.bind("<c-enter>", () => oni.recorder.takeScreenshot())
+...
+};
+```
+
+This binds the `<c-enter>` key to run the `oni.recorder.takeScreenshot` method, which takes a screenshot of Oni and saves to `recorder.outputPath`.
 
 ## init.vim
 
