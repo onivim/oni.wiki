@@ -7,6 +7,7 @@
    - [`environment`](#environment)
    - [Clipboard Integration](#clipboard-integration)
 - [Programmability](#Programmability)
+   - [Examples](#examples)
 - [init.vim](#initvim) support
 
 ## config.js
