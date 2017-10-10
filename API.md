@@ -11,6 +11,7 @@
     - [`takeScreenshot`](#takeScreenshot)
     - [`startRecording`](#startRecording)
     - [`stopRecording`](#stopRecording)
+- [Accessing the API](#accessing-the-api)
 
 ## Introduction
 
@@ -119,3 +120,10 @@ Stops a `.webm` recording, and saves the file in `recorder.outputPath`.
 #### takeScreenshot
 
 Saves a `.png` screenshot in `recorder.outputPath`.
+
+## Accessing the API
+
+There are a few ways to access the API:
+- __Developer:__ Through the developer tools - there is a global `Oni` object exposed.
+- __Configuration:__ Through the `activate` method in `config.js`.
+- __Plugin:__ Through the `activate` method in a plugin's entry point.
