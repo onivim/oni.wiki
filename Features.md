@@ -124,3 +124,8 @@ Oni features a buffer tab bar, like many common IDEs. VIM has its own definition
 ### Entry point
 
 This feature is automatically enabled when Oni detects a filetype supported by one of its [Language Server](https://github.com/bryphe/oni/wiki/Language-Support) plugins.
+
+### Options
+
+- `editor.errors.slideOnFocus` (default: `true`)  
+Enables / disables showing details when cursor is over an error.
