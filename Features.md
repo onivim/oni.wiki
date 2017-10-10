@@ -4,6 +4,7 @@
 - [Quick Info](#quick-info)
 - [Status Bar](#status-bar)
 - [Tabs](#tabs)
+- [Syntax / Compilation Errors](#syntax--compilation-errors)
 
 ## Code Completion
 
@@ -115,3 +116,11 @@ Oni features a buffer tab bar, like many common IDEs. VIM has its own definition
 
 - `tabs.enabled` - If set to `true`, the tabs are visible. (Default: `true`)
 - `tabs.showVimTabs` - If set to `true`, shows vim tabs. Otherwise, shows open buffers. (Default: `false`. Requires Neovim 0.2.1+)
+
+## Syntax / Compilation Errors
+
+![syntax-error-demo](http://i.imgur.com/GUBhRhG.gif)
+
+### Entry point
+
+This feature is automatically enabled when Oni detects a filetype supported by one of its [Language Server](https://github.com/bryphe/oni/wiki/Language-Support) plugins.
