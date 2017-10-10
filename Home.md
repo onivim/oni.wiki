@@ -5,7 +5,7 @@ Oni [Roadmap](Roadmap)
 ### Documentation
  - [Features](Features) - How to navigate and use Oni's features
  - [Configuration](Configuration) - How to modify Oni's behavior
- - [Languages](Languages) - Support for additional languages via Language Server Protocol (LSP)
+ - [Languages](Language-Support) - Support for additional languages via Language Server Protocol (LSP)
  - [Plugins](Plugins) - Additional plugins for Oni
 
 ### Contributing
