@@ -5,7 +5,7 @@
   - [`input`](#input)
     - [`bind`](#bind)
     - [`unbind`](#unbind)
-    - [`Default Bindings`](#default-bindings)
+    - [Default Bindings](#default-bindings)
   - [`recorder`](#recorder)
     - [`isRecording`](#isRecording)
     - [`takeScreenshot`](#takeScreenshot)
