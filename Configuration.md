@@ -49,7 +49,7 @@ Config options are organized by namespaces.
     ONI comes with an opinionated default set of plugins for a predictable out-of-box experience. This will be great for newcomes to ONI or Vim, but for Vim/Neovim veterans, this will likely conflict. Set this to `false` to avoid loading the default config, and to load settings from `init.vim` instead (If this is false, it implies `oni.loadInitVim` is true)
 
 - **oni.loadInitVim** (default: `false`)  
-    This determines whether the user's `init.vim` is loaded. Use caution when setting this to `true` and setting `oni.useDefaultConfig` to true, as there could be conflicts with the default configuration.
+    This determines whether the user's `init.vim` is loaded. This setting can be a `string` path or a `boolean`. If true, it will load the `init.vim` from the default location. If set to a `string` path, Oni uses that path to load the `init.vim`. Use caution when setting this and setting `oni.useDefaultConfig` to true, as there could be conflicts with the default configuration.
 
 - **oni.exclude** (default: `["**/node_modules/**"]`)  
     Glob pattern of files to exclude from Fuzzy Finder (Ctrl-P).
