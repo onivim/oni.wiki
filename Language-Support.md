@@ -55,10 +55,4 @@ Reason and OCaml support depends on [ocaml-language-server](https://github.com/f
 
 You will need to build the language server locally, as the currently published NPM package is out-of-date:
 1. Install [requirements](https://github.com/freebroccolo/ocaml-language-server#requirements)
-2. `git clone https://github.com/freebroccolo/ocaml-language-server.git`
-3. `cd ocaml-language-server`
-4. `yarn install`
-5. `yarn run compile`
-6. `npm link`
-
-> __NOTE:__ Once the NPM package is updated with a fix for [#22](https://github.com/freebroccolo/ocaml-language-server/issues/22), steps 2-6 can be replaced with `npm install -g ocaml-language-server`.
+2. `npm install -g ocaml-language-server`
