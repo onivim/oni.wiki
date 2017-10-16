@@ -20,8 +20,11 @@
             - C#
             - Elixir
             - Rust
+            - PHP
     - Fuzzy autocompletion
-    - Project configuration support
+    - Refactoring / code action support
+    - Code lens support
+    - Enhanced syntax highlighting via TextMate themes
 
 - 0.4 Release (target: 12/1/2017)
     - File Explorer
@@ -36,6 +39,7 @@
 - 0.5 Release (target: 1/5/2017)
     - Version control integration
     - Debug protocol support
+    - Project configuration support
 
 - 0.6 Release (target: 1/31/2017)
     - Project templates
