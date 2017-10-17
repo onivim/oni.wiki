@@ -44,3 +44,6 @@
 - 0.6 Release (target: 1/31/2017)
     - Project templates
     - Enhanced vimtutor
+
+Beyond:
+   - Remote support (#247)
