@@ -1,4 +1,4 @@
-- 0.3 Release (target: 11/3/2017)
+- 0.3 Release - LSP integration (target: 11/3/2017)
     - 'daily-editor-blockers' resolved
     - Support for Language Servers
         - Features
@@ -26,22 +26,23 @@
     - Code lens support
     - Enhanced syntax highlighting via TextMate themes
 
-- 0.4 Release (target: 12/1/2017)
+- 0.4 Release - new UX (target: 12/15/2017)
+    - Optimistic updates (improved typing performance)
     - File Explorer
     - Markdown Preview
     - Snippet support
     - Packaged neovim binaries
+    - Welcome Page
     - Open Browser Window
     - 'Sneak Mode' overlay
+    - Welcome Page
     - Mouse support
     - Theming support
 
-- 0.5 Release (target: 1/5/2017)
+- 0.5 Release (target: 1/31/2017)
     - Version control integration
     - Debug protocol support
     - Project configuration support
-
-- 0.6 Release (target: 1/31/2017)
     - Project templates
     - Enhanced vimtutor
 
