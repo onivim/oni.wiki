@@ -33,6 +33,7 @@
     - Snippet support
     - Packaged neovim binaries
     - Welcome Page
+    - Improved whitespace options (#836)
     - Open Browser Window
     - 'Sneak Mode' overlay
     - Welcome Page
