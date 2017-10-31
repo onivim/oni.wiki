@@ -36,7 +36,6 @@
     - Improved whitespace options (#836)
     - Open Browser Window
     - 'Sneak Mode' overlay
-    - Welcome Page
     - Mouse support
     - Theming support
 
