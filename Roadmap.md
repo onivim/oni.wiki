@@ -28,6 +28,7 @@
 
 - 0.4 Release - new UX (target: 12/15/2017)
     - Optimistic updates (improved typing performance)
+    - Externalize wildmenu + cmdline
     - File Explorer
     - Markdown Preview
     - Snippet support
@@ -36,6 +37,8 @@
     - Improved whitespace options (#836)
     - Open Browser Window
     - 'Sneak Mode' overlay
+
+Stretch goals:
     - Mouse support
     - Theming support
 
