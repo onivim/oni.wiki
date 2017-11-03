@@ -16,6 +16,7 @@
 
 ##### Linux
 - [node](https://nodejs.org/en/) v7 or higher
+- [Neovim](https://github.com/neovim/neovim) 0.2.1+ (neovim binaries are only included for Windows and OS X)
 - `python` (`v2.7` is required)
 - `make`
 - `sudo apt install libxkbfile-dev` (this is required for building the `keyboard-layout` module)
