@@ -32,7 +32,8 @@
     - File Explorer
     - Markdown Preview
     - Snippet support
-    - Packaged neovim binaries
+    - Auto-pairs
+    - Packaged neovim binaries for all platforms
     - Welcome Page
     - Improved whitespace options (#836)
     - Open Browser Window
