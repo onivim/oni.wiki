@@ -1,30 +1,27 @@
 - 0.3 Release - LSP integration (target: 11/3/2017)
-    - 'daily-editor-blockers' resolved
+    - [ ] 'daily-editor-blockers' resolved
     - Support for Language Servers
         - Features
-            - Completion
-            - Code Lens
-            - Code Fixes / Actions
-            - Diagnostics / Errors
-            - Go-to Definition
-            - QuickInfo
-            - Signature Help
-            - Syntax highlighting
+            - [x] Completion
+            - [ ] Code Lens
+            - [ ] Code Fixes / Actions
+            - [x] Diagnostics / Errors
+            - [x] Go-to Definition
+            - [x] QuickInfo
+            - [x] Signature Help
+            - [ ]Syntax highlighting
         - Validated languages
-            - TypeScript / JavaScript
-            - CSS / LESS
-            - Markdown
-            - OCaml / Reason
-            - Python
-            - C / C++
-            - C#
-            - Elixir
-            - Rust
-            - PHP
-    - Fuzzy autocompletion
-    - Refactoring / code action support
-    - Code lens support
-    - Enhanced syntax highlighting via TextMate themes
+            - [x] TypeScript / JavaScript
+            - [ ] CSS / LESS
+            - [ ] Markdown
+            - [ ] OCaml / Reason
+            - [ ] Python
+            - [ ] C / C++
+            - [ ] C#
+    - [x] Fuzzy autocompletion
+    - [ ] Refactoring / code action support
+    - [ ] Code lens support
+    - [ ] Enhanced syntax highlighting via TextMate themes
 
 - 0.4 Release - new UX (target: 12/15/2017)
     - Optimistic updates (improved typing performance)
