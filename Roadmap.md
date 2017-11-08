@@ -9,7 +9,6 @@
             - [x] Go-to Definition
             - [x] QuickInfo
             - [x] Signature Help
-            - [ ]Syntax highlighting
         - Validated languages
             - [x] TypeScript / JavaScript
             - [ ] CSS / LESS
