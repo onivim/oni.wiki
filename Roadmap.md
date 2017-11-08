@@ -28,6 +28,8 @@
     - File Explorer
     - Markdown Preview
     - Snippet support
+      - Compatibility with VSCode snippets
+      - Compatibility with UltiSnips snippets
     - Auto-pairs
     - Packaged neovim binaries for all platforms
     - Welcome Page
