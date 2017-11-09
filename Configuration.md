@@ -5,6 +5,7 @@
    - [`statusbar`](#statusbar)
    - [`tabs`](#tabs)
    - [`environment`](#environment)
+   - [`language`](#language)
    - [Clipboard Integration](#clipboard-integration)
 - [Programmability](#Programmability)
    - [Examples](#examples)
@@ -152,6 +153,10 @@ Config options are organized by namespaces.  The full default configuration can 
 ### `environment`
 - **environment.additionalPaths** (default: `[]` on Windows, `['/usr/bin', '/usr/local/bin']` on OSX and Linux)  
     Sets additional paths for binaries. This may be necessary to configure, if using plugins or a Language Server that is not in the default set of runtime paths. Note that depending on where you launch Oni, there may be a different set of runtime paths sent to it - you can always check by opening the developer tools and running `process.env.PATH` in the console.
+
+### `language`
+
+See the [Language-Support](https://github.com/onivim/oni/wiki/Language-Support) entry for more information on configuring language settings.
 
 #### Clipboard Integration
 
