@@ -1,35 +1,79 @@
+# Language Support
+
 Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/language-server-protocol) to provide common IDE functionality for any arbitrary programming language.  This enables features like code completion, go-to definition, and method signature help.
 
-- [JavaScript and TypeScript](#javascript-and-typescript)
-- [C/C++](#cc)
-- [C#](#c)
-- [Go](#go)
-- [Python](#python)
-- [Reason and OCaml](#reason-and-ocaml)
+- [Configuration](#configuration)
+    - [Language Servers](#language-servers)
+    - [Other Settings](#other-settings)
+- [Language Notes](#language-notes)
+    - [JavaScript and TypeScript](#javascript-and-typescript)
+    - [C/C++](#cc)
+    - [C#](#c)
+    - [Go](#go)
+    - [Python](#python)
+    - [Reason and OCaml](#reason-and-ocaml)
 
-## JavaScript and TypeScript
 
-_Configuration_
+## Configuration
+
+Language options are configurable via the [configuration](https://github.com/onivim/oni/wiki/Configuration) settings in your `config.js`.
+
+In general, language options are specified in the form `language.<language-identifier>.<option>`, where `language-identifier` corresponds to the filet ype.
+
+### Language Servers
+
+Language servers are configurable via the `language.<language-identifier>.languageServer.<setting>`, and the following settings are available:
+
+- `command` - (String) (required) - the command to start the language server. This could be a javascript file or an executable. __REQUIRED__
+- `arguments` (String[]) (optional) - an array of arguments to pass to the language server
+- `rootFiles` (String) (optional) - a set of files that are treated as the root. When this is specified, Oni will search upward for this, and start the language server in the root folder
+- `configuration` (any) (optional) - additional javascript objects to send to the language server via the `workspace/onConfigurationChanged` event
+
+An example configuration might be:
+
+```
+"language.reason.languageServer.command": "ocaml-language-server",
+"language.reason.languageServer.arguments": ["--stdio"],
+"language.reason.languageServer.rootFiles": [".merlin, bsconfig.json"],
+"language.reason.languageServer.configuration": {}
+```
+
+The only __required__ option is the language server command, however, some language servers may require you to use the full set of parameters.
+
+> __NOTE__: Language servers implement different transports - `stdio`, `ipc`, `socket`. Today, Oni only supports `stdio`
+
+To find a language server, check out [langserver.org](https://langserver.org)
+
+### Other Settings
+
+Aside from language servers, there are other settings available for customizing languages in Oni:
+
+- `language.<language-identifier>.completionTriggerCharacters` (`string[]`) - an array of characters that can trigger completion.
+
+- _NOT IMPLEMENTED YET_ - `language.<language-identifier>.autoPairs`
+
+## Language Notes
+
+### JavaScript and TypeScript
 
 JavaScript and TypeScript support is enabled out-of-the-box using the [TypeScript Standalone Server](https://github.com/Microsoft/TypeScript/wiki/Standalone-Server-(tsserver)). No setup and configuration is necessary, however, you will get better results if you use a `tsconfig.json` or a `jsconfig.json` to structure your project.
 
-## C/C++
+### C/C++
 
-_Configuration_
+C and C++ language support is set up by default to use `clangd`, and expects `clangd` available in your path.
 
-C and C++ language supports requires `clangd` in your path. See [usage instructions](https://github.com/bryphe/oni/tree/master/vim/core/oni-plugin-cpp) for details.
+- Get a working `clangd` (both code and executables are available [here](http://releases.llvm.org/download.html))
+- Make sure that `clangd` is available globally (for instance, by adding it to an environment variable)
 
-## C#
+For information on setting it up, please refer to the [clangd documentation](https://clang.llvm.org/extra/clangd.html).
 
-_Configuration_
+### C#
 
-C# language support requires the [oni-language-csharp](https://github.com/extr0py/oni-language-csharp) plugin, which provides langauge capabilities for both .NET and Mono.
+C# language support is not configured by default, and requires the [oni-language-csharp](https://github.com/bryphe/oni-language-csharp) plugin, which provides langauge capabilities for both .NET and Mono.
 
-Follow the [installation instructions](https://github.com/extr0py/oni-language-csharp#usage) to get started.
+Follow the [installation instructions](https://github.com/bryphe/oni-language-csharp#usage) to get started.
 
-## Go
-
-_Configuration_
+### Go
 
 Go language support depends on the [go-langserver](https://github.com/sourcegraph/go-langserver) by [SourceGraph](https://sourcegraph.com), which provides language support for Go. Follow their installation instructions as this language server is not bundled out-of-the-box with Oni.
 
@@ -39,19 +83,12 @@ _Known Issues_
 
 - There is no Windows support at the moment - this is being tracked by [sourcegraph/go-langserver#113](https://github.com/sourcegraph/go-langserver/issues/113).
 
-## Python
-
-_Configuration_
+### Python
 
 Python language support depends on [pyls](https://github.com/palantir/python-language-server) by [Palantir](https://www.palantir.com/), which provides language support for Python. Follow their installation instructions as this language server is not bundled out-of-the-box with Oni.
 
 > `pyls` must be available in your PATH. You can override this by setting the `python.langServerCommand` configuration value.
 
-## Reason and OCaml
+### Reason and OCaml
 
-_Configuration_
-
-Reason and OCaml support depends on [ocaml-language-server](https://github.com/freebroccolo/ocaml-language-server) by @freebroccolo.
-
-1. Install [requirements](https://github.com/freebroccolo/ocaml-language-server#requirements)
-2. `npm install -g ocaml-language-server`
+Oni comes with `ocaml-language-server` out-of-the-box, however, make sure you have the other [pre-requisites installed](https://reasonml.github.io/guide/editor-tools/global-installation/#recommended-through-npmyarn) and that merlin is configured properly.
