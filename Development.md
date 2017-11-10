@@ -11,18 +11,18 @@
 ### Install Dependencies
 
 ##### Windows
-- [node](https://nodejs.org/en/) v7 or higher
+- [node](https://nodejs.org/en/) v8 or higher
 - Run `npm install --global --production windows-build-tools` from an elevated PowerShell or CMD.exe (run as Administrator)
 
 ##### Linux
-- [node](https://nodejs.org/en/) v7 or higher
+- [node](https://nodejs.org/en/) v8 or higher
 - [Neovim](https://github.com/neovim/neovim) 0.2.1+ (neovim binaries are only included for Windows and OS X)
 - `python` (`v2.7` is required)
 - `make`
 - `sudo apt install libxkbfile-dev` (this is required for building the `keyboard-layout` module)
 
 ##### OS X
-- [node](https://nodejs.org/en/) v7 or higher
+- [node](https://nodejs.org/en/) v8 or higher
 - `python` (`v2.7` is required)
 - [XCode](https://developer.apple.com/xcode/download/)
    - You also need to install the Command Line Tools via Xcode. You can find this under the menu Xcode -> Preferences -> Downloads
