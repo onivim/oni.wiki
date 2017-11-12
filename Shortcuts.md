@@ -24,7 +24,7 @@
 | Ctrl-T / ⌘-T                    | Search symbols in workspace.                                                               |
 | Ctrl-⇧-T / ⇧-⌘-T                | Search symbols in document.                                                                |
 
-## QuickOpen
+## QuickOpen Menu
 | Keypress              | Command                                                          |
 | --------------------- | ---------------------------------------------------------------- |
 | Ctrl-P / ⌘-P          | Show quick open menu (When in normal mode and menu is not open). |
@@ -33,7 +33,7 @@
 | ⇧-Enter, Ctrl-S       | Open selected file in horizontal split.                          |
 | Ctrl-T               | Open selected file in new tab.                                    |
 
-## Completion
+## Auto Completion
 | Keypress      | Command                     |
 | ------------- | --------------------------- |
 | Enter, Tab    | Select completion option.   |
