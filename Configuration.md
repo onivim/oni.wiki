@@ -1,5 +1,6 @@
 - [config.js](#configjs) format
 - [Options](#Options)
+   - [`autoUpdate`](#autoUpdate]
    - [`oni`](#oni)
    - [`editor`](#editor)
    - [`statusbar`](#statusbar)
@@ -41,6 +42,10 @@ module.exports = {
 ## Options
 
 Config options are organized by namespaces.  The full default configuration can be found [here](https://github.com/bryphe/oni/blob/master/browser/src/Services/Configuration/DefaultConfiguration.ts).
+
+### `autoUpdate`
+- **autoUpdate.enabled** (default: `true`)  
+    Set whether or not Oni should check for updates on startup.
 
 ### `oni`
 - **oni.audio.bellUrl** (default: `null`)  
