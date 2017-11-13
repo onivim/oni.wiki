@@ -1,6 +1,6 @@
 - [config.js](#configjs) format
 - [Options](#Options)
-   - [`autoUpdate`](#autoUpdate]
+   - [`autoUpdate`](#autoUpdate)
    - [`oni`](#oni)
    - [`editor`](#editor)
    - [`statusbar`](#statusbar)
