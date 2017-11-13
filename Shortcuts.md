@@ -5,7 +5,7 @@
 | ---------------- | ------------------------------------------------------- |
 | Ctrl-C / ⌘-C     | Copy to clipboard, (When in visual mode).               |
 | Ctrl-C / ⌘-V     | Paste from clipboard, (When in insert or command mode). |
-| Alt-F4 / ⌘-F4    | Quit.                                                   |
+| Alt-F4 / ⌘-Q     | Quit.                                                   |
 | Ctrl-⇧-P / ⌘-⇧-P | Show Command Menu (When in normal mode).                |
 | Ctrl-Pageup      | Cycle to next Oni process.                              |
 | Ctrl-Pagedown    | Cycle to previous Oni process.                          |
