@@ -1,7 +1,7 @@
 - 0.3 Release - LSP integration (target: 11/3/2017)
     - [ ] 'daily-editor-blockers' resolved
-    - Support for Language Servers
-        - Features
+    - [ ] Support for Language Servers
+        - [ ] Features
             - [x] Completion
             - [ ] Code Lens
             - [ ] Code Fixes / Actions
@@ -9,7 +9,7 @@
             - [x] Go-to Definition
             - [x] QuickInfo
             - [x] Signature Help
-        - Validated languages
+        - [ ] Validated languages
             - [x] TypeScript / JavaScript
             - [ ] CSS / LESS
             - [ ] Markdown
