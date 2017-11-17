@@ -30,7 +30,7 @@
 - `sudo apt install libxkbfile-dev` (this is required for building the `keyboard-layout` module)
 
 ### First build
-- Clone the repository: `git clone https://github.com/bryphe/oni.git`
+- Clone the repository: `git clone https://github.com/onivim/oni.git`
 - Update submodules: `git submodule update --init --recursive`
 - `cd oni` to navigate to the root folder
 - `npm install` to install NPM dependencies
