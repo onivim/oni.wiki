@@ -3,6 +3,7 @@
    - [`autoUpdate`](#autoUpdate)
    - [`oni`](#oni)
    - [`editor`](#editor)
+   - [`ui`](#ui)
    - [`statusbar`](#statusbar)
    - [`tabs`](#tabs)
    - [`environment`](#environment)
@@ -14,7 +15,7 @@
 
 ## config.js
 
-> ONI is configurable via a 'config.js' located in $HOME/.oni
+> ONI is configurable via a `config.js` located in `$HOME/.oni` on Mac & Linux, and `%APPDATA%/oni` on Windows.
 
 Here's an example config.js:
 ```
@@ -41,7 +42,7 @@ module.exports = {
 
 ## Options
 
-Config options are organized by namespaces.  The full default configuration can be found [here](https://github.com/bryphe/oni/blob/master/browser/src/Services/Configuration/DefaultConfiguration.ts).
+Config options are organized by namespaces.  The full default configuration can be found [here](https://github.com/onivim/oni/blob/master/browser/src/Services/Configuration/DefaultConfiguration.ts).
 
 ### `autoUpdate`
 - **autoUpdate.enabled** (default: `true`)  
@@ -52,10 +53,10 @@ Config options are organized by namespaces.  The full default configuration can 
     Set a custom sound effect for the `bell` (`:help bell`). The value should be an _absolute path_ to a supported audio file, such as a WAV file.
 
 - **oni.useDefaultConfig** (default: `true`)  
-    ONI comes with an opinionated default set of plugins for a predictable out-of-box experience. This will be great for newcomes to ONI or Vim, but for Vim/Neovim veterans, this will likely conflict. Set this to `false` to avoid loading the default config, and to load settings from `init.vim` instead (If this is false, it implies `oni.loadInitVim` is true)
+    ONI comes with an opinionated default set of plugins for a predictable out-of-box experience. This will be great for newcomers to ONI or Vim, but for Vim/Neovim veterans, this will likely conflict. Set this to `false` to avoid loading the default config, and to load settings from `init.vim` instead (If this is false, it implies `oni.loadInitVim` is true)
 
 - **oni.loadInitVim** (default: `false`)  
-    This determines whether the user's `init.vim` is loaded. This setting can be a `string` path or a `boolean`. If set to `true`, it will load `init.vim` from the default location. If set to a `string` path (ie, 'C:/somedir/myinit.vim'),  this will load `init.vim` from the specified path (useful if you want a separate config between Oni & neovim). Use caution when setting this and setting `oni.useDefaultConfig` to true, as there could be conflicts with the default configuration.
+    This determines whether the user's `init.vim` is loaded. This setting can be a `string` path or a `boolean`. If set to `true`, it will load `init.vim` from the default location. If set to a `string` path (ie, 'C:/somedir/myinit.vim'),  this will load `init.vim` from the specified path (useful if you want a separate config between Oni & Neovim). Use caution when setting this and setting `oni.useDefaultConfig` to true, as there could be conflicts with the default configuration.
 
 - **oni.exclude** (default: `["**/node_modules/**"]`)  
     Glob pattern of files to exclude from Fuzzy Finder (Ctrl-P).
@@ -137,6 +138,17 @@ Config options are organized by namespaces.  The full default configuration can 
 - **editor.cursorColumnOpacity** (default: `0.1`)  
     Defines opacity of cursor column highlight.  Only valid when `editor.cursorColumn: true`.
 
+### `ui`
+
+- **ui.fontFamily** (default: `"BlinkMacSystemFont, 'Lucida Grande', 'Segoe UI', Ubuntu, Cantarell, sans-serif"`)  
+    Font family used by the UI. This currently includes the tab bar font, the status bar font, and the popup menus.
+
+- **ui.fontSize** (default: Windows `11px`, OSX `11px`, Linux `11px`)  
+    Font size for Oni's UI. This currently includes the tab bar font, the status bar font, and the popup menus.
+
+- **ui.animations.enabled** (default: `true`)  
+    Enable / disable the Oni animation on typing, like cursor motion when typing.
+
 ### `statusbar`
 
 - **statusbar.enabled** (default: `true`)  
@@ -147,23 +159,39 @@ Config options are organized by namespaces.  The full default configuration can 
 
 ### `tabs`
 
-- **tabs.enabled** (default: `true`)  
-    Enables / disables display of Oni tabs.  Note that _tabs_ are different than _buffers_ in Neovim.
+- **tabs.mode** (default: `buffers`)  
+    (`buffers`, `tabs`, `native`, `hidden`)  
+    Sets the tab style in Oni. `buffers` will show every buffer in its own tab. If you use tabs as part of your Vim workflow, you'll likely want to set this to `tabs`, which will instead only show tabs. To disable Oni's tab UI entirely and revert to the native Vim tab bar, use `native`. To remove both the Oni and Vim tab bar use `hidden`. See #602 and #657 for discussion around this.
 
-- **tabs.showVimTabs** (default: `false`)  
-    Enables / disables display of Vim-style neovim tabs. If you use tabs as part of your Vim workflow, you'll likely want to set this to true. See #602 and #657 for discussion around
+> __NOTE:__ `tabs.mode` requires Neovim version `0.2.1` to function correctly.
 
-> __NOTE:__ `tabs.showVimTabs` requires Neovim version `0.2.1` to function correctly.
+- **tabs.height** (default: `"2.5em"`)  
+    The height of the Oni UI tabs.
+
+- **tabs.height** (default: `"30em"`)  
+    The max width of the Oni UI tabs.
+
+- **tabs.wrap** (default: `false`)  
+    If the tabs in the Oni UI should wrap or not once the screen is full.
 
 ### `environment`
-- **environment.additionalPaths** (default: `[]` on Windows, `['/usr/bin', '/usr/local/bin']` on OSX and Linux)  
+- **environment.additionalPaths** (default: `[]` on Windows, `['/usr/bin', '/usr/local/bin']` on OSX and Linux) 
+
     Sets additional paths for binaries. This may be necessary to configure, if using plugins or a Language Server that is not in the default set of runtime paths. Note that depending on where you launch Oni, there may be a different set of runtime paths sent to it - you can always check by opening the developer tools and running `process.env.PATH` in the console.
+
+### `recorder`
+
+- **recorder.copyScreenshotToClipboard** (default: `false`)  
+    Automatically copies the screen of Oni to the system clipboard.
+
+- **recorder.outputPath** (default: `os.tmpdir()`)  
+    Sets where Oni will save any recordings or screenshots to.
 
 ### `language`
 
 See the [Language-Support](https://github.com/onivim/oni/wiki/Language-Support) entry for more information on configuring language settings.
 
-#### Clipboard Integration
+### Clipboard Integration
 
 Oni, by default, integrates with the system clipboard. This is controlled by the `editor.clipboard.enabled` option.
 
@@ -176,7 +204,7 @@ If you have custom behavior or functionality bound to `<C-c>`, `<C-v>` (or `<M-c
 
 ## Programmability
 
-You can use the [API](https://github.com/bryphe/oni/wiki/API) surface area exposed by the `oni` object in your configuration.
+You can use the [API](https://github.com/onivim/oni/wiki/API) surface area exposed by the `oni` object in your configuration.
 
 The `oni` object is exposed in the `activate` method, so all calls must be within that method.
 
@@ -198,4 +226,3 @@ This binds the `<c-enter>` key to run the `oni.recorder.takeScreenshot` method, 
 ## init.vim
 
 In VimL, the `g:gui_oni` variable will be set to `1`, and can be validated with `if exists("g:gui_oni")` in VimL.
-
