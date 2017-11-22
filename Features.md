@@ -1,131 +1,94 @@
-- [Code Completion](#code-completion)
-- [Fuzzy Finder](#fuzzy-finder)
-- [Command Palette](#command-palette)
-- [Quick Info](#quick-info)
-- [Status Bar](#status-bar)
-- [Tabs](#tabs)
-- [Syntax / Compilation Errors](#syntax--compilation-errors)
+# Language Support
 
-## Code Completion
+Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/language-server-protocol) to provide common IDE functionality for any arbitrary programming language.  This enables features like code completion, go-to definition, and method signature help.
 
-![completion-demo](http://i.imgur.com/exdasXs.gif)
-
-Code completion is a commonly requested add-on to Vim, and the most common solutions are to use a plugin like [YouCompleteMe](https://github.com/Valloric/YouCompleteMe), [deoplete](https://github.com/Shougo/deoplete.nvim), or [AutoComplPop](https://github.com/vim-scripts/AutoComplPop).
-
-These are all great plugins - but they all have the same fundamental issue that they are bounded by the limitations of the Vim terminal UI, and as such, can never be quite up-to-par with new editors that do not have such limitations. In addition, some require an involved installation process. The goal of code completion in ONI is to be able to break free of these restrictions, and provide the same richness that modern editors like Atom or VSCode provide for completion.
-
-### Entry point
-
-If a [language extension](#language-extensibility) is available for a language, then that language service will be queried as you type, and if there are completions available, those will be presented automatically.
-
-> Out of the box, the supported languages for rich completion are JavaScript & TypeScript. There is no special setup required for JavaScript & TypeScript language completion, but you will get best results by having a `jsconfig.json` or `tsconfig.json` at the root of your project.. You can use an empty json file with `{}` to get the rich completion.
-
-### Commands
-
-- `<C-n>` - navigate to next entry in the completion menu
-- `<C-p>` - navigate to previous entry in the completion menu
-- `<Enter>` - selected completion item
-- `<Esc>` - close the completion menu
-
-### Options
-
-- `oni.useExternalPopupMenu` - if set to _true_, will render the Vim popupmenu in the same UI as the language extension menu, so that it has a consistent look and feel. If set to _false_, will fallback to allow Neovim to render the menu.
+- [Configuration](#configuration)
+    - [Language Servers](#language-servers)
+    - [Other Settings](#other-settings)
+- [Language Notes](#language-notes)
+    - [JavaScript and TypeScript](#javascript-and-typescript)
+    - [C/C++](#cc)
+    - [C#](#c)
+    - [Go](#go)
+    - [Python](#python)
+    - [Reason and OCaml](#reason-and-ocaml)
 
 
-## Fuzzy Finder
+## Configuration
 
-![fuzzy-finder-demo](http://i.imgur.com/wYnvcT6.gif)
+Language options are configurable via the [configuration](https://github.com/onivim/oni/wiki/Configuration) settings in your `config.js`.
 
-Fuzzy Finder is a quick and easy way to switch between files. It's similar in goal to the Ctrl-P plugin, and the built-in functionality editors like VSCode and Atom provide.
+In general, language options are specified in the form `language.<language-identifier>.<option>`, where `language-identifier` corresponds to the file type.
 
-### Entry point
-- `<C-p>` - show the Fuzzy Finder menu
+### Language Servers
 
-### Commands
-- `<C-n>` - navigate to next entry in the Fuzzy Finder menu
-- `<C-p>` - navigate to previous entry in the Fuzzy Finder menu
-- `<Enter>` - select a Fuzzy Finder item
-- `<Esc>` - close the Fuzzy Finder menu
+Language servers are configurable via the `language.<language-identifier>.languageServer.<setting>`, and the following settings are available:
 
-By default, Fuzzy Finder uses `git ls-files` to get the available files in the directory, but if git is not present, it will fallback to a non-git strategy.
+- `command` - (String) (required) - The command to start the language server. This could be a javascript file or an executable. __REQUIRED__
+- `arguments` (String[]) (optional) - An array of arguments to pass to the language server
+- `rootFiles` (String) (optional) - A set of files that are treated as the root. When this is specified, Oni will search upward for this, and start the language server in the root folder
+- `configuration` (any) (optional) - Additional javascript objects to send to the language server via the `workspace/onConfigurationChanged` event
 
-The Fuzzy Finder strategy can be configured by the `editor.quickOpen.execCommand`, and must be a shell command that returns a list of files, separated by newlines.
+An example configuration might be:
 
+```
+"language.reason.languageServer.command": "ocaml-language-server",
+"language.reason.languageServer.arguments": ["--stdio"],
+"language.reason.languageServer.rootFiles": [".merlin, bsconfig.json"],
+"language.reason.languageServer.configuration": {}
+```
 
-## Command Palette
+The only __required__ option is the language server command, however, some language servers may require you to use the full set of parameters.
 
-The Command Palette offers another command-line based interface to Oni. 
+> __NOTE__: Language servers implement different transports - `stdio`, `ipc`, `socket`. Today, Oni only supports `stdio`
 
-### Entry point 
- - `<C-P>`
+To find a language server, check out [langserver.org](https://langserver.org)
 
-### Commands
-- `<C-n>` - navigate to next entry in the Command Palette menu
-- `<C-p>` - navigate to previous entry in the Command Palette menu
-- `<Enter>` - select a Command Palette item
-- `<Esc>` - close the Command Palette menu
+### Other Settings
 
-Currently, the Command Palette includes items from: 
-  - a few commonly used menu items
-  - NPM package.json `scripts`
-  - Plugin commands
-  - Launch parameters from the `.oni` folder
+Aside from language servers, there are other settings available for customizing languages in Oni:
 
+- `language.<language-identifier>.completionTriggerCharacters` (`string[]`) - an array of characters that can trigger completion.
 
-## Quick Info
+- _NOT IMPLEMENTED YET_ - `language.<language-identifier>.autoPairs`
 
-![quick-info-demo](http://i.imgur.com/0vJ8KgU.gif)
+## Language Notes
 
-Quick Info gives a quick summary of an identifier when the cursor is held on it. JavaScript and TypeScript is supported out of the box.
+### JavaScript and TypeScript
 
-### Entry point
+JavaScript and TypeScript support is enabled out-of-the-box using the [TypeScript Standalone Server](https://github.com/Microsoft/TypeScript/wiki/Standalone-Server-(tsserver)). No setup and configuration is necessary, however, you will get better results if you use a `tsconfig.json` or a `jsconfig.json` to structure your project.
 
-Leave the cursor hovering over an identifier.
+### C/C++
 
-### Options
+C and C++ language support is set up by default to use `clangd`, and expects `clangd` available in your path.
 
-- `oni.quickInfo.enabled` - If set to `true`, the Quick Info feature is enabled. (Default: `true`)
-- `oni.quickInfo.delay` - Delay in milliseconds for the Quick Info window to show. (Default: `500`)
+- Get a working `clangd` (both code and executables are available [here](http://releases.llvm.org/download.html))
+- Make sure that `clangd` is available globally (for instance, by adding it to an environment variable)
 
+For information on setting it up, please refer to the [clangd documentation](https://clang.llvm.org/extra/clangd.html).
 
-## Status Bar
+### C#
 
-![status-bar-demo](http://i.imgur.com/2grzeN1.gif)
+C# language support is not configured by default, and requires the [oni-language-csharp](https://github.com/bryphe/oni-language-csharp) plugin, which provides language capabilities for both .NET and Mono.
 
-Oni features a rich status bar, designed as a replacement for vim-powerline and vim-airline.
+Follow the [installation instructions](https://github.com/bryphe/oni-language-csharp#usage) to get started.
 
-### API
+### Go
 
-Oni provides a `StatusBar` API for adding new items to the status bar.
+Go language support depends on the [go-langserver](https://github.com/sourcegraph/go-langserver) by [SourceGraph](https://sourcegraph.com), which provides language support for Go. Follow their installation instructions as this language server is not bundled out-of-the-box with Oni.
 
-### Options
+> `go-langserver` must be available in your PATH. You can override this by setting the `golang.langServerCommand` configuration value.
 
-- `oni.statusbar.enabled` - If set to `true`, the status bar feature is enabled. (Default: `true`)
+_Known Issues_
 
-> Users that are coming from Neovim and have highly customized status bars may want to set `oni.statusbar.enabled` to false, along with setting the `oni.loadInitVim` to `true` and `oni.useDefaultConfig` to `false`.
+- There is no Windows support at the moment - this is being tracked by [sourcegraph/go-langserver#113](https://github.com/sourcegraph/go-langserver/issues/113).
 
+### Python
 
-## Tabs
+Python language support depends on [pyls](https://github.com/palantir/python-language-server) by [Palantir](https://www.palantir.com/), which provides language support for Python. Follow their installation instructions as this language server is not bundled out-of-the-box with Oni.
 
-Oni features a buffer tab bar, like many common IDEs. VIM has its own definition of a "Tab", which is really a set of windows and buffers. By default, the tabs in Oni correspond to open files (buffers). You can override this, and show vim-defined tabs, by setting the `tabs.showVimTabs` setting to `true`
+> `pyls` must be available in your PATH. You can override this by setting the `python.langServerCommand` configuration value.
 
-### Commands
-- `[b` and `]b` will cycle through buffers, which has the effect of moving through the tabs.
+### Reason and OCaml
 
-### Options
-
-- `tabs.enabled` - If set to `true`, the tabs are visible. (Default: `true`)
-- `tabs.showVimTabs` - If set to `true`, shows vim tabs. Otherwise, shows open buffers. (Default: `false`. Requires Neovim 0.2.1+)
-
-## Syntax / Compilation Errors
-
-![syntax-error-demo](http://i.imgur.com/GUBhRhG.gif)
-
-### Entry point
-
-This feature is automatically enabled when Oni detects a filetype supported by one of its [Language Server](https://github.com/bryphe/oni/wiki/Language-Support) plugins.
-
-### Options
-
-- `editor.errors.slideOnFocus` (default: `true`)  
-Enables / disables showing details when cursor is over an error.
+Oni comes with `ocaml-language-server` out-of-the-box, however, make sure you have the other [pre-requisites installed](https://reasonml.github.io/guide/editor-tools/global-installation/#recommended-through-npmyarn) and that merlin is configured properly.
