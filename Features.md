@@ -107,15 +107,14 @@ Oni provides a `StatusBar` API for adding new items to the status bar.
 
 ## Tabs
 
-Oni features a buffer tab bar, like many common IDEs. VIM has its own definition of a "Tab", which is really a set of windows and buffers. By default, the tabs in Oni correspond to open files (buffers). You can override this, and show vim-defined tabs, by setting the `tabs.showVimTabs` setting to `true`
+Oni features a buffer tab bar, like many common IDEs. VIM has its own definition of a "Tab", which is really a set of windows and buffers. By default, the tabs in Oni correspond to open files (buffers). You can override this, and show vim-defined tabs, by setting the `tabs.mode` setting to `tabs`
 
 ### Commands
 - `[b` and `]b` will cycle through buffers, which has the effect of moving through the tabs.
 
 ### Options
 
-- `tabs.enabled` - If set to `true`, the tabs are visible. (Default: `true`)
-- `tabs.showVimTabs` - If set to `true`, shows vim tabs. Otherwise, shows open buffers. (Default: `false`. Requires Neovim 0.2.1+)
+- `tabs.mode` - If set to `tabs`, shows vim tabs. If set to `buffers`, shows open buffers. If set to `native` show the native vim tab bar. Finally, if set to `hidden`, show no tab bar at all. (Default: `buffers`. Requires Neovim 0.2.1+)
 
 ## Syntax / Compilation Errors
 
@@ -123,7 +122,7 @@ Oni features a buffer tab bar, like many common IDEs. VIM has its own definition
 
 ### Entry point
 
-This feature is automatically enabled when Oni detects a filetype supported by one of its [Language Server](https://github.com/bryphe/oni/wiki/Language-Support) plugins.
+This feature is automatically enabled when Oni detects a filetype supported by one of its [Language Server](https://github.com/onivim/oni/wiki/Language-Support) plugins.
 
 ### Options
 
