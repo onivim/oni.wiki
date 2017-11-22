@@ -18,16 +18,16 @@ Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/l
 
 Language options are configurable via the [configuration](https://github.com/onivim/oni/wiki/Configuration) settings in your `config.js`.
 
-In general, language options are specified in the form `language.<language-identifier>.<option>`, where `language-identifier` corresponds to the filet ype.
+In general, language options are specified in the form `language.<language-identifier>.<option>`, where `language-identifier` corresponds to the file type.
 
 ### Language Servers
 
 Language servers are configurable via the `language.<language-identifier>.languageServer.<setting>`, and the following settings are available:
 
-- `command` - (String) (required) - the command to start the language server. This could be a javascript file or an executable. __REQUIRED__
-- `arguments` (String[]) (optional) - an array of arguments to pass to the language server
-- `rootFiles` (String) (optional) - a set of files that are treated as the root. When this is specified, Oni will search upward for this, and start the language server in the root folder
-- `configuration` (any) (optional) - additional javascript objects to send to the language server via the `workspace/onConfigurationChanged` event
+- `command` - (String) (required) - The command to start the language server. This could be a javascript file or an executable. __REQUIRED__
+- `arguments` (String[]) (optional) - An array of arguments to pass to the language server
+- `rootFiles` (String) (optional) - A set of files that are treated as the root. When this is specified, Oni will search upward for this, and start the language server in the root folder
+- `configuration` (any) (optional) - Additional javascript objects to send to the language server via the `workspace/onConfigurationChanged` event
 
 An example configuration might be:
 
@@ -69,7 +69,7 @@ For information on setting it up, please refer to the [clangd documentation](htt
 
 ### C#
 
-C# language support is not configured by default, and requires the [oni-language-csharp](https://github.com/bryphe/oni-language-csharp) plugin, which provides langauge capabilities for both .NET and Mono.
+C# language support is not configured by default, and requires the [oni-language-csharp](https://github.com/bryphe/oni-language-csharp) plugin, which provides language capabilities for both .NET and Mono.
 
 Follow the [installation instructions](https://github.com/bryphe/oni-language-csharp#usage) to get started.
 
