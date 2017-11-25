@@ -213,7 +213,7 @@ There are some settings to control this behavior:
    Set to `true` to show scope information for a token. This is helpful when figuring out what to set for the `scope` value for `editor.tokenColors`.
 
 - **language.<language-name>.textMateGrammar**
-   This allows you to set a path to a TextMate grammar file for a particular language. This can either be a `string`, in which case it should be the path to the relevant file, or a dictionary of extension to grammar file - for example: `"language.javascript.textMateGrammar: { "js": "~/textmate-grammars/js.tmLanguage.json", "jsx": "~/textmate-grammars/jsx.tmLanguage.json" }`.
+   This allows you to set a path to a TextMate grammar file for a particular language. This can either be a `string`, in which case it should be the path to the relevant file, or a dictionary of extension to grammar file - for example: `"language.javascript.textMateGrammar: { ".js": "~/textmate-grammars/js.tmLanguage.json", ".jsx": "~/textmate-grammars/jsx.tmLanguage.json" }`.
 
 SublimeText also has a great overview of how TextMate [scopes](https://www.sublimetext.com/docs/3/scope_naming.html) work.
 
