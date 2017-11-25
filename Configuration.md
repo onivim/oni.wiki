@@ -8,6 +8,8 @@
    - [`tabs`](#tabs)
    - [`environment`](#environment)
    - [`language`](#language)
+   - [`experimental`](#experimental)
+     - [TextMate Highlighting](#textmate-highlighting)
    - [Clipboard Integration](#clipboard-integration)
 - [Programmability](#Programmability)
    - [Examples](#examples)
@@ -190,6 +192,28 @@ Config options are organized by namespaces.  The full default configuration can 
 ### `language`
 
 See the [Language-Support](https://github.com/onivim/oni/wiki/Language-Support) entry for more information on configuring language settings.
+
+### `experimental`
+
+Experimental features are in-progress features that are still undergoing development and testing. These features are off by default, in order to maintain stability.
+
+#### TextMate highlighting
+
+Oni will feature syntax highlighting based on [TextMate Grammars](https://manual.macromates.com/en/language_grammars). These offer more 'smarts' about the language keywords, versus the out-of-box Vim syntax regions.
+
+There are some settings to control this behavior:
+
+- **experimental.editor.textMateHighlighting.enabled** (default: `false`)  
+    Set to `true` to turn on textmate highlighting.
+
+- **editor.tokenColors** - an array of optional overrides, ex: `[{ scope: "variable.object"}, settings: "Identifier" }]`. 
+    Currently, `settings` must correspond to a Vim highlight group, and scope must correspond to a TextMate scope. This configuration is only used when `experimental.editor.textMateHighlighting.enabled` is `true`.
+
+- **experimental.editor.textMateHighlighting.debugScopes** (default: `false)
+   Set to `true` to show scope information for a token. This is helpful when figuring out what to set for the `scope` value for `editor.tokenColors`.
+
+- **language.<language-name>.textMateGrammar**
+   This allows you to set a path to a TextMate grammar file for a particular language. This can either be a `string`, in which case it should be the path to the relevant file, or a dictionary of extension to grammar file - for example: `"language.javascript.textMateGrammar: { "js": "~/textmate-grammars/js.tmLanguage.json", "jsx": "~/textmate-grammars/jsx.tmLanguage.json" }`.
 
 ### Clipboard Integration
 
