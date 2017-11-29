@@ -148,6 +148,9 @@ Config options are organized by namespaces.  The full default configuration can 
 - **ui.fontSize** (default: Windows `11px`, OSX `11px`, Linux `11px`)  
     Font size for Oni's UI. This currently includes the tab bar font, the status bar font, and the popup menus.
 
+- **ui.fontSmoothing** (default: `'auto'`)
+    Directly sets the `-webkit-font-smoothing` style property on the body element. Available options are `'auto'`, `'none'`, '`antialiased'`, and `'subpixel-antialiased'`. More information at MDN: [font-smooth](https://developer.mozilla.org/en-US/docs/Web/CSS/font-smooth)
+
 - **ui.animations.enabled** (default: `true`)  
     Enable / disable the Oni animation on typing, like cursor motion when typing.
 
