@@ -142,6 +142,9 @@ Config options are organized by namespaces.  The full default configuration can 
 
 ### `ui`
 
+- **ui.colorscheme** (default: "onedark")
+    Colorscheme to theme the UI. Sets the `:colorscheme` value for Vim, and also loads a theme plugin, if available.
+
 - **ui.fontFamily** (default: `"BlinkMacSystemFont, 'Lucida Grande', 'Segoe UI', Ubuntu, Cantarell, sans-serif"`)  
     Font family used by the UI. This currently includes the tab bar font, the status bar font, and the popup menus.
 
