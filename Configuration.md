@@ -123,7 +123,10 @@ Config options are organized by namespaces.  The full default configuration can 
     Opacity of background image.
 
 - **editor.scrollBar.visible** (default: `true`)  
-    Sets whether the buffer scrollbar is visible
+    Sets whether the buffer scrollbar is visible.
+
+- **editor.scrollBar.cursorTick.visible** (default: `true`)  
+    Sets whether the cursor tick within the buffer scrollbar is visible.
 
 - **editor.quickOpen.execCommand** (default: `null`)  
     If specified, executes a custom command to populate the fuzzy finder.  For example, `fzf` or `ls`.  Value should contain a placeholder `${search}` which will be replaced with user's input to fuzzy finder.
