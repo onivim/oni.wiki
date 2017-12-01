@@ -80,7 +80,7 @@ Config options are organized by namespaces.  The full default configuration can 
     Enables / disables system [Clipboard Integration](#clipboard-integration).
 
 - **editor.quickInfo.enabled** (default: `true`)  
-    Enables / disables QuickInfo popup when hovering over known method or variable in a supported file type.
+    Enables / disables QuickInfo popup when hovering over known method or variable in a supported file type. The `editor.quickInfo.show` command can be bound to a key in order to explicitly open it - [Key Bindings](./../API#input)
 
 - **editor.quickInfo.delay** (default: `500`)  
     Delay (in ms) for showing QuickInfo when the cursor is on a term.
