@@ -1,6 +1,7 @@
 - [config.js](#configjs) format
 - [Options](#Options)
    - [`autoUpdate`](#autoUpdate)
+   - [`colors`](#colors)
    - [`oni`](#oni)
    - [`editor`](#editor)
    - [`ui`](#ui)
@@ -50,6 +51,22 @@ Config options are organized by namespaces.  The full default configuration can 
 ### `autoUpdate`
 - **autoUpdate.enabled** (default: `true`)  
     Set whether or not Oni should check for updates on startup.
+
+### `colors`
+
+We do our best to provide a good look-and-feel out-of-the-box for Vim themes, but discerning users will want to have full control of the look-and-feel. Any of the colors that are [available for theming](https://github.com/onivim/oni/blob/master/browser/src/Services/Themes/ThemeManager.ts) can be configured by prefixing `colors.` to the theme color. 
+
+For example, if I wish to override the default tab-bar styles, I can specify:
+```
+"colors.tabs.background": "red",
+"colors.tabs.foreground": "white",
+```
+
+which would result in:
+
+![image](https://user-images.githubusercontent.com/13532591/33503119-596dae6a-d697-11e7-9ff6-df4f2a91e7c6.png)
+
+These settings will take precedence over [themes](https://github.com/onivim/oni/wiki/Theming).
 
 ### `oni`
 - **oni.audio.bellUrl** (default: `null`)  
