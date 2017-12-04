@@ -54,6 +54,8 @@ Config options are organized by namespaces.  The full default configuration can 
 
 ### `colors`
 
+> NOTE: Set your color scheme via the `ui.colorscheme` variable.
+
 We do our best to provide a good look-and-feel out-of-the-box for Vim themes, but discerning users will want to have full control of the look-and-feel. Any of the colors that are [available for theming](https://github.com/onivim/oni/blob/master/browser/src/Services/Themes/ThemeManager.ts) can be configured by prefixing `colors.` to the theme color. 
 
 For example, if I wish to override the default tab-bar styles, I can specify:
