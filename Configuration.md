@@ -257,6 +257,8 @@ The behavior is as follows:
 
 If you have custom behavior or functionality bound to `<C-c>`, `<C-v>` (or `<M-c>`, `<M-v>` on OSX), you may wish to disable this behavior by setting `editor.clipboard.enabled` to `false`.
 
+> NOTE: If you have set your `g:clipboard` to include `unnamedplus` you will have to disable this inside of `Oni` as this can lead to issues when pasting with new line characters.
+
 ## Programmability
 
 You can use the [API](https://github.com/onivim/oni/wiki/API) surface area exposed by the `oni` object in your configuration.
