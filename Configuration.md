@@ -199,7 +199,7 @@ These settings will take precedence over [themes](https://github.com/onivim/oni/
 - **tabs.height** (default: `"2.5em"`)  
     The height of the Oni UI tabs.
 
-- **tabs.height** (default: `"30em"`)  
+- **tabs.width** (default: `"30em"`)  
     The max width of the Oni UI tabs.
 
 - **tabs.wrap** (default: `false`)  
