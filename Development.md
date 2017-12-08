@@ -31,8 +31,8 @@
 
 ### First build
 - Clone the repository: `git clone https://github.com/onivim/oni.git`
-- Update submodules: `git submodule update --init --recursive`
 - `cd oni` to navigate to the root folder
+- Update submodules: `git submodule update --init --recursive`
 - `npm install` to install NPM dependencies
 - `npm run build` to build the project
 - `npm link` to register the `oni` command in the shell, against the local build.
