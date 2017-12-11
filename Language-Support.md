@@ -23,13 +23,13 @@ In general, language options are specified in the form `language.<language-ident
 
 ### Auto-Closing Pairs
 
-Auto-closing pairs is a feature that automatically 'closes' certain characters, for convenience.
+Auto-closing pairs is a feature that automatically 'closes' certain character pairs.
 
 This has two general settings:
 - `autoClosingPairs.enabled` - (boolean) - specifies whether auto-closing pairs are active. Default is `true`.
 - `autoClosingPairs.default` - (AutoClosingPair[]) - specifies the default set of auto-closing pairs, if not overridden by a language setting.
 
-The default set of auto-closing pairs is as follows:
+With the default set of auto-closing pairs defined as:
 ```
     "autoClosingPairs.default": [
         { "open": "{", "close": "}" },
