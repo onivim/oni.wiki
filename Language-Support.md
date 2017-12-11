@@ -3,6 +3,7 @@
 Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/language-server-protocol) to provide common IDE functionality for any arbitrary programming language.  This enables features like code completion, go-to definition, and method signature help.
 
 - [Configuration](#configuration)
+    - [Auto-Closing Pairs](#auto-closing-pairs)
     - [Language Servers](#language-servers)
     - [Other Settings](#other-settings)
 - [Language Notes](#language-notes)
@@ -19,6 +20,25 @@ Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/l
 Language options are configurable via the [configuration](https://github.com/onivim/oni/wiki/Configuration) settings in your `config.js`.
 
 In general, language options are specified in the form `language.<language-identifier>.<option>`, where `language-identifier` corresponds to the file type.
+
+### Auto-Closing Pairs
+
+Auto-closing pairs is a feature that automatically 'closes' certain characters, for convenience.
+
+This has two general settings:
+- `autoClosingPairs.enabled` - (boolean) - specifies whether auto-closing pairs are active. Default is `true`.
+- `autoClosingPairs.default` - (AutoClosingPair[]) - specifies the default set of auto-closing pairs, if not overridden by a language setting.
+
+The default set of auto-closing pairs is as follows:
+```
+    "autoClosingPairs.default": [
+        { "open": "{", "close": "}" },
+        { "open": "[", "close": "]" },
+        { "open": "(", "close": ")" },
+    ],
+```
+
+Auto-closing pairs can be specified per language via the `language.<language-identifier>.autoClosingPairs` setting, in the same format as above.
 
 ### Language Servers
 
