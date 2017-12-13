@@ -117,7 +117,9 @@ These settings will take precedence over [themes](https://github.com/onivim/oni/
     Font size
 
 - **editor.fontFamily** (default: Windows `Consolas`, OSX `Menlo`, Linux `DejaVu Sans Mono`)  
-    Font family
+    Font family. There is a problem on MacOS when a font has multiple typefaces. If you want
+    to select a specific typeface instead of the default one, try using the filename containing
+    the specific typeface, See [this issue](https://github.com/onivim/oni/issues/1059#event-1384056097)
 
 - **editor.fontLigatures** (default: `true`)  
     If true, ligatures are enabled.
