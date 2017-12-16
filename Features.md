@@ -16,7 +16,7 @@ These are all great plugins - but they all have the same fundamental issue that 
 
 ### Entry point
 
-If a [language extension](#language-extensibility) is available for a language, then that language service will be queried as you type, and if there are completions available, those will be presented automatically.
+If a [language support](https://github.com/onivim/oni/wiki/Language-Support) is available for a language, then that language service will be queried as you type, and if there are completions available, those will be presented automatically.
 
 > Out of the box, the supported languages for rich completion are JavaScript & TypeScript. There is no special setup required for JavaScript & TypeScript language completion, but you will get best results by having a `jsconfig.json` or `tsconfig.json` at the root of your project.. You can use an empty json file with `{}` to get the rich completion.
 
