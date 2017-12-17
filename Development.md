@@ -85,6 +85,22 @@ Here's an example of using hot-reloading to edit the cursor (albeit in not very 
 ![cursor-hot-reload](http://i.imgur.com/pabtP0H.gif)
 
 ### Open DevTools
+> Note: some users *may* have issues with the `react-devtools` due to OS permissions.
+to resolve this follow these steps:
+1. Navigate to `chrome://extensions` in _*your browser*_, and find its extension ID, which is a hash string like `fmkadmapgofadopljbjfkapdkoienihi`.
+
+2. Find out filesystem location used by Chrome for storing extensions:
+   
+   * on Windows it is `%LOCALAPPDATA%\Google\Chrome\User Data\Default\Extensions`;
+   on Linux it could be:
+   * `~/.config/google-chrome/Default/Extensions/`
+   * `~/.config/google-chrome-beta/Default/Extensions/`
+   * `~/.config/google-chrome-canary/Default/Extensions/`
+   * `~/.config/chromium/Default/Extensions/`
+   * on macOS it is `~/Library/Application Support/Google/Chrome/Default/Extensions.`
+
+ 3. Once you have found the extension location you will need to grant the current user R&W permissions
+    using `chmod 777 -R path/to/extension` (N.B. the command recursively grants the current user access to the folder and all subfolders)
 
 You can open up Chrome's developer tools at any time using the following steps:
 - `Control+Shift+P` - open command palette
