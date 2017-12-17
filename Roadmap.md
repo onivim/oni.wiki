@@ -11,7 +11,7 @@
             - [x] Signature Help
         - [ ] Validated languages
             - [x] TypeScript / JavaScript
-            - [ ] CSS / LESS
+            - [x] CSS / LESS
             - [ ] Markdown
             - [ ] OCaml / Reason
             - [ ] Python
