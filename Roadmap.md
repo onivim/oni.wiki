@@ -23,14 +23,14 @@
     - [ ] Enhanced syntax highlighting via TextMate themes
 
 - 0.4 Release - new UX (target: 12/15/2017)
-    - [ ] Optimistic updates (improved typing performance)
+    - [x] Optimistic updates (improved typing performance)
     - Externalize wildmenu + cmdline
     - File Explorer
     - Markdown Preview
     - Snippet support
       - Compatibility with VSCode snippets
       - Compatibility with UltiSnips snippets
-    - [ ] Auto-pairs
+    - [x] Auto-pairs
     - [x] Packaged neovim binaries for all platforms
     - Welcome Page
     - Improved whitespace options (#836)
