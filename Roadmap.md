@@ -36,10 +36,9 @@
     - Improved whitespace options (#836)
     - Open Browser Window
     - 'Sneak Mode' overlay
-
-Stretch goals:
+    - [ ] Theming Support
     - Mouse support
-    - Theming support
+
 
 - 0.5 Release (target: 1/31/2017)
     - Version control integration
