@@ -1,4 +1,4 @@
-- 0.3 Release - LSP integration (target: 11/3/2017)
+- 0.3 Release - LSP integration
     - [ ] 'daily-editor-blockers' resolved
     - [ ] Support for Language Servers
         - [ ] Features
@@ -22,7 +22,7 @@
     - [ ] Code lens support
     - [ ] Enhanced syntax highlighting via TextMate themes
 
-- 0.4 Release - new UX (target: 12/15/2017)
+- 0.4 Release - new UX
     - [x] Optimistic updates (improved typing performance)
     - Externalize wildmenu + cmdline
     - File Explorer
@@ -40,7 +40,7 @@
     - Mouse support
 
 
-- 0.5 Release (target: 1/31/2017)
+- 0.5 Release
     - Version control integration
     - Debug protocol support
     - Project configuration support
