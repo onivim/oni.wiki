@@ -1,5 +1,6 @@
 - [config.js](#configjs) format
 - [Options](#Options)
+   - [`autoClosingPairs`](#autoClosingPairs)
    - [`autoUpdate`](#autoUpdate)
    - [`colors`](#colors)
    - [`oni`](#oni)
@@ -47,6 +48,10 @@ module.exports = {
 ## Options
 
 Config options are organized by namespaces.  The full default configuration can be found [here](https://github.com/onivim/oni/blob/master/browser/src/Services/Configuration/DefaultConfiguration.ts).
+
+### `autoClosingPairs`
+
+See [Auto-Closing Pairs](https://github.com/onivim/oni/wiki/Language-Support#auto-closing-pairs) in the [Language Support](https://github.com/onivim/oni/wiki/Language-Support) section.
 
 ### `autoUpdate`
 - **autoUpdate.enabled** (default: `true`)  
