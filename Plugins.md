@@ -2,6 +2,7 @@ Oni does not require the use of a plugin-manager such as pathogen or vundle (alt
 
 - [Installing a Vim Plugin](#installing-a-vim-plugin)
   - [Included Vim Plugins](#included-vim-plugins)
+  - [Incompatible Vim Plugins](#incompatible-vim-plugins)
 - [Installing an Oni Plugin](#installing-an-oni-plugin)
 - [API](#api)
 
@@ -35,6 +36,14 @@ As well as some color-schemes:
 - [onedark.vim](https://github.com/joshdick/onedark.vim)
 
 > __NOTE:__ You can disable these by setting the `oni.useDefaultConfig` configuration value to `false`. See [Configuration](https://github.com/bryphe/oni/wiki/Configuration) for details.
+
+#### Incompatible Vim Plugins
+
+In general, most vim plugins should work with Oni. However, we've found a few that have compatibility issues.
+
+##### Dein
+
+Dein caches the `runtimepath` variable - Oni uses the `runtimepath` to load some custom plugins. This means that if you call `dein#save_state` from your `init.vim`, it will persist Oni's `runtimepaths` as well - this will cause problems if you then try and run terminal vim. See #1163 for more info.
 
 ### Installing an Oni Plugin
 
