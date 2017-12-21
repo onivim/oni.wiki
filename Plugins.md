@@ -47,7 +47,7 @@ Dein caches the `runtimepath` variable - Oni uses the `runtimepath` to load some
 
 Workaround:
 ```viml
-if exists("g:gui_oni")
+if !exists("g:gui_oni")
   call dein#save_state()
 endif
 ```
