@@ -45,6 +45,13 @@ In general, most vim plugins should work with Oni. However, we've found a few th
 
 Dein caches the `runtimepath` variable - Oni uses the `runtimepath` to load some custom plugins. This means that if you call `dein#save_state` from your `init.vim`, it will persist Oni's `runtimepaths` as well - this will cause problems if you then try and run terminal vim. See #1163 for more info.
 
+Workaround:
+```viml
+if exists("g:gui_oni")
+  call dein#save_state()
+endif
+```
+
 ### Installing an Oni Plugin
 
 Installing an Oni plugin is much the same as installing a Vim plugin. However, because they potentially have JavaScript extension code in addition to VimL, you often need to install NPM dependencies.
