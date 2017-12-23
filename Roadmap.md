@@ -13,10 +13,10 @@
             - [x] TypeScript / JavaScript
             - [x] CSS / LESS
             - [ ] Markdown
-            - [ ] OCaml / Reason
+            - [ ] Reason
             - [ ] Python
-            - [ ] C / C++
-            - [ ] C#
+            - [ ] Go
+            - [ ] Flow lang server
     - [x] Fuzzy autocompletion
     - [ ] Refactoring / code action support
     - [ ] Code lens support
