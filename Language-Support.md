@@ -78,6 +78,15 @@ Aside from language servers, there are other settings available for customizing 
 
 JavaScript and TypeScript support is enabled out-of-the-box using the [TypeScript Standalone Server](https://github.com/Microsoft/TypeScript/wiki/Standalone-Server-(tsserver)). No setup and configuration is necessary, however, you will get better results if you use a `tsconfig.json` or a `jsconfig.json` to structure your project.
 
+### Javascript - Flow
+If you would like to add [*flow*](https://github.com/facebook/flow) support (a static type checker for javascript), you will need to add the [*flow-language-server*](https://github.com/flowtype/flow-language-server),
+This can be done by running `yarn global add flow-language-server` or `npm install -g flow-language-server`,
+then adding the following lines to your oni `config.js`
+```js
+  'language.javascript.languageServer.command': 'flow-language-server',
+  'language.javascript.languageServer.arguments': ['--stdio'],
+```
+
 ### C/C++
 
 C and C++ language support is set up by default to use `clangd`, and expects `clangd` available in your path.
