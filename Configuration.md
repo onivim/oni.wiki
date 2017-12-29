@@ -175,6 +175,10 @@ These settings will take precedence over [themes](https://github.com/onivim/oni/
 - **ui.colorscheme** (default: "onedark")
     Colorscheme to theme the UI. Sets the `:colorscheme` value for Vim, and also loads a theme plugin, if available.
 
+- **ui.iconTheme** (default: `seti`)  
+    File icons theme to show in the tabs. They are only displayed if `tabs.mode` is set to `buffer` (`tab` mode not yet supported).
+    If you don't want to have icons, set this option to `null`.
+
 - **ui.fontFamily** (default: `"BlinkMacSystemFont, 'Lucida Grande', 'Segoe UI', Ubuntu, Cantarell, sans-serif"`)  
     Font family used by the UI. This currently includes the tab bar font, the status bar font, and the popup menus.
 
@@ -202,6 +206,9 @@ These settings will take precedence over [themes](https://github.com/onivim/oni/
     Sets the tab style in Oni. `buffers` will show every buffer in its own tab. If you use tabs as part of your Vim workflow, you'll likely want to set this to `tabs`, which will instead only show tabs. To disable Oni's tab UI entirely and revert to the native Vim tab bar, use `native`. To remove both the Oni and Vim tab bar use `hidden`. See #602 and #657 for discussion around this.
 
 > __NOTE:__ `tabs.mode` requires Neovim version `0.2.1` to function correctly.
+
+- **tabs.highlight** (default: `true`)  
+    Highlights the active tab with the current `mode` (`normal, insert, visual...`).
 
 - **tabs.height** (default: `"2.5em"`)  
     The height of the Oni UI tabs.
