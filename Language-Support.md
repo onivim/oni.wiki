@@ -8,7 +8,8 @@ Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/l
     - [Other Settings](#other-settings)
 - [Language Notes](#language-notes)
     - [JavaScript and TypeScript](#javascript-and-typescript)
-	- [JavaScript and Flow](#javascript-and-flow)
+        - [JavaScript and Flow](#javascript-and-flow)
+        - [Javascript and Vue](#javascript-and-vue)
     - [C/C++](#cc)
     - [C#](#c)
     - [Go](#go)
@@ -86,6 +87,15 @@ then adding the following lines to your oni `config.js`
 ```js
   'language.javascript.languageServer.command': 'flow-language-server',
   'language.javascript.languageServer.arguments': ['--stdio'],
+```
+
+### Javascript and Vue
+To add language support for [`vue`](https://github.com/vuejs/vue), the javascript framework and it's filetype,
+you will need to complete the following steps.
+ 1. Run `npm install -g vue-language-server`
+ 2. Add the following to your `config.js`
+```js
+ 'language.vue.languageServer.command':'vls'
 ```
 
 ### C/C++
