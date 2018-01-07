@@ -252,7 +252,7 @@ There are some settings to control this behavior:
 - **editor.tokenColors** - an array of optional overrides, ex: `[{ scope: "variable.object"}, settings: "Identifier" }]`. 
     Currently, `settings` must correspond to a Vim highlight group, and scope must correspond to a TextMate scope. This configuration is only used when `experimental.editor.textMateHighlighting.enabled` is `true`.
 
-- **experimental.editor.textMateHighlighting.debugScopes** (default: `false)
+- **experimental.editor.textMateHighlighting.debugScopes** (default: `false`)
    Set to `true` to show scope information for a token. This is helpful when figuring out what to set for the `scope` value for `editor.tokenColors`.
 
 - **language.<language-name>.textMateGrammar**
