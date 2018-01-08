@@ -8,17 +8,17 @@
 
 ## Windows
 
-- Download the [Oni installer](https://github.com/onivim/oni/releases/download/v0.2.19/Oni-0.2.19-ia32-win.exe) for Windows
+- Download the [Oni installer](https://github.com/onivim/oni/releases/download/v0.2.20/Oni-0.2.20-ia32-win.exe) for Windows
 - Once it is downloaded, run the installer. This will only take a minute.
 - By default, Oni is installed under `C:\Program Files (x86)\Oni` for a 64-bit machine.
 
-A [zip archive](https://github.com/onivim/oni/releases/download/v0.2.19/Oni-0.2.19-ia32-win.zip) is also available if you prefer.
+A [zip archive](https://github.com/onivim/oni/releases/download/v0.2.20/Oni-0.2.20-ia32-win.zip) is also available if you prefer.
 
 > You may want to add Oni to your `%PATH%`, so that from the console, you can open Oni via `oni`
 
 ## Mac
 
-- Download [Oni](https://github.com/onivim/oni/releases/download/v0.2.19/Oni-0.2.19-osx.dmg) for Mac
+- Download [Oni](https://github.com/onivim/oni/releases/download/v0.2.20/Oni-0.2.20-osx.dmg) for Mac
 - Double-click on the archive to expand
 - Drag `Oni.app` to the `Applications` folder
 
@@ -36,23 +36,23 @@ defaults write com.extropy.oni ApplePressAndHoldEnabled -bool false
 
 > If you do not have Neovim, follow the instructions to [Install Neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim) and ensure the 'nvim' binary is available. Version `0.2.1` is required..
 
-- Download the [.deb package (64-bit)](https://github.com/onivim/oni/releases/download/v0.2.19/Oni-0.2.19-amd64-linux.deb)
+- Download the [.deb package (64-bit)](https://github.com/onivim/oni/releases/download/v0.2.20/Oni-0.2.20-amd64-linux.deb)
 - Install the package with `sudo dpkg -i <file>.deb`
 
-A [tar.gz](https://github.com/onivim/oni/releases/download/v0.2.19/Oni-0.2.19-linux.tar.gz) is also available.
+A [tar.gz](https://github.com/onivim/oni/releases/download/v0.2.20/Oni-0.2.20-linux.tar.gz) is also available.
 
 ### Red Hat based distributions (Fedora, CentOS)
 
 > If you do not have Neovim, follow the instructions to [Install Neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim) and ensure the 'nvim' binary is available. Version `0.2.1` is required..
 
-- Download the [.rpm package](https://github.com/onivim/oni/releases/download/v0.2.19/Oni-0.2.19-x86_64-linux.rpm)
+- Download the [.rpm package](https://github.com/onivim/oni/releases/download/v0.2.20/Oni-0.2.20-x86_64-linux.rpm)
 - Install the package with `sudo dnf install <file>.rpm`
 
-A [tar.gz](https://github.com/onivim/oni/releases/download/v0.2.19/Oni-0.2.19-linux.tar.gz) is also available.
+A [tar.gz](https://github.com/onivim/oni/releases/download/v0.2.20/Oni-0.2.20-linux.tar.gz) is also available.
 
 ### Arch based distributions
 
 - Available via the [AUR](https://aur.archlinux.org/packages/oni/)
 - Install the package with `yaourt -S oni`
 
-A [tar.gz](https://github.com/onivim/oni/releases/download/v0.2.19/Oni-0.2.19-linux.tar.gz) is also available.
+A [tar.gz](https://github.com/onivim/oni/releases/download/v0.2.20/Oni-0.2.20-linux.tar.gz) is also available.
