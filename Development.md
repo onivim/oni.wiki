@@ -1,10 +1,15 @@
 - [Setup](#setup)
    - [Install Dependencies](#install-dependencies)
-   - [First Build](#first-build)
-- [Debug build](#debug-build)
-- [Production build](#production-build)
-- [Hot-reload build](#hot-reload-build)
-- [Open DevTools](#open-devtools)
+- [Building](#building)
+    - [First Build](#first-build)
+    - [Debug build](#debug-build)
+    - [Production build](#production-build)
+    - [Hot-reload build](#hot-reload-build)
+- [Debugging](#debugging)
+    - [Open DevTools](#open-devtools)
+- [Architecture](#architecture)
+- [Running Tests](#running-tests)
+- [Tips](#tips)
 
 ## Setup
 
@@ -29,6 +34,8 @@
    - This step will install gcc and the related toolchain containing make
 - `sudo apt install libxkbfile-dev` (this is required for building the `keyboard-layout` module)
 
+## Building
+
 ### First build
 - Clone the repository: `git clone https://github.com/onivim/oni.git`
 - `cd oni` to navigate to the root folder
@@ -39,7 +46,7 @@
 
 Test it out by running `oni` at the command line.
 
-## Debug build
+### Debug build
 
 In order to build a source-map enabled build, you can do the following:
 
@@ -49,7 +56,7 @@ In order to build a source-map enabled build, you can do the following:
 
 Debugging in [VSCode](https://github.com/Microsoft/vscode)?  Default launch configurations are provided for debugging both the Electron main process and Oni application from VSCode.
 
-## Production build
+### Production build
 
 A production build removes sourcemaps and applies minification, so it's worth testing in this config:
 
@@ -57,7 +64,7 @@ A production build removes sourcemaps and applies minification, so it's worth te
 - `npm link` (only needed the first time)
 - `oni`
 
-## Hot-reload build
+### Hot-reload build
 
 The optimal way to debug Oni is to use:
 
@@ -69,13 +76,13 @@ This enables hot-reload of CSS styles, React components, and will automatically 
 
 If you use the hot-reload build of Oni to make changes - you'll end up reloading your editor every time you make a javascript change. For that reason, I recommend keeping two instances open - one for development and one to see the changes.
 
-### Coding instance
+#### Coding instance
 
 - `npm run build` - build latest source
 - `npm link` - (only needed the first time, but this enables the ONI command)
 - `oni` - open the "coding" instance (optional: set a unique colorscheme to differentiate)
 
-### Test instance
+#### Test instance
 
 - `npm run start` - start ONI against the webpack live-reload service - our "running" instance
 
@@ -83,6 +90,8 @@ Then, the flow is to make the code changes in the "coding" instance, and see the
 
 Here's an example of using hot-reloading to edit the cursor (albeit in not very useful ways) in real time:
 ![cursor-hot-reload](http://i.imgur.com/pabtP0H.gif)
+
+## Debugging
 
 ### Open DevTools
 > Note: some users *may* have issues with the `react-devtools` due to OS permissions.
@@ -109,3 +118,50 @@ You can open up Chrome's developer tools at any time using the following steps:
 ![debug tools](https://user-images.githubusercontent.com/13532591/30431261-e30a42cc-9912-11e7-866b-40c88bf6503b.gif)
 
 Chrome's developer tools are great for profiling and debugging - you can read more [here](https://developer.chrome.com/devtools)
+
+## Architecture
+
+At a high-level, Oni is essentially a window manager hosting one or more 'window splits'. That sounds boring, but the stuff the window splits do - like host a `NeovimEditor` - starts to get more interesting!
+
+An important consideration for Oni is to ensure that modules are as independent and orthogonal as possible. Most of the interesting work happens in our `Services` folder, which can be thought of as essentially plugins that are baked into Oni. In fact, many of these could simply be moved out to plugins with no ill effects.
+
+In addition, one major difference between developing for Oni vs a traditional web application is _performance_. Responsiveness and latency are incredibly important in an editor - we want to maintain '60fps' at all times. As we build new features, we need to ensure that they are not regressing performance.
+
+### Pre-reqs
+
+There are a few pieces of technology that Oni relies on - getting familiar with these will help!
+- React
+- Redux
+- RxJS
+- TypeScript
+
+In addition, Oni is heavily inspired by the [flux](https://facebook.github.io/flux/) architecture - unlike a traditional Redux app, we have several independent redux stores, with limited interaction. You can check out what these stores are up to by looking through the Redux devtools.
+
+## Running Tests
+
+Oni has two types of tests:
+- __CiTests__ - these are end-to-end integration tests, running in a live instance of Oni.
+- __Unit Tests__ - these are smaller tests run directly against a unit of code.
+
+In general, unit tests should be preferred, as they are smaller, have less dependencies, and more stable. They help document the usage of code and also help act as a check in keeping our code modular and with a minimal set of dependencies.
+
+### Unit Tests
+
+Unit tests can be run via `npm run test:unit`. We also have an easy way to debug the browser unit tests - you can run `npm run debug:test:unit:browser`, and the test results will show in the console, with the full test source available in the debugger.
+
+### Integration Tests
+
+Integration tests can be found in `test/ci`, and can be run via `npm run test:integration`. Note that you'll need to have built a distribution package via `npm run pack` (OSX/Linux) or `npm run dist:win` (Windows), as the tests are run against the built binary.
+
+You can also run the test by using the `Oni.automation.runTest` API from the console - you just need to pass in the built test path (ie, `oni/lib_test/test/ci/<your test>.js`) - this can be a faster way to iterate. However, some CiTests rely on specific configuration values.
+
+## Tips
+
+- You can use `npm run fix-lint` to fix some lint issues automatically
+- From the developer console, you can access the `Oni` API directly (ie, `Oni.windows.split(1, null)`)
+- Keep PRs small, scoped, and atomic - it's safer and easier to review. Prefer multiple incremental PRs to one giant PR.
+
+We move fast and encourage experimentation! As opposed to maintaining a giant feature branch / PR, we encourage bringing in features that are off-by-default behind an `experimental` flag. In order to get your feature promoted from experimental to on-by-default, the following criteria must be met:
+- The feature and settings are __documented__
+- There are no __blocking bugs__
+- There is test coverage for the feature
