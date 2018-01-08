@@ -17,6 +17,7 @@
 - [Programmability](#Programmability)
    - [Examples](#examples)
 - [init.vim](#initvim) support
+    - [Oni Commands](#oni-commands)
 
 ## config.js
 
@@ -297,3 +298,12 @@ This binds the `<c-enter>` key to run the `oni.recorder.takeScreenshot` method, 
 ## init.vim
 
 In VimL, the `g:gui_oni` variable will be set to `1`, and can be validated with `if exists("g:gui_oni")` in VimL.
+
+### Oni Commands
+
+In addition to the javascript `config.js` bindings, you can also access most Oni functionality from your `init.vim`, via the `OniCommand` function in `ex` mode.
+
+An example is:
+```
+:call OniCommand('oni.about')
+```
