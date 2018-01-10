@@ -114,10 +114,7 @@ These settings will take precedence over [themes](https://github.com/onivim/oni/
     Enables / disables code completion popup when typing in a supported file type.
 
 - **editor.completions.mode** (default `'oni'`)
-    Can be one of `'oni'`, `'hidden'`, or `'native'`:
-        - When set to `'oni'`, uses Oni's completion strategy by default.
-        - When set to `'hidden'`, Oni's completion strategy is not enabled, but Vim's completion menu is externalized.
-        - When set to `'native'`, the native Vim completion strategy is used, with no externalization.
+    Can be one of `'oni'`, `'hidden'`, or `'native'`. `'oni'` uses Oni's default completion strategy, `'hidden'` uses an externalized popupmenu, and `'native'` uses the native Vim popupmenu.
 
 - **editor.errors.slideOnFocus** (default: `true`)  
     Enables / disables showing details when cursor is over an error.
