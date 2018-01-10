@@ -110,8 +110,14 @@ These settings will take precedence over [themes](https://github.com/onivim/oni/
 - **editor.quickInfo.delay** (default: `500`)  
     Delay (in ms) for showing QuickInfo when the cursor is on a term.
 
-- **editor.completions.enabled** (default: `true`)  
+- **editor.completions.enabled** (default: `true`)  _DEPRECATED:_ Use `editor.completions.mode` instead
     Enables / disables code completion popup when typing in a supported file type.
+
+- **editor.completions.mode** (default `'oni'`)
+    Can be one of `'oni'`, `'hidden'`, or `'native'`:
+        - When set to `'oni'`, uses Oni's completion strategy by default.
+        - When set to `'hidden'`, Oni's completion strategy is not enabled, but Vim's completion menu is externalized.
+        - When set to `'native'`, the native Vim completion strategy is used, with no externalization.
 
 - **editor.errors.slideOnFocus** (default: `true`)  
     Enables / disables showing details when cursor is over an error.
