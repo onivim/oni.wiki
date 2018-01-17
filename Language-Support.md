@@ -119,10 +119,6 @@ Go language support depends on the [go-langserver](https://github.com/sourcegrap
 
 > `go-langserver` must be available in your PATH. You can override this by setting the `language.go.languageServer.command` configuration value.
 
-_Known Issues_
-
-- There is no Windows support at the moment - this is being tracked by [sourcegraph/go-langserver#113](https://github.com/sourcegraph/go-langserver/issues/113).
-
 ### Python
 
 Python language support depends on [pyls](https://github.com/palantir/python-language-server) by [Palantir](https://www.palantir.com/), which provides language support for Python. Follow their installation instructions as this language server is not bundled out-of-the-box with Oni.
