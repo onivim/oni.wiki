@@ -2,6 +2,7 @@
 
 Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/language-server-protocol) to provide common IDE functionality for any arbitrary programming language.  This enables features like code completion, go-to definition, and method signature help.
 
+- [Included Language Servers](#included-language-servers)
 - [Configuration](#configuration)
     - [Auto-Closing Pairs](#auto-closing-pairs)
     - [Language Servers](#language-servers)
@@ -16,6 +17,13 @@ Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/l
     - [Python](#python)
     - [Reason and OCaml](#reason-and-ocaml)
 
+## Included Language Servers
+
+Oni comes with a few language servers bundled:
+- HTML - provided by [vscode-html-languageserver-bin](https://github.com/vscode-langservers/vscode-html-languageserver-bin)
+- CSS/LESS/SASS - provided by [vscode-css-languageserver-bin](https://github.com/vscode-langservers/vscode-css-languageserver-bin)
+- JavaScript/TypeScript - provided by [typescript](https://github.com/microsoft/typescript)'s [Standalone Server](https://github.com/Microsoft/TypeScript/wiki/Standalone-Server-%28tsserver%29)
+- Reason / OCaml - provided by [ocaml-language-server](https://github.com/freebroccolo/ocaml-language-server)
 
 ## Configuration
 
