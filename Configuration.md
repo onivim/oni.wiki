@@ -217,10 +217,10 @@ These settings will take precedence over [themes](https://github.com/onivim/oni/
 - **tabs.height** (default: `"2.5em"`)  
     The height of the Oni UI tabs.
 
-- **tabs.showFileIcon** (default: `true`)
+- **tabs.showFileIcon** (default: `true`)  
     When `true`, show a file icon in the tab.
 
-- **tabs.showIndex** (default: `false`)
+- **tabs.showIndex** (default: `false`)  
     When `true`, show the index alongside the tab. Applies to both 'buffer' and 'tab' settings for (`'tabs.mode'`).
 
 - **tabs.width** (default: `"30em"`)  
