@@ -280,6 +280,19 @@ There are some settings to control this behavior:
 
 SublimeText also has a great overview of how TextMate [scopes](https://www.sublimetext.com/docs/3/scope_naming.html) work.
 
+#### Externalised Command Line
+
+To use the externalised commandline set the following options, the commandline employs Icons to replace `/` and `?` for searching to use these icons set the icons options to true.
+
+```js
+  'experimental.commandline.mode': true,
+  'experimental.commandline.icons': true,
+```
+
+#### Externalised Wild Menu
+
+To use the externalised wild menu set `'experimental.wildmenu.mode': true,` this can be navigated through using the value of the `wildchar` which defaults to `<tab>`
+
 ### Clipboard Integration
 
 Oni, by default, integrates with the system clipboard. This is controlled by the `editor.clipboard.enabled` option.
