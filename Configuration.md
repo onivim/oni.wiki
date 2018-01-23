@@ -76,6 +76,16 @@ which would result in:
 
 These settings will take precedence over [themes](https://github.com/onivim/oni/wiki/Theming).
 
+#### `Hover Tooltip`
+Colors for the hover tooltip can also be configured in the oni `config.js`
+Available options are:
+1. `editor.hover.title.foreground: HEXVALUE`
+1. `editor.hover.title.background: HEXVALUE`
+1. `editor.hover.contents.foreground: HEXVALUE`
+1. `editor.hover.contents.background: HEXVALUE`
+1. `editor.hover.codeblock.foreground: HEXVALUE`
+1. `editor.hover.codeblock.background: HEXVALUE`
+
 ### `oni`
 - **oni.audio.bellUrl** (default: `null`)  
     Set a custom sound effect for the `bell` (`:help bell`). The value should be an _absolute path_ to a supported audio file, such as a WAV file.
