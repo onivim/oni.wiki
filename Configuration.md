@@ -1,4 +1,5 @@
 - [config.js](#configjs) format
+    - [Workspace Configuration](#workspace-configuration)
 - [Options](#Options)
    - [`autoClosingPairs`](#autoClosingPairs)
    - [`autoUpdate`](#autoUpdate)
@@ -45,6 +46,14 @@ module.exports = {
     "editor.completions.enabled": true
 }
 ```
+
+### Workspace Configuration
+
+Oni will also load a workspace configuration when opening a workspace folder. The configuration must be located at the root of the workspace, in a `.oni` folder.
+
+For example, if my workspace is located at `/my-project`, the per-workspace configuration must be located at `/my-project/.oni/config.js`.
+
+The workspace configuration takes precedence over per-user configuration.
 
 ## Options
 
