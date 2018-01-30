@@ -39,7 +39,7 @@ defaults write com.extropy.oni ApplePressAndHoldEnabled -bool false
 - Download the [.deb package (64-bit)](https://github.com/onivim/oni/releases/download/v0.2.21/Oni-0.2.21-amd64-linux.deb)
 - Install the package with `sudo dpkg -i <file>.deb`
 
-A [tar.gz](https://github.com/onivim/oni/releases/download/v0.2.21/Oni-0.2.21-linux.tar.gz) is also available.
+A [tar.gz](https://github.com/onivim/oni/releases/download/v0.2.21/Oni-0.2.21-x64-linux.tar.gz) is also available.
 
 ### Red Hat based distributions (Fedora, CentOS)
 
@@ -48,11 +48,11 @@ A [tar.gz](https://github.com/onivim/oni/releases/download/v0.2.21/Oni-0.2.21-li
 - Download the [.rpm package](https://github.com/onivim/oni/releases/download/v0.2.21/Oni-0.2.21-x86_64-linux.rpm)
 - Install the package with `sudo dnf install <file>.rpm`
 
-A [tar.gz](https://github.com/onivim/oni/releases/download/v0.2.21/Oni-0.2.21-linux.tar.gz) is also available.
+A [tar.gz](https://github.com/onivim/oni/releases/download/v0.2.21/Oni-0.2.21-x64-linux.tar.gz) is also available.
 
 ### Arch based distributions
 
 - Available via the [AUR](https://aur.archlinux.org/packages/oni/)
 - Install the package with `yaourt -S oni`
 
-A [tar.gz](https://github.com/onivim/oni/releases/download/v0.2.21/Oni-0.2.21-linux.tar.gz) is also available.
+A [tar.gz](https://github.com/onivim/oni/releases/download/v0.2.21/Oni-0.2.21-x64-linux.tar.gz) is also available.
