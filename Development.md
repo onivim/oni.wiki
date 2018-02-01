@@ -40,7 +40,7 @@
 - Clone the repository: `git clone https://github.com/onivim/oni.git`
 - `cd oni` to navigate to the root folder
 - Update submodules: `git submodule update --init --recursive`
-- `npm install` to install NPM dependencies
+- `yarn install` to install the project dependencies (If `yarn` is not installed, use `npm install -g yarn`).
 - `npm run build` to build the project
 - `npm link` to register the `oni` command in the shell, against the local build.
 
