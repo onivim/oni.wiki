@@ -14,7 +14,7 @@
    - [`experimental`](#experimental)
      - [TextMate Highlighting](#textmate-highlighting)
    - [Clipboard Integration](#clipboard-integration)
-- [Key Bindings](./../API#input)
+- [Key Bindings](https://github.com/onivim/oni/wiki/API#input)
 - [Programmability](#Programmability)
    - [Examples](#examples)
 - [init.vim](#initvim) support
