@@ -13,4 +13,4 @@ Oni [Roadmap](Roadmap)
  - [Development](Development) - How to build & debug Oni
 
 ### Architecture
- - [Input Management](Input Management) - overview of Oni's input model
+ - [Input Model](Architecture-Input-Model) - overview of Oni's input model
