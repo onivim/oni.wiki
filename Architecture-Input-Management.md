@@ -1,4 +1,4 @@
-# Architecture: Input Management
+# Input Management
 
 ## Introduction
 
@@ -8,7 +8,7 @@ In general, all the formats allow for the _binding_ between a key sequence (a ke
 
 An interesting scheme is [Emacs](https://www.masteringemacs.org/article/mastering-key-bindings-emacs), in which each key bindings are programmatically defined in LISP, offering a wide range of customization. Keymaps (relationships between key sequences and actions) are grouped by _mode_, and there is a very wide-range of flexibility in definining these. However, the programmatic approach has the disadvantage that there is a higher learning curve to setting key bindings. 
 
-## Oni's Input Management Model
+## Motivation for Oni's Input Model
 
 Oni's input model is heavily influenced by [Emacs](https://www.gnu.org/software/emacs/manual/html_node/elisp/Key-Binding-Commands.html) model - programmatic key bindings - because these offer the most flexibility and power to the user, and we are making the same set of trade-offs.
 
@@ -58,7 +58,7 @@ There are a couple of tools that we can use to help users in these cases:
 - An ability to _execute Neovim commands_ as an _action_, ie: `Oni.input.bind("<C-enter>", Oni.actions.neovimCommandAction(":wq"), Oni.filters.normalMode)`
 - An ability to _execute Oni commands from Neovim_ via Viml, like: `:OniCommand("recorder.takeScreenshot")`. This does not allow the full flexibility of calling into functions, but it provides a stop-gap for many useful behaviors.
 
-## Architecture
+## Runtime input handling
 
 Once the input bindings are configured above, it's __showtime__.
 
@@ -67,9 +67,6 @@ The input handling happens in three phases - _Initiation_, _Resolution_, and _Ex
 ### Initiation
 
 We receive a DOM `KeyboardEvent` notifying us that a key was pressed. We do some handling here for IME (Input Method Editor) and dead keys, in terms of _when_ to dispatch the event (ideally, we'd just hand-off the event with every `keydown`, but that isn't the right behavior for a case like dead keys). Once we have the event, and realize we need to act on it, we pass it on to the _Resolution_ phase.
-
-Some places in the code where this is handled:
-TODO
 
 ### Resolution
 
