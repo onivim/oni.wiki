@@ -151,7 +151,7 @@ Unit tests can be run via `npm run test:unit`. We also have an easy way to debug
 
 ### Integration Tests
 
-Integration tests can be found in `test/ci`, and can be run via `npm run test:integration`. Note that you'll need to have built a distribution package via `npm run pack` (OSX/Linux) or `npm run dist:win` (Windows), as the tests are run against the built binary.
+Integration tests can be found in `test/ci`, and can be run via `npm run test:integration`. 
 
 You can also run the test by using the `Oni.automation.runTest` API from the console - you just need to pass in the built test path (ie, `oni/lib_test/test/ci/<your test>.js`) - this can be a faster way to iterate. However, some CiTests rely on specific configuration values.
 
