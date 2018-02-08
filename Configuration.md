@@ -13,6 +13,7 @@
    - [`language`](#language)
    - [`experimental`](#experimental)
      - [TextMate Highlighting](#textmate-highlighting)
+     - [Markdown Preview](#markdown-preview)
    - [Clipboard Integration](#clipboard-integration)
 - [Key Bindings](https://github.com/onivim/oni/wiki/API#input)
 - [Programmability](#Programmability)
@@ -308,7 +309,7 @@ Enable the preview of markdown files on a side panel:
 
 The window is opened by default, to toggle it you can define a keybinding, e.g.:
 
-```
+```js
 const activate = (oni) => {
    // access the Oni plugin API here
 ...
