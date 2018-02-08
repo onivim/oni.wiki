@@ -135,4 +135,4 @@ Python language support depends on [pyls](https://github.com/palantir/python-lan
 
 ### Reason and OCaml
 
-Oni comes with `ocaml-language-server` out-of-the-box, however, make sure you have the other [pre-requisites installed](https://reasonml.github.io/guide/editor-tools/global-installation/#recommended-through-npmyarn) and that merlin is configured properly.
+Oni comes with `ocaml-language-server` out-of-the-box, however, make sure you have the other [pre-requisites installed](https://reasonml.github.io/docs/en/global-installation.html#recommended-through-npm-yarn) and that merlin is configured properly.
