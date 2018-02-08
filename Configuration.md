@@ -12,6 +12,7 @@
    - [`environment`](#environment)
    - [`language`](#language)
    - [`experimental`](#experimental)
+     - [Sidebar](#sidebar)
      - [TextMate Highlighting](#textmate-highlighting)
      - [Markdown Preview](#markdown-preview)
    - [Clipboard Integration](#clipboard-integration)
@@ -269,6 +270,14 @@ See the [Language-Support](https://github.com/onivim/oni/wiki/Language-Support) 
 ### `experimental`
 
 Experimental features are in-progress features that are still undergoing development and testing. These features are off by default, in order to maintain stability.
+
+#### Sidebar
+
+Enable a sidebar on the left side, containing a File Explorer and other useful features:
+
+```js
+  "experimental.sidebar.enabled": true
+```
 
 #### TextMate highlighting
 
