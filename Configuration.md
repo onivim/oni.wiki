@@ -298,6 +298,25 @@ To use the externalised commandline set the following options, the commandline e
   'experimental.commandline.icons': true,
 ```
 
+#### Markdown Preview
+
+Enable the preview of markdown files on a side panel:
+
+```js
+  "experimental.markdownPreview.enabled": true
+```
+
+The window is opened by default, to toggle it you can define a keybinding, e.g.:
+
+```
+const activate = (oni) => {
+   // access the Oni plugin API here
+...
+   oni.input.bind("<f8>", "markdown.togglePreview")
+...
+};
+```
+
 #### Externalised Wild Menu
 
 To use the externalised wild menu set `'experimental.wildmenu.mode': true,` this can be navigated through using the value of the `wildchar` which defaults to `<tab>`
