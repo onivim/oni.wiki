@@ -1,8 +1,8 @@
 - [config.js](#configjs) format
     - [Workspace Configuration](#workspace-configuration)
-- [Options](#Options)
-   - [`autoClosingPairs`](#autoClosingPairs)
-   - [`autoUpdate`](#autoUpdate)
+- [Options](#options)
+   - [`autoClosingPairs`](#autoclosingpairs)
+   - [`autoUpdate`](#autoupdate)
    - [`colors`](#colors)
    - [`oni`](#oni)
    - [`editor`](#editor)
@@ -17,7 +17,7 @@
      - [Markdown Preview](#markdown-preview)
    - [Clipboard Integration](#clipboard-integration)
 - [Key Bindings](https://github.com/onivim/oni/wiki/API#input)
-- [Programmability](#Programmability)
+- [Programmability](#programmability)
    - [Examples](#examples)
 - [init.vim](#initvim) support
     - [Oni Commands](#oni-commands)
