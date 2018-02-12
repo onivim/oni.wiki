@@ -1,4 +1,5 @@
-Release:
+# Release
+
     - 0.3.1 - ETA 3/5 - Goals:
         - Externalize wildmenu + cmdline enabled
         - Markdown preview enabled
@@ -23,7 +24,8 @@ Release:
             - Tutor pane / interactive tutor
             - Coach / 'vimlint'
 
-On-deck:
+# On-deck
+
     - Additional tutorials
     - Embedded browser
         - Neovim as editor
@@ -35,7 +37,8 @@ On-deck:
     - Documentation / Education
         - youtube videos for customization
 
-Backlog:
+# Backlog
+
     - Plugin manager
         - installer
             - npm strategy
@@ -58,7 +61,8 @@ Backlog:
     - Enhanced vimtutor
     - Remote support (#247)
 
-Completed:
+# Completed
+
     - 0.3
         - [x] Theming Support
         - [x] File Explorer
