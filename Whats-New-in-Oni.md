@@ -1,6 +1,6 @@
 # What's New in Oni
 
-## v0.3.0
+## v0.3.0 - 2/12/2018
 
 ![screenshot-darwin 3](https://user-images.githubusercontent.com/13532591/36125749-19cee696-100a-11e8-8877-fb95f05ca139.png)
 
@@ -69,7 +69,7 @@
     - Markdown Preview: Test coverage (#1415 - thanks @TalAmuyal!)
     - Textmate Highlighting: We now synchronize token colors from neovim (#1481, #1485)
 
-## v0.2.21
+## v0.2.21 - 1/29/2018
 
 - __Showcase__
   - Recent files menu by @Akin909  (accessible by <Control+Tab>):
