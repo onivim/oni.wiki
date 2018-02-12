@@ -6,10 +6,6 @@
 
 ## v0.2.21
 
-###  [Installation Guide](https://github.com/onivim/oni/wiki/Installation-Guide)
-
-#### What's new?
-
 - __Showcase__
   - Recent files menu by @Akin909  (accessible by <Control+Tab>):
 
