@@ -4,6 +4,71 @@
 
 ---
 
+- __Enhancements__
+    - [nord](https://github.com/arcticicestudio/nord) colorscheme by [arcticicestudio](https://arcticicestudio.github.io) is now the default
+    - Sidebar is enabled by default (#1392)
+    - QuickOpen menu now has scrollbars (#1352)
+    - Initial implementation of sneak-mode (#1376)
+    - Auto-detection of project root workspace (#1402)
+    - Add 'empty experience' for explorer and search (#1410)
+    - Sidebar: RipGrep search integration (#1394, #1428, #1448, #1451, #1522)
+    - Sidebar: Add toggle functionality (#1477, #1508)
+    - Show reverse bindings in menu (#1481)
+    - Add `Control+G` binding by default for Sneak mode
+    - Add `Control+Shift+F`/`Meta+Shift+F` binding for find-in-files (#1482)
+    - Error Handling: We now have error boundaries on window splits (#1493)
+
+- __Bug Fixes__
+    - Add overflow handling to buffer layers (#1391)
+    - Fixed workspace open regressions (#1393)
+    - Fix OCaml LSP and diagnostic typo (#1404 - thanks @Akin909!)
+    - Fix behavior of top highlight when navigating between explorer and sidebar
+    - Styling fixes (#1417, #1418)
+    - Fix issue with window number error removing buffer bar highlight (#1419 - thanks @Akin909!)
+    - Fix regression in enter/space keys (#1423)
+    - Fix default config to match new colorscheme (#1429 - thanks @CrossR!)
+    - Fix measurement issue with hover UX (#1318 - thanks @Akin909!)
+    - Auto-Closing Pairs: Fix quote auto-insertion (#1375 - thanks @CrossR!)
+    - Fix keys in Buffer Scrollbar (#1450)
+    - Completion: Fix exception when no `__provider` is available (#1457)
+    - Completion: Fix exception when a completion provider returns null (#1516)
+    - Fix click window behavior (#1468)
+    - Explorer: Fix overflow handling (#1473)
+    - Tab Bar: Add inner name component to truncate long names (#1489 - thanks @Akin909!)
+    - Windows Installer: Stop waiting for Oni instance at end of install (#1500 - thanks @CrossR!)
+    - Fix null exception in `handleInput` on buffer (#1501)
+    - Fix exception when navigating window splits (#1499 - thanks @Akin909!)
+    - Fix exception when cancel out of open file dialog (#1514 - thanks @CrossR!)
+
+
+- __Dependencies__
+    - Upgrade to electron 1.82-beta5(#1422)
+
+- __Development Experience__
+    - Prettier is now added by default when committing (thanks @Akin909!)
+    - Easier to add configuration settings for CiTests (#1401)
+    - CiTests can now be run against local build instead of packed build (#1456)
+    - Fixed regression in react/redux devtools after upgrading eelectron (#1467)
+    - Failed test messages are shown at the bottom of the log (#1474 - thanks @someguynamedmatt!)
+    - Add checks in CiTests to fail if there are any errors (#1491)
+    - Add `package.json` to `prettierignore` (#1497 - thanks @Akin909!)
+    - Address hanging tests by killing any hanging instances prior to each run (#1505, #1511, #1517)
+    - Added `.nvmrc` with node@9 (#1510 - thanks @#someguynamedmatt!)
+    - Enable `npm run build-debug` (#1515)
+
+- __API__
+    - Input: There is now a reverse-lookup API, to get check for bindings per command (#1365)
+    - Window Manager: Add methods to allow for showing / hiding / toggling / focusing Oni-managed window splits (and resize later!) (#1449)
+
+- __Experimental__
+    - Oni now has a  notification API (off-by-default for this release, but will be on for future ones) (#1503, #1504, #1526)
+    - Notifications: Show unhandled errors / rejections (#1494)
+    - Welcome screen has Vim navigation
+    - Sidebar: Marks Pane (#1388, #1430, #1466)
+    - Sidebar: Plugin Pane (#1431, #1452)
+    - Markdown Preview: Test coverage (#1415 - thanks @TalAmuyal!)
+    - Textmate Highlighting: We now synchronize token colors from neovim (#1481, #1485)
+
 ## v0.2.21
 
 - __Showcase__
