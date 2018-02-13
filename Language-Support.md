@@ -97,7 +97,7 @@ then adding the following lines to your oni `config.js`
   'language.javascript.languageServer.arguments': ['--stdio'],
 ```
 
-### Javascript and Vue
+### JavaScript and Vue
 To add language support for [`vue`](https://github.com/vuejs/vue), the javascript framework and it's filetype,
 you will need to complete the following steps.
  1. Run `npm install -g vue-language-server`
