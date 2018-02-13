@@ -280,8 +280,8 @@ Enable a sidebar on the left side, containing a File Explorer and other useful f
 To use the externalised commandline set the following options, the commandline employs Icons to replace `/` and `?` for searching to use these icons set the icons options to true.
 
 ```js
-  'experimental.commandline.mode': true,
-  'experimental.commandline.icons': true,
+  'commandline.mode': true,
+  'commandline.icons': true,
 ```
 
 #### Externalised Wild Menu
