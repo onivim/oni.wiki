@@ -1,4 +1,4 @@
-# Release
+# Upcoming
 
 - 0.3.1 - ETA 3/5 - Goals:
     - Externalize wildmenu + cmdline enabled
