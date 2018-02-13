@@ -11,8 +11,8 @@
    - [`tabs`](#tabs)
    - [`environment`](#environment)
    - [`language`](#language)
+   - [Sidebar](#sidebar)
    - [`experimental`](#experimental)
-     - [Sidebar](#sidebar)
      - [TextMate Highlighting](#textmate-highlighting)
      - [Markdown Preview](#markdown-preview)
    - [Clipboard Integration](#clipboard-integration)
@@ -267,17 +267,31 @@ Available options are:
 
 See the [Language-Support](https://github.com/onivim/oni/wiki/Language-Support) entry for more information on configuring language settings.
 
-### `experimental`
-
-Experimental features are in-progress features that are still undergoing development and testing. These features are off by default, in order to maintain stability.
-
-#### Sidebar
+### Sidebar
 
 Enable a sidebar on the left side, containing a File Explorer and other useful features:
 
 ```js
-  "experimental.sidebar.enabled": true
+  "sidebar.enabled": true
 ```
+
+### Externalised Command Line
+
+To use the externalised commandline set the following options, the commandline employs Icons to replace `/` and `?` for searching to use these icons set the icons options to true.
+
+```js
+  'experimental.commandline.mode': true,
+  'experimental.commandline.icons': true,
+```
+
+#### Externalised Wild Menu
+
+To use the externalised wild menu set `'wildmenu.mode': true,` this can be navigated through using the value of the `wildchar` which defaults to `<tab>`.
+
+
+### `experimental`
+
+Experimental features are in-progress features that are still undergoing development and testing. These features are off by default, in order to maintain stability.
 
 #### TextMate highlighting
 
@@ -299,15 +313,6 @@ There are some settings to control this behavior:
 
 SublimeText also has a great overview of how TextMate [scopes](https://www.sublimetext.com/docs/3/scope_naming.html) work.
 
-#### Externalised Command Line
-
-To use the externalised commandline set the following options, the commandline employs Icons to replace `/` and `?` for searching to use these icons set the icons options to true.
-
-```js
-  'experimental.commandline.mode': true,
-  'experimental.commandline.icons': true,
-```
-
 #### Markdown Preview
 
 Enable the preview of markdown files on a side panel:
@@ -326,10 +331,6 @@ const activate = (oni) => {
 ...
 };
 ```
-
-#### Externalised Wild Menu
-
-To use the externalised wild menu set `'experimental.wildmenu.mode': true,` this can be navigated through using the value of the `wildchar` which defaults to `<tab>`
 
 ### Clipboard Integration
 
