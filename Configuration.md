@@ -11,7 +11,8 @@
    - [`tabs`](#tabs)
    - [`environment`](#environment)
    - [`language`](#language)
-   - [Sidebar](#sidebar)
+   - [`sidebar`](#sidebar)
+   - [Externalised Command Line](#externalised-command-line)
    - [`experimental`](#experimental)
      - [TextMate Highlighting](#textmate-highlighting)
      - [Markdown Preview](#markdown-preview)
@@ -267,27 +268,25 @@ Available options are:
 
 See the [Language-Support](https://github.com/onivim/oni/wiki/Language-Support) entry for more information on configuring language settings.
 
-### Sidebar
+### `sidebar`
 
-Enable a sidebar on the left side, containing a File Explorer and other useful features:
+Enable a sidebar on the left side, containing a File Explorer and other useful features.
 
-```js
-  "sidebar.enabled": true
-```
+- **sidebar.enabled** (default: `true`)  
+    If the sidebar should be enabled or not.   
 
 ### Externalised Command Line
 
 To use the externalised commandline set the following options, the commandline employs Icons to replace `/` and `?` for searching to use these icons set the icons options to true.
-
-```js
-  'commandline.mode': true,
-  'commandline.icons': true,
-```
+- **commandline.mode** (default: `true`)  
+    If the externalised commandline should be enabled or not. 
+- **commandline.icons** (default: `true`)  
+    If the externalised commandline should have icons for different operations or not. 
 
 #### Externalised Wild Menu
 
-To use the externalised wild menu set `'wildmenu.mode': true,` this can be navigated through using the value of the `wildchar` which defaults to `<tab>`.
-
+- **wildmenu.mode** (default: `true`)  
+    If the externalised wild menu should be enabled or not.  
 
 ### `experimental`
 
