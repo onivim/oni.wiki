@@ -16,7 +16,7 @@
         - Generalize preview API
         - JS live preview
         - React live preview
-        - Mocha live preview
+        - Unit testing live preview
 
 - 0.4.0 - ??
     - Enhanced tutorial experience
