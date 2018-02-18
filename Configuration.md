@@ -9,6 +9,7 @@
    - [`ui`](#ui)
    - [`statusbar`](#statusbar)
    - [`tabs`](#tabs)
+   - [`workspace`](#workspace)
    - [`environment`](#environment)
    - [`language`](#language)
    - [`sidebar`](#sidebar)
@@ -250,6 +251,17 @@ Available options are:
 
 - **tabs.wrap** (default: `false`)  
     If the tabs in the Oni UI should wrap or not once the screen is full.
+
+### `workspace`
+
+Oni currently persists the last opened workspace directory on subsequent sessions,
+To change oni's workspace settings use the following option
+- **'workspace.autoDetectWorkspace'** (default: `noworkspace`): 
+	This options sets oni to detect the workspace/ project root based on markers such as a `.git` file or `package.json`,
+	`build.xml` etc. If set to `noworkspace` Oni will only change workspace if there is none available. if set to `never`
+	oni will not autodetect project roots and finally if set to `always` oni will change the project root to match the 			current buffer open in one.
+- **'workspace.autoDetectRootFiles'** (default: `[".git","node_modules",".svn","package.json",".hg",".bzr","build.xml"]`)
+This option allows the user to specify which files are used to denote the project root.
 
 ### `environment`
 - **environment.additionalPaths** (default: `[]` on Windows, `['/usr/bin', '/usr/local/bin']` on OSX and Linux) 
