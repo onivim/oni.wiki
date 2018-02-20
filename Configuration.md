@@ -13,7 +13,7 @@
    - [`environment`](#environment)
    - [`language`](#language)
    - [`sidebar`](#sidebar)
-   - [Externalised Command Line](#externalised-command-line)
+   - [`externalised command line`](#externalised-command-line)
    - [`experimental`](#experimental)
      - [TextMate Highlighting](#textmate-highlighting)
      - [Markdown Preview](#markdown-preview)
