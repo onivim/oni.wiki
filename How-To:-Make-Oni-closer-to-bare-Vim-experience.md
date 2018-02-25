@@ -1,6 +1,8 @@
 Oni by default overrides some configurations to provide an IDE-like experience, here follows a method to strip Oni to make it behave more like vim:
 
 ```js
+// .oni/config.js
+
 const activate = (oni) => {
   oni.input.unbind("<c-g>") // make C-g work as expected in vim
   oni.input.bind("<s-c-g>", () => oni.commands.executeCommand("sneak.show")) // You can rebind Oni's behaviour to a new keybinding
@@ -22,6 +24,8 @@ module.exports = {
 Since we're not loading Oni's `init.vim` defaults, prepend and adjust these lines to your `init.vim`:
 
 ```viml
+" init.vim
+
 set nocompatible              " be iMproved, required
 filetype off                  " required
 
