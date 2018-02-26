@@ -100,23 +100,3 @@ quickOpen.openFileVertical
 quickOpen.show
 quickOpen.showBufferLines
 ```
-
-### recorder
-
-The `recorder` API enables the taking a screenshot or recording a video. The output defaults to the temporary directory `os.tmpdir()`, but can be overridden via the `recorder.outputPath` option.
-
-#### isRecording
-
-Returns `true` if a recording is in progress, `false` otherwise.
-
-#### startRecording
-
-Starts a `.webm` recording.
-
-#### stopRecording
-
-Stops a `.webm` recording, and saves the file in `recorder.outputPath`.
-
-#### takeScreenshot
-
-Saves a `.png` screenshot in `recorder.outputPath`.
