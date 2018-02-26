@@ -1,4 +1,4 @@
-> __NOTE:__ This documentation is a WIP. The current API is defined in [Plugins/API/Oni.ts](https://github.com/bryphe/oni/blob/master/browser/src/Plugins/Api/Oni.ts)
+> See the full API docs at: https://onivim.github.io/oni-api/
 
 - [Introduction](#Introduction)
 - [API Methods](#api-methods)
@@ -120,10 +120,3 @@ Stops a `.webm` recording, and saves the file in `recorder.outputPath`.
 #### takeScreenshot
 
 Saves a `.png` screenshot in `recorder.outputPath`.
-
-## Accessing the API
-
-There are a few ways to access the API:
-- __Developer:__ Through the developer tools - there is a global `Oni` object exposed.
-- __Configuration:__ Through the `activate` method in `config.js`.
-- __Plugin:__ Through the `activate` method in a plugin's entry point.
