@@ -56,6 +56,8 @@ In order to build a source-map enabled build, you can do the following:
 
 Debugging in [VSCode](https://github.com/Microsoft/vscode)?  Default launch configurations are provided for debugging both the Electron main process and Oni application from VSCode.
 
+> __NOTE:__ You can also launch Oni via `npm run launch`.
+
 ### Production build
 
 A production build removes sourcemaps and applies minification, so it's worth testing in this config:
@@ -63,6 +65,8 @@ A production build removes sourcemaps and applies minification, so it's worth te
 - `npm run build`
 - `npm link` (only needed the first time)
 - `oni`
+
+> __NOTE:__ You can also launch Oni via `npm run launch`.
 
 ### Hot-reload build
 
