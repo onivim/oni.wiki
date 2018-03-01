@@ -1,7 +1,7 @@
 # Upcoming
 
-- 0.3.1 - ETA 3/5 - Goals:
-    - Externalize wildmenu + cmdline enabled
+- 0.3.1 - ETA 3/9 - Goals:
+
     - Markdown preview enabled
     - Snippet support
       - Compatibility with VSCode snippets
@@ -64,6 +64,7 @@
 # Completed
 
 - 0.3
+    - [x] Externalize wildmenu + cmdline enabled
     - [x] Theming Support
     - [x] File Explorer
     - [x] Sneak Mode
