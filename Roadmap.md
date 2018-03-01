@@ -8,7 +8,7 @@
     - Textmate themes enabled by default
     - Achievements
 
-- 0.3.2 - ETA 4/2 - Goals:
+- 0.3.2 - ETA 3/26 - Goals:
     - Embedded browser window
         - Sneak integration
     - Generalized preview
