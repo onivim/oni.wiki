@@ -1,13 +1,12 @@
 # Upcoming
 
 - 0.3.1 - ETA 3/9 - Goals:
-
-    - Markdown preview enabled
+    - TypeScript configuration
     - Snippet support
       - Compatibility with VSCode snippets
       - Compatibility with UltiSnips snippets
     - Textmate themes enabled by default
-    - Welcome experience
+    - Achievements
 
 - 0.3.2 - ETA 4/2 - Goals:
     - Embedded browser window
