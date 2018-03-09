@@ -59,6 +59,7 @@
 - Project templates
 - Enhanced vimtutor
 - Remote support (#247)
+- Localization
 
 # Completed
 
