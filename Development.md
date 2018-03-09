@@ -157,6 +157,10 @@ Unit tests can be run via `npm run test:unit`. We also have an easy way to debug
 
 Integration tests can be found in `test/ci`, and can be run via `npm run test:integration`. 
 
+> __NOTE:__ Make sure to close _all running instance of Oni__ prior to running a ci test.
+
+> __TIP:__ To run the tests faster, you may wish to temporarily comment out all tests except the one you are writing / debugging in test/CiTests.ts. It'd be awesome to have a filter flag as part of the `npm run test:integration` command at some point!
+
 You can also run the test by using the `Oni.automation.runTest` API from the console - you just need to pass in the built test path (ie, `oni/lib_test/test/ci/<your test>.js`) - this can be a faster way to iterate. However, some CiTests rely on specific configuration values.
 
 ## Tips
