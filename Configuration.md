@@ -228,7 +228,7 @@ Available options are:
 
 ### `tabs`
 
-- **tabs.mode** (default: `buffers`)  
+- **tabs.mode** (default: `tabs`)  
     (`buffers`, `tabs`, `native`, `hidden`)  
     Sets the tab style in Oni. `buffers` will show every buffer in its own tab. If you use tabs as part of your Vim workflow, you'll likely want to set this to `tabs`, which will instead only show tabs. To disable Oni's tab UI entirely and revert to the native Vim tab bar, use `native`. To remove both the Oni and Vim tab bar use `hidden`. See #602 and #657 for discussion around this.
 
