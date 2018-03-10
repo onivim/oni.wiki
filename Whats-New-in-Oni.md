@@ -5,6 +5,24 @@
 ![screenshot-darwin 3](https://user-images.githubusercontent.com/13532591/36125749-19cee696-100a-11e8-8877-fb95f05ca139.png)
 
 - __Enhancements__
+
+- __Bug Fixes__
+
+- __Dependencies__
+
+- __Development Experience__
+
+- __API__
+
+- __Experimental__
+
+## v0.2.21 - 1/29/2018
+
+## v0.3.0 - 2/12/2018
+
+![screenshot-darwin 3](https://user-images.githubusercontent.com/13532591/36125749-19cee696-100a-11e8-8877-fb95f05ca139.png)
+
+- __Enhancements__
     - [nord](https://github.com/arcticicestudio/nord) colorscheme by [arcticicestudio](https://arcticicestudio.github.io) is now the default
     - Sidebar is enabled by default (#1392)
     - QuickOpen menu now has scrollbars (#1352)
