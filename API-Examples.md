@@ -1,0 +1,117 @@
+## Introduction
+
+Oni provides an extensible javascript API that is accessible via the `activate` method in your `config.js`. The same API surface area that is provided to Oni plugins is accessible via the `config.js` file. This means that it is easy to 'prototype' a plugin in your config, and then refactor it out into a reusable plugin later if necessary.
+
+For a complete overview of our API, see the API documentation here: https://onivim.github.io/oni-api/
+
+## Examples
+
+These are some quick examples of how you can use our API to accomplish specific customizations. Some might not be quite production-ready, but hopefully they are useful in showing how you can get started using Oni.
+
+The quickest way to try these out is to open your Oni configuration file, and add them to your `activate` method:
+
+```
+export const activate = (oni: Oni.Plugin.Api) => {
+   // Put your customizations here!
+}
+```
+
+When you save your configuration file, if there are no errors, your customization will be picked up 👍 
+
+### Bind a key to a command
+
+```
+oni.input.bind("<C-enter>", "quickOpen.show")
+```
+
+### Bind a key to a function
+
+```
+oni.input.bind("<C-enter>", () => alert("hello world"))
+```
+
+> __TIP:__ You can also pass an array to bind multiple keys, for example: `oni.input.bind(["<down>", "<up>"], () => alert("don't use arrow keys!"))`
+
+### Bind a key to a function, with a filter
+
+```
+const isNormalMode = () => oni.editors.activeEditor.mode === "normal"
+
+// This binding will only execute when `isNormalMode` returns true!
+oni.input.bind("<C-enter>", () => alert("mode is: " + oni.editors.activeEditor.mode), isNormalMode)
+```
+
+### Bind a key to open a file and set contents
+
+This recipe opens a file in a vertical split, and sets a couple lines.
+
+> NOTE: This requires your configuration is using a TypeScript file (.tsx)
+
+```
+const openFileAndSetContents = async () => {
+    const buf = await oni.editors.activeEditor.openFile("sometest.txt", { openMode: Oni.FileOpenMode.VerticalSplit})
+    await buf.setLines(0, 1, [
+        "line 1",
+        "line 2"
+    ])
+}
+
+oni.input.bind("<c-space>", openFileAndSetContents)
+```
+
+### Bind a key to toggle recording a video
+
+```
+const isNormalMode = () => oni.editors.activeEditor.mode === "normal"
+
+const toggleRecording = () => {
+    if (oni.recorder.isRecording) {
+        alert("stopped recording")
+        oni.recorder.stopRecording()
+    } else {
+        oni.recorder.startRecording()
+        alert("started recording")
+    }
+}
+
+oni.input.bind("<c-space>", toggleRecording, isNormalMode)
+```
+
+### Use `relativenumber` in `normal` mode, but regular numbering in `insert` mode
+
+This snippet listens to mode changes, and sets the `vim.setting.relativenumber` configuration value based on the mode:
+```
+    oni.editors.anyEditor.onModeChanged.subscribe((newMode) => {
+        if (newMode === "insert") {
+            oni.configuration.setValues({"vim.setting.relativenumber": false})
+        } else {
+            oni.configuration.setValues({"vim.setting.relativenumber": true})
+        } 
+    })
+```
+
+### Load `init.vim` in a workspace, if it exists
+
+This snippet shows how you can use the full set of [Node JavaScript APIs] within your configuration file. We'll use our workspace API to detect when the workspace changes, and use Node's `path` and `fs` APIs to check if an `init.vim` exists in a `.oni` folder at the workspace root. If it does, we'll send a command to Neovim to load the `init file`.
+
+```
+const path = require("path")
+const fs = require("fs")
+
+const loadWorkspaceInitVim = () => {
+    if (oni.workspace.activeWorkspace) {
+        // We're assuming it lives in `.oni/init.vim`
+        const initVimFile = path.join(oni.workspace.activeWorkspace, ".oni", "init.vim")
+
+        if (fs.existsSync(initVimFile)) {
+            oni.editors.activeEditor.neovim.command(":so " + initVimFile)
+        }
+    }
+}
+
+// Load the per-workspace init vim whenever it changes
+oni.workspace.onDirectoryChanged.subscribe(() => loadWorkspaceInitVim())
+// And also on startup, in case we already have a workspace
+loadWorkspaceInitVim()
+```
+
