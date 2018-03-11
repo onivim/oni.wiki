@@ -4,6 +4,7 @@
   - [Bind a key to insert a snippet](bind-a-key-to-insert-a-snippet)
   - [Bind a key to create a file](bind-a-key-to-open-a-file-and-set-contents)
   - [Bind a key to toggle recording a video](bind-a-key-to-toggle-recording-a-video)
+  - [Bind a key to a simple menu](bind-a-key-to-a-simple-menu)
   - [Toggle `relativenumber` depending on mode](toggle-relativenumber-depending-on-mode)
   - [Load per-workspace `init.vim`](load-initvim-in-a-workspace-if-it-exists)
   - [Create a clock in the statusbar](create-a-clock-in-the-statusbar)
@@ -70,6 +71,27 @@ const openFileAndSetContents = async () => {
 
 oni.input.bind("<c-space>", openFileAndSetContents)
 ```
+
+### Bind a key to a simple menu
+
+It's easy to create lightweight pop-up menus in Oni!
+
+```
+const createMenu = () => {
+    const menu = oni.menu.create()
+    menu.show()
+    menu.setItems([
+        { label: "item1", detail: "some details about item1"},
+        { label: "item2", detail: "some details about item2"},
+        { label: "item3", detail: "some details about item3"},
+    ])
+    menu.onItemSelected.subscribe((selectedValue) => alert(selectedValue.label))
+}
+
+oni.input.bind("<c-space>", createMenu)
+```
+
+Bonus points: Try something more interesting by populating the menu from a shell process... @CrossR has some great exaples of more interesting menus in his config [here](https://github.com/CrossR/dotfiles/blob/2b613c014e5b3705a846d9ec407db5eee2a5d874/oni/config.tsx#L39)
 
 ### Bind a key to toggle recording a video
 
