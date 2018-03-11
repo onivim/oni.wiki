@@ -115,3 +115,26 @@ oni.workspace.onDirectoryChanged.subscribe(() => loadWorkspaceInitVim())
 loadWorkspaceInitVim()
 ```
 
+### Create a clock in the statusbar
+
+```
+// Create a status bar item on the right side
+const clockStatusBarItem = oni.statusBar.createItem(1)
+// Make it visible
+clockStatusBarItem.show()
+
+// Create a function to get the current time
+const updateClock = () => {
+    const currentDate = new Date()
+    const time = `${currentDate.getHours()}:${currentDate.getMinutes()}:${currentDate.getSeconds()}`
+    clockStatusBarItem.setContents(<div>{time}</div>)
+}
+
+// Run it on initial load
+updateClock()
+
+// And again every second.
+// NOTE - This isn't a robust solution and WILL impact performance...
+// Not recommended to leave this in your config!
+window.setInterval(updateClock, 1000 /* Every second */)
+```
