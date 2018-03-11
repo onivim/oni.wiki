@@ -100,9 +100,9 @@ Oni provides a `StatusBar` API for adding new items to the status bar.
 
 ### Options
 
-- `oni.statusbar.enabled` - If set to `true`, the status bar feature is enabled. (Default: `true`)
+- `statusbar.enabled` - If set to `true`, the status bar feature is enabled. (Default: `true`)
 
-> Users that are coming from Neovim and have highly customized status bars may want to set `oni.statusbar.enabled` to false, along with setting the `oni.loadInitVim` to `true` and `oni.useDefaultConfig` to `false`.
+> Users that are coming from Neovim and have highly customized status bars may want to set `statusbar.enabled` to false, along with setting the `oni.loadInitVim` to `true` and `oni.useDefaultConfig` to `false`.
 
 
 ## Tabs
