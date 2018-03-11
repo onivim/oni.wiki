@@ -1,3 +1,14 @@
+- [Introduction](Introduction)
+- [Examples](Examples)
+  - [Bind a key to a command](bind-a-key-to-a-command)
+  - [Bind a key to insert a snippet](bind-a-key-to-insert-a-snippet)
+  - [Bind a key to create a file](bind-a-key-to-open-a-file-and-set-contents)
+  - [Bind a key to toggle recording a video](bind-a-key-to-toggle-recording-a-video)
+  - [Toggle `relativenumber` depending on mode](toggle-relativenumber-depending-on-mode)
+  - [Load per-workspace `init.vim`](load-initvim-in-a-workspace-if-it-exists)
+  - [Create a clock in the statusbar](create-a-clock-in-the-statusbar)
+
+
 ## Introduction
 
 Oni provides an extensible javascript API that is accessible via the `activate` method in your `config.js`. The same API surface area that is provided to Oni plugins is accessible via the `config.js` file. This means that it is easy to 'prototype' a plugin in your config, and then refactor it out into a reusable plugin later if necessary.
@@ -32,13 +43,14 @@ oni.input.bind("<C-enter>", () => alert("hello world"))
 
 > __TIP:__ You can also pass an array to bind multiple keys, for example: `oni.input.bind(["<down>", "<up>"], () => alert("don't use arrow keys!"))`
 
-### Bind a key to a function, with a filter
+### Bind a key to insert a snippet
+
+This example uses a _filter function_ (`isInsertMode`) such that the binding is only available in insert mode.
 
 ```
-const isNormalMode = () => oni.editors.activeEditor.mode === "normal"
+const isInsertMode = () => oni.editors.activeEditor.mode === "insert"
 
-// This binding will only execute when `isNormalMode` returns true!
-oni.input.bind("<C-enter>", () => alert("mode is: " + oni.editors.activeEditor.mode), isNormalMode)
+oni.input.bind("<c-space>", () => oni.snippets.insertSnippet("foo ${1:test} bar ${2:test2}"), isInsertMode)
 ```
 
 ### Bind a key to open a file and set contents
@@ -77,7 +89,7 @@ const toggleRecording = () => {
 oni.input.bind("<c-space>", toggleRecording, isNormalMode)
 ```
 
-### Use `relativenumber` in `normal` mode, but regular numbering in `insert` mode
+### Toggle `relativenumber` depending on mode
 
 This snippet listens to mode changes, and sets the `vim.setting.relativenumber` configuration value based on the mode:
 ```
