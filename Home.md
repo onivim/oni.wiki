@@ -8,7 +8,8 @@ Oni [Roadmap](Roadmap)
  - [Shortcuts](Shortcuts) - Oni's shortcuts and keybindings
  - [Languages](Language-Support) - Support for additional languages via Language Server Protocol (LSP)
  - [Plugins](Plugins) - Additional plugins for Oni
- - [API](https://onivim.github.io/oni-api/index.html) - API documentation for plugins & configuration
+ - [API](https://onivim.github.io/oni-api/index.html) - API documentation for plugins & configuration.
+   - [API Examples](API-Examples) - Simple examples & recipes showcasing how to use the API
 
 ### Contributing
  - [Development](Development) - How to build & debug Oni
