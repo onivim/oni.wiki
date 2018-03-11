@@ -33,7 +33,7 @@ When you save your configuration file, if there are no errors, your customizatio
 ### Bind a key to a command
 
 ```
-oni.input.bind("<C-enter>", "quickOpen.show")
+oni.input.bind("<c-space>", "quickOpen.show")
 ```
 
 ### Bind a key to a function
@@ -46,6 +46,8 @@ oni.input.bind("<C-enter>", () => alert("hello world"))
 
 ### Bind a key to insert a snippet
 
+![snippet](https://user-images.githubusercontent.com/13532591/37257917-ddb9b98c-252c-11e8-8124-acd051c77409.gif)
+
 This example uses a _filter function_ (`isInsertMode`) such that the binding is only available in insert mode.
 
 ```
@@ -55,6 +57,8 @@ oni.input.bind("<c-space>", () => oni.snippets.insertSnippet("foo ${1:test} bar 
 ```
 
 ### Bind a key to open a file and set contents
+
+![open-file](https://user-images.githubusercontent.com/13532591/37257926-f0926072-252c-11e8-876e-f53e9906dc51.gif)
 
 This recipe opens a file in a vertical split, and sets a couple lines.
 
@@ -73,6 +77,8 @@ oni.input.bind("<c-space>", openFileAndSetContents)
 ```
 
 ### Bind a key to a simple menu
+
+![menu](https://user-images.githubusercontent.com/13532591/37257930-fab6defc-252c-11e8-9826-7c5d7101af62.gif)
 
 It's easy to create lightweight pop-up menus in Oni!
 
@@ -113,7 +119,9 @@ oni.input.bind("<c-space>", toggleRecording, isNormalMode)
 
 ### Toggle `relativenumber` depending on mode
 
-This snippet listens to mode changes, and sets the `vim.setting.relativenumber` configuration value based on the mode:
+![toggle-config](https://user-images.githubusercontent.com/13532591/37257936-0613e9d4-252d-11e8-86e0-5e14c1d10685.gif)
+
+This examplelistens to mode changes, and sets the `vim.setting.relativenumber` configuration value based on the mode:
 ```
     oni.editors.anyEditor.onModeChanged.subscribe((newMode) => {
         if (newMode === "insert") {
@@ -150,6 +158,8 @@ loadWorkspaceInitVim()
 ```
 
 ### Create a clock in the statusbar
+
+![clock](https://user-images.githubusercontent.com/13532591/37257938-16cdca88-252d-11e8-91ef-7574677c96a4.gif)
 
 ```
 // Create a status bar item on the right side
