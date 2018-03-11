@@ -1,13 +1,13 @@
-- [Introduction](Introduction)
-- [Examples](Examples)
-  - [Bind a key to a command](bind-a-key-to-a-command)
-  - [Bind a key to insert a snippet](bind-a-key-to-insert-a-snippet)
-  - [Bind a key to create a file](bind-a-key-to-open-a-file-and-set-contents)
-  - [Bind a key to toggle recording a video](bind-a-key-to-toggle-recording-a-video)
-  - [Bind a key to a simple menu](bind-a-key-to-a-simple-menu)
-  - [Toggle `relativenumber` depending on mode](toggle-relativenumber-depending-on-mode)
-  - [Load per-workspace `init.vim`](load-initvim-in-a-workspace-if-it-exists)
-  - [Create a clock in the statusbar](create-a-clock-in-the-statusbar)
+- [Introduction](#Introduction)
+- [Examples](#Examples)
+  - [Bind a key to a command](#bind-a-key-to-a-command)
+  - [Bind a key to insert a snippet](#bind-a-key-to-insert-a-snippet)
+  - [Bind a key to create a file](#bind-a-key-to-open-a-file-and-set-contents)
+  - [Bind a key to toggle recording a video](#bind-a-key-to-toggle-recording-a-video)
+  - [Bind a key to a simple menu](#bind-a-key-to-a-simple-menu)
+  - [Toggle `relativenumber` depending on mode](#toggle-relativenumber-depending-on-mode)
+  - [Load per-workspace `init.vim`](#load-initvim-in-a-workspace-if-it-exists)
+  - [Create a clock in the statusbar](#create-a-clock-in-the-statusbar)
 
 
 ## Introduction
