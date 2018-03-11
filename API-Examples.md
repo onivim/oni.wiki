@@ -1,5 +1,5 @@
-- [Introduction](#Introduction)
-- [Examples](#Examples)
+- [Introduction](#introduction)
+- [Examples](#examples)
   - [Bind a key to a command](#bind-a-key-to-a-command)
   - [Bind a key to insert a snippet](#bind-a-key-to-insert-a-snippet)
   - [Bind a key to create a file](#bind-a-key-to-open-a-file-and-set-contents)
