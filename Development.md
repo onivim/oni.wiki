@@ -32,7 +32,6 @@
 - [XCode](https://developer.apple.com/xcode/download/)
    - You also need to install the Command Line Tools via Xcode. You can find this under the menu Xcode -> Preferences -> Downloads
    - This step will install gcc and the related toolchain containing make
-- `sudo apt install libxkbfile-dev` (this is required for building the `keyboard-layout` module)
 
 ## Building
 

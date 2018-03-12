@@ -2,8 +2,10 @@
 - [Fuzzy Finder](#fuzzy-finder)
 - [Command Palette](#command-palette)
 - [Quick Info](#quick-info)
+- [Snippets](#snippets)
 - [Status Bar](#status-bar)
 - [Tabs](#tabs)
+- [TextMate Highlighting](#textmate-highlighting)
 - [Syntax / Compilation Errors](#syntax--compilation-errors)
 
 ## Code Completion
@@ -88,6 +90,23 @@ Leave the cursor hovering over an identifier.
 - `oni.quickInfo.delay` - Delay in milliseconds for the Quick Info window to show. (Default: `500`)
 
 
+## Snippets
+
+![snippet-demo](https://user-images.githubusercontent.com/13532591/37305825-06a55790-25f3-11e8-96aa-00dde7f695a9.gif)
+
+### Inserting a Snippet
+
+Snippets can be inserted via the _completion menu_ or [programmatically](https://github.com/onivim/oni/wiki/API-Examples#bind-a-key-to-insert-a-snippet). Snippets in the completion menu come from both language server providers (that support snippet completions), as well as from per-user and per-workspace configuration.
+
+### Creating snippets
+
+You can quickly edit snippets for the current file type using the command palette:
+![image](https://user-images.githubusercontent.com/13532591/37305963-6ac18da2-25f3-11e8-8a35-56cc576e6af5.png)
+
+Per-user snippets are stored in the user's configuration directory, in a `snippets` folder. Each language has an associated file, for example, the `typescript` snippets would be stored in `snippets/typescript.json`.
+
+The snippet format is the same as VSCode's [snippet format](https://code.visualstudio.com/docs/editor/userdefinedsnippets), and we support the same set of snippet variables.
+
 ## Status Bar
 
 ![status-bar-demo](http://i.imgur.com/2grzeN1.gif)
@@ -115,6 +134,12 @@ Oni features a buffer tab bar, like many common IDEs. VIM has its own definition
 ### Options
 
 - `tabs.mode` - If set to `tabs`, shows vim tabs. If set to `buffers`, shows open buffers. If set to `native` show the native vim tab bar. Finally, if set to `hidden`, show no tab bar at all. (Default: `buffers`. Requires Neovim 0.2.1+)
+
+## TextMate Highlighting
+
+Oni feature's enhanced syntax highlighting based on [TextMate Grammars](https://manual.macromates.com/en/language_grammars). These offer additional 'smarts' about language keywords, versus what Vim syntax regions can provide.
+
+Oni comes included with several textmate grammars, but you can also supply your own. See the [configuration](https://github.com/onivim/oni/wiki/Configuration#textmate-highlighting)
 
 ## Syntax / Compilation Errors
 
