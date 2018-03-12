@@ -121,7 +121,7 @@ oni.input.bind("<c-space>", toggleRecording, isNormalMode)
 
 ![toggle-config](https://user-images.githubusercontent.com/13532591/37257936-0613e9d4-252d-11e8-86e0-5e14c1d10685.gif)
 
-This examplelistens to mode changes, and sets the `vim.setting.relativenumber` configuration value based on the mode:
+This example listens to mode changes, and sets the `vim.setting.relativenumber` configuration value based on the mode:
 ```
     oni.editors.anyEditor.onModeChanged.subscribe((newMode) => {
         if (newMode === "insert") {
