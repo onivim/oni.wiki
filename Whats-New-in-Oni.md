@@ -2,12 +2,12 @@
 
 ## v0.3.1 - 3/12/2018
 
-![screenshot-darwin 3](TODO)
+![screenshot-darwin](https://user-images.githubusercontent.com/13532591/37300119-704800a0-25e2-11e8-9876-d137f4d6eccd.png)
 
 ### Breaking changes
-    - We moved from gitter to [Discord](https://discord.gg/7maEAxV)
-    - The default for `'tabs.mode'` has changed from `'buffers'` to `'tabs'`. If you prefer the current behavior, make sure to switch this!
-    - We also moved to a TypeScript configuration format - updating is _optional but recommended_ - see the [Migration Guide](https://github.com/onivim/oni/wiki/Migrating-Configuration-to-TypeScript). 
+- We moved from gitter to [Discord](https://discord.gg/7maEAxV)
+- The default for `'tabs.mode'` has changed from `'buffers'` to `'tabs'`. If you prefer the current behavior, make sure to switch this!
+- We also moved to a TypeScript configuration format - updating is _optional_ but __recommended__ - see the [Migration Guide](https://github.com/onivim/oni/wiki/Migrating-Configuration-to-TypeScript). 
 
 ### All changes
 
@@ -118,8 +118,6 @@
     - Browser: Implement sneak integration (#1699)
     - Add `editor.split.mode` setting + `'oni'` implementation (#1682)
     - Initial Achievements implementation (#1698)
-
-## v0.2.21 - 1/29/2018
 
 ## v0.3.0 - 2/12/2018
 
