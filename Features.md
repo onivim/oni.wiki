@@ -5,6 +5,7 @@
 - [Snippets](#snippets)
 - [Status Bar](#status-bar)
 - [Tabs](#tabs)
+- [TextMate Highlighting](#textmate-highlighting)
 - [Syntax / Compilation Errors](#syntax--compilation-errors)
 
 ## Code Completion
@@ -133,6 +134,12 @@ Oni features a buffer tab bar, like many common IDEs. VIM has its own definition
 ### Options
 
 - `tabs.mode` - If set to `tabs`, shows vim tabs. If set to `buffers`, shows open buffers. If set to `native` show the native vim tab bar. Finally, if set to `hidden`, show no tab bar at all. (Default: `buffers`. Requires Neovim 0.2.1+)
+
+## TextMate Highlighting
+
+Oni feature's enhanced syntax highlighting based on [TextMate Grammars](https://manual.macromates.com/en/language_grammars). These offer additional 'smarts' about language keywords, versus what Vim syntax regions can provide.
+
+Oni comes included with several textmate grammars, but you can also supply your own. See the [configuration](https://github.com/onivim/oni/wiki/Configuration#textmate-highlighting)
 
 ## Syntax / Compilation Errors
 
