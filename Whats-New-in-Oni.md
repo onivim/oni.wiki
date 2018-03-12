@@ -1,11 +1,11 @@
 # What's New in Oni
 
-## v0.3.0 - 2/12/2018
+## v0.3.1 - 3/12/2018
 
-![screenshot-darwin 3](https://user-images.githubusercontent.com/13532591/36125749-19cee696-100a-11e8-8877-fb95f05ca139.png)
+![screenshot-darwin 3](TODO)
 
 ### Breaking changes
-    - We moved from gitter to [Discord](TODO)
+    - We moved from gitter to [Discord](https://discord.gg/7maEAxV)
     - The default for `'tabs.mode'` has changed from `'buffers'` to `'tabs'`. If you prefer the current behavior, make sure to switch this!
 
 ### All changes
