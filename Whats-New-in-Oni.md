@@ -4,6 +4,126 @@
 
 ![screenshot-darwin 3](https://user-images.githubusercontent.com/13532591/36125749-19cee696-100a-11e8-8877-fb95f05ca139.png)
 
+### Breaking changes
+    - We moved from gitter to [Discord](TODO)
+    - The default for `'tabs.mode'` has changed from `'buffers'` to `'tabs'`. If you prefer the current behavior, make sure to switch this!
+
+### All changes
+
+- __Enhancements__
+    - Tabs now show modified state (#1498 - thanks @CrossR!)
+    - `--help` option added to command line (#1509 - thanks @someguynamedmatt!)
+    - 'Key Display' feature added (#1551)
+    - Implement #55 - Snippet support (#1591, #1605, #1608)
+    - Configuration: Use notification instead of alert for reporting errors (#1597)
+    - Hover: Implement syntax highlighting in Hover UI (#1443)
+    - Tabs: Add folder/file naming if filename is duplicated (#1566)
+    - Integrate template files with snippets (#1604)
+    - Improve error notification UX (#1618 - thanks @Akin909!)
+    - Add sneak buttons to notifications (#1636 - thanks @Akin909!)
+    - Enable textmate highlighting by default (#1638)
+    - Snippets: Add special buffer layer for snippets (#1641, #1648)
+    - Change vim directory if Oni workspace changes (#1643 - thanks @Akin909!)
+    - Snippets: Add out-of-box snippets for JavaScript, TypeScript, HTML, and Reason (#1649, #1650, #1668)
+    - Add expiration timeout to info notifications (#1637)
+    - Image layers (#1619)
+    - Switch default `'tabs.mode'` to `'tabs'`
+    - Add entrance animation to sneak (#1672)
+    - Snippets: Add variable resolution logic (#1692)
+    - Implement drag-and-drop in explorer (#1581)
+    - Implement TypeScript configuration editor strategy (#1620, #1733)
+    - Implement user snippet loader (#1669)
+    - Terminal: Add convenience commands to open in splits (#1731)
+
+- __Bug Fixes__
+    - Reduced log noise (#1538 - thanks @TalAmuyal)
+    - Fix #38: Better error message on startup with invalid `init.vim` (#1354)
+    - Fix issue where null sidebar was returned in certain conditions (#1555 - thanks @someguynamedmatt!)
+    - Fix #1256 - Textmate Highlighting not showing until cursor moves (#1298)
+    - Textmate Highlighting - fix insert-mode quirkiness (#1257)
+    - Fix #1543 - Conflict with quickopen / menu keybindings (#1600 - thanks @TheKnarf!)
+    - Fix some tab creation issues (#1590 - thanks @CrossR!)
+    - Snippets: Fix issue with zero-length snippet placeholders (#1612)
+    - Snippets: Fix ordering of placeholders (#1615)
+    - Fix `NeovimInstance` being undefined on startup (#1630)
+    - Fix lint issues in shell scripts (#1613 - thanks @zapashcanon!)
+    - Fix bug in default configuration (#1635 - thanks @TitanSnow!)
+    - Snippets: Fix synchronization issue when value shortens (#1638)
+    - Use absolute path in quickopen (#1645 - thanks @Akin909!)
+    - Snippets: Fix boundary case where placeholder is empty and at end of line (#1647)
+    - Snippets: Detect whitespace and match (#1662)
+    - Fix issue where `process.env` was changing during execution (#1665)
+    - Snippets: Fix issue with snippet placeholders after visual mode selection (#1670)
+    - Fix open behavior in tabs vs buffers (#1677 - thanks @Akin909!)
+    - Fix duplicate layer issue (#1671)
+    - Fix #1681 - regression in open behavior when a path contains spaces (#1687)
+    - QuickOpen - add key to open in existing tab (#1685)
+    - Fix bug where image layer was added to files w/o extension (#1688, #1676 - thanks @Akin909!)
+    - Fix incorrect use of dom purify which was breaking `<Components />` (#1701 - thanks @Akin909!)
+    - Snippets: Set `snippetSupport` to true in our LSP client initialization (#1714)
+    - Fix bug in cursor position w/ snippets (#1718)
+    - Fix #864 - Filter completion by scopes (#1622)
+    - Fix #1719 - Add `snippets.enabled` configuration option (#1720)
+    - Snippets: Fix bug where it takes two `<esc>` key presses to leave snippet mode (#1721)
+    - Snippets: Fix `${0}` placeholder ordering issue (#1722)
+    - Fix inverted conditional in `main.ts` (#1725)
+    - Fix flicker in insert mode with textmate highlighting (#1724)
+    - Remove unused attributes from StatusResize state interface (#1739)
+    - Enable closing menu popups by clicking on backdrop (#1748)
+    - Snippets: Don't show snippets in property / member completion (#1752)
+    - Add configuration setting for error notifications (#1754)
+    - Fix config option for commandline icons (#1749 - thanks @CrossR!)
+    - Allow maximizing the window by double-clicking on the window title (#1762 - thanks @rgehan!)
+    - Snippets: Make snippet loader more robust against parse failures (#1751)
+    - Snippets: Exception when inserting a snippet without placeholder (#1755)
+
+- __Dependencies__
+    - TypeScript updated to 2.7.1 (#1535)
+    - `ocaml-language-server` updated to 1.0.27 (#1542 - thanks @freebroccolo and @Akin909!)
+    - Upgrade `oni-api` to 0.0.38 (#1723)
+
+- __Development Experience__
+    - We now have code coverage enabled, courtesy of codecov!
+    - Improve caching logic for binaries on CI machines (#1592, #1595, #1606, #1616, #1621)
+    - Fix #1345 - Improve developer experience when starting from webpack (no refresh needed) (#1663)
+    - Clear lib_test folder prior to building / running tests (#1684)
+    - Automation: Improve process closing logic on OSX (#1689)
+    - Automation: OSX reliability fixes (#1700)
+    - Use snippet variables in our unit test template (#1729)
+    - Stabilize QuickOpenTest - add wait for `menu.close` command to be available (#1732)
+
+- __Documentation__
+    - Update CONTRIBUTING.md with details about claiming a bounty (#1734 - thanks @CrossR!)
+
+- __Refactoring__
+    - Remove unused SidebarPane/SidebarWidget classes (#1596)
+    - Factor the 'edit config' command out of editor and into configuration (#1603)
+    - Switch menu store to common redux infrastructure, to improve logging and performance (#1686)
+
+- __API__
+    - Customer input resolvers / listener API added (#1372)
+    - Add `getPlugin` API and way for plugins to expose methods (#1550 - thanks @TalAmuyal)
+    - Add API for custom edit strategies (#1609)
+    - Add `removeLayer` API (#1640)
+    - Add language contributions in extension manifest (#1657)
+    - Update `Sneak` API to be async, to support browser scenario (#1661)
+
+- __Experimental__
+    - Initial editor multiplexing work is in (#1405)
+    - Add learning pane (#1666)
+    - Browser: Add commands to open in horizontal / verticial split (#1690)
+    - Browser: Add configuration option for browser default langing page (#1693)
+    - Browser: Add initial preload script (prereq for sneak integration) (#1691)
+    - Browser: Implement sneak integration (#1699)
+    - Add `editor.split.mode` setting + `'oni'` implementation (#1682)
+    - Initial Achievements implementation (#1698)
+
+## v0.2.21 - 1/29/2018
+
+## v0.3.0 - 2/12/2018
+
+![screenshot-darwin 3](https://user-images.githubusercontent.com/13532591/36125749-19cee696-100a-11e8-8877-fb95f05ca139.png)
+
 - __Enhancements__
     - [nord](https://github.com/arcticicestudio/nord) colorscheme by [arcticicestudio](https://arcticicestudio.github.io) is now the default
     - Sidebar is enabled by default (#1392)
