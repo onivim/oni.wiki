@@ -7,6 +7,7 @@
 ### Breaking changes
     - We moved from gitter to [Discord](https://discord.gg/7maEAxV)
     - The default for `'tabs.mode'` has changed from `'buffers'` to `'tabs'`. If you prefer the current behavior, make sure to switch this!
+    - We also moved to a TypeScript configuration format - updating is _optional but recommended_ - see the [Migration Guide](https://github.com/onivim/oni/wiki/Migrating-Configuration-to-TypeScript). 
 
 ### All changes
 
