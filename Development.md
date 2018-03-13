@@ -160,7 +160,7 @@ Integration tests can be found in `test/ci`, and can be run via `npm run test:in
 
 > __NOTE:__ Make sure you have run `npm run build` prior to running the tests, so that your changes are reflected in the test run! `npm run test:integration` only builds test files, and not the product build - so make sure to run `npm run build` beforehand.
 
-> __TIP:__ To run the tests faster, you may wish to temporarily comment out all tests except the one you are writing / debugging in test/CiTests.ts. It'd be awesome to have a filter flag as part of the `npm run test:integration` command at some point!
+> __TIP:__ Instead of running all tests, use mocha's `--grep` option to run only the test you are interested in. Example: `npm run test:integration -- --grep QuickOpenTest`.
 
 You can also run the test by using the `Oni.automation.runTest` API from the console - you just need to pass in the built test path (ie, `oni/lib_test/test/ci/<your test>.js`) - this can be a faster way to iterate. However, some CiTests rely on specific configuration values.
 
