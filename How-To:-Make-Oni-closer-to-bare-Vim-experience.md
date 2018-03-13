@@ -13,7 +13,6 @@ module.exports = {
   "oni.hideMenu": true, // Hide default menu, can be opened with <alt>
   "oni.loadInitVim": true, // Load user's init.vim
   "oni.useDefaultConfig": false, // Do not load Oni's init.vim
-  "tabs.mode": "tabs", // tabs behave like vim
   "autoClosingPairs.enabled": false, // disable autoclosing pairs
   "editor.quickOpen.filterStrategy": "regex", // A strategy for the fuzzy finder closer to CtrlP
   'commandline.mode': false, // Do not override commandline UI
