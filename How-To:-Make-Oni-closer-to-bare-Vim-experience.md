@@ -44,3 +44,12 @@ set mouse=a
 set list
 set listchars=trail:·
 ```
+
+If you share a config file between vim versions, you may use the following to check if you are in Oni or not.
+This will allow you to enable or disable features in Oni specifically.
+
+```viml
+if exists('g:gui_oni')
+    " Statements here
+endif
+```
