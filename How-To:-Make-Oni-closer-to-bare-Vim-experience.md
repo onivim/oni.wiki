@@ -14,6 +14,7 @@ module.exports = {
   "oni.loadInitVim": true, // Load user's init.vim
   "oni.useDefaultConfig": false, // Do not load Oni's init.vim
   "autoClosingPairs.enabled": false, // disable autoclosing pairs
+  "editor.quickOpen.filterStrategy": "regex", // A strategy for the fuzzy finder closer to CtrlP
   'commandline.mode': false, // Do not override commandline UI
   'wildmenu.mode': false // Do not override wildmenu UI
 }
