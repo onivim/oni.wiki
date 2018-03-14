@@ -1,12 +1,5 @@
 # Upcoming
 
-- 0.3.1 - ETA 3/9 - Goals:
-    - TypeScript configuration
-    - Snippet support
-      - Compatibility with VSCode snippets
-      - Compatibility with UltiSnips snippets
-    - Textmate themes enabled by default
-    - Achievements
 
 - 0.3.2 - ETA 3/26 - Goals:
     - Embedded browser window
@@ -53,6 +46,8 @@
         - Flow
         - Vue
         - Elm
+- Snippets
+  - Compatibility with UltiSnips snippets
 - Version control integration
 - Debug protocol support
 - Project configuration support
@@ -62,6 +57,12 @@
 - Localization
 
 # Completed
+
+- 0.3.1
+    - [x] TypeScript configuration
+    - [x] Snippet support
+      - [x] Compatibility with VSCode snippets
+    - [x] Textmate themes enabled by default
 
 - 0.3
     - [x] Externalize wildmenu + cmdline enabled
