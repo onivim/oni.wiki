@@ -105,7 +105,37 @@ You can quickly edit snippets for the current file type using the command palett
 
 Per-user snippets are stored in the user's configuration directory, in a `snippets` folder. Each language has an associated file, for example, the `typescript` snippets would be stored in `snippets/typescript.json`.
 
-The snippet format is the same as VSCode's [snippet format](https://code.visualstudio.com/docs/editor/userdefinedsnippets), and we support the same set of snippet variables.
+The snippet format is the same as VSCode's [snippet format](https://code.visualstudio.com/docs/editor/userdefinedsnippets), and we support the same set of snippet variables. Because of this, a lot of the time
+adding snippets can be as easy as copying them from an existing VSCode extension.
+
+One thing to look out for is that the snippets are of the format outlined below, otherwise they will not load
+correctly. This may not be the case if the VSCode extension processes the snippets somewhat before loading 
+them fully.
+
+```
+{
+    "name": {
+        "prefix": "The trigger of the snippet",
+        "body": [
+          "Contents of the snippet",
+          "Where each element is each line of the snippet",
+          "Input parameters are added with ${1:id}",
+          "Where the id can be used to duplicate text"
+          "Elements are 1 indexed",
+        ],
+        "description": "A given description"
+    },
+    "For_Loop": {
+        "prefix": "for",
+        "body": [
+          "for (const ${2:element} of ${1:array}) {",
+          "\t$0",
+          "}"
+        ],
+        "description": "For Loop"
+    }
+}
+```
 
 ## Status Bar
 
