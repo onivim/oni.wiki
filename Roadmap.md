@@ -55,6 +55,9 @@
 - Enhanced vimtutor
 - Remote support (#247)
 - Localization
+- Additional UI improvements
+  - Smooth scroll in editor window
+  - Minimap scrollbar
 
 # Completed
 
