@@ -289,11 +289,13 @@ Enable a sidebar on the left side, containing a File Explorer and other useful f
 
 ### Externalised Command Line
 
-To use the externalised commandline set the following options, the commandline employs Icons to replace `/` and `?` for searching to use these icons set the icons options to true.
+The externalised commandline replaces the Vim default command line that lives at the bottom of the screen with one that
+has styling like that of the Quick Open and Command Pallete windows.
+
 - **commandline.mode** (default: `true`)  
-    If the externalised commandline should be enabled or not. 
-- **commandline.icons** (default: `true`)  
-    If the externalised commandline should have icons for different operations or not. 
+    If the externalised commandline should be enabled or not. Setting this to false will revert to the standard Vim commandline at the bottom of the screen.
+- **commandline.icons** (default: `true`)
+    The commandline employs Icons to replace `/` and `?` for searching, which default to on. Setting this to false will remove the search icons when using `/` or `?`.
 
 #### Externalised Wild Menu
 
