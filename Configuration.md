@@ -290,17 +290,19 @@ Enable a sidebar on the left side, containing a File Explorer and other useful f
 ### Externalised Command Line
 
 The externalised commandline replaces the Vim default command line that lives at the bottom of the screen with one that
-has styling like that of the Quick Open and Command Pallete windows.
+has styling like that of the Quick Open and Command Palette windows.
 
 - **commandline.mode** (default: `true`)  
     If the externalised commandline should be enabled or not. Setting this to false will revert to the standard Vim commandline at the bottom of the screen.
 - **commandline.icons** (default: `true`)
-    The commandline employs Icons to replace `/` and `?` for searching, which default to on. Setting this to false will remove the search icons when using `/` or `?`.
+    The commandline employs Icons to replace `/` and `?` for searching, which default to on. Setting this to `false` will remove the search icons when using `/` or `?`.
 
 #### Externalised Wild Menu
 
+The externalised wildmenu replaces the vim default wildmenu, that is the menu that appears when pressing tab for the auto completion of options. It is stylised to look more like the Quick Open and Command Palette drop downs. This is only enabled if the externalised commandline is enabled.
+
 - **wildmenu.mode** (default: `true`)  
-    If the externalised wild menu should be enabled or not.  
+    If the externalised wild menu should be enabled or not. Set this to `false` to revert to the vim default.
 
 ### `experimental`
 
