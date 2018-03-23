@@ -6,7 +6,7 @@ If you currently have a JavaScript configuration, you can keep using that as-is,
 
 Unfortunately, we don't have an automated upgrade process. If you'd like to convert your configuration over to the new format, you can do the following:
 - In your configuration folder, rename `config.js` to `_config.js`
-- Open Oni and `Edit User Configuration` - this will create a new `.tsx` file
+- Open Oni and `Edit Oni Config` - this will create a new `.tsx` file
 - Port over the `activate` portion
 - Port over the configuration settings (in `module.exports = { ... }`) to `export configuration = { ... }`.
 - Save the file - you're all set!
