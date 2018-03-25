@@ -1,7 +1,7 @@
 Oni by default overrides some configurations to provide an IDE-like experience, here follows a method to strip Oni to make it behave more like vim:
 
 ```js
-// .oni/config.js
+// .config/oni/config.js
 
 const activate = (oni) => {
   oni.input.unbind("<c-g>") // make C-g work as expected in vim
