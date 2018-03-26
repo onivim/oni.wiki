@@ -56,7 +56,7 @@ Language servers are configurable via the `language.<language-identifier>.langua
 
 - `command` - (String) (required) - The command to start the language server. This could be a javascript file or an executable. __REQUIRED__
 - `arguments` (String[]) (optional) - An array of arguments to pass to the language server
-- `rootFiles` (String) (optional) - A set of files that are treated as the root. When this is specified, Oni will search upward for this, and start the language server in the root folder
+- `rootFiles` (String[]) (optional) - A set of files that are treated as the root. When this is specified, Oni will search upward for this, and start the language server in the root folder
 - `configuration` (any) (optional) - Additional javascript objects to send to the language server via the `workspace/onConfigurationChanged` event
 
 An example configuration might be:
@@ -64,7 +64,7 @@ An example configuration might be:
 ```
 "language.reason.languageServer.command": "ocaml-language-server",
 "language.reason.languageServer.arguments": ["--stdio"],
-"language.reason.languageServer.rootFiles": [".merlin, bsconfig.json"],
+"language.reason.languageServer.rootFiles": [".merlin", "bsconfig.json"],
 "language.reason.languageServer.configuration": {}
 ```
 
