@@ -152,6 +152,10 @@ Available options are:
     Font family. There is a problem on MacOS when a font has multiple typefaces. If you want
     to select a specific typeface instead of the default one, try using the filename containing
     the specific typeface, See [this issue](https://github.com/onivim/oni/issues/1059#event-1384056097)
+	**N.B.**: For `macOS` users to find the PostScript font name for a font, you can open up the Font Book app,
+	select the font you want to use, and type `command-i`
+
+	you should see ![screenshot of font book](https://user-images.githubusercontent.com/78856/37809109-b58e876a-2e1b-11e8-91a3-e865d75011ae.png)
 
 - **editor.fontLigatures** (default: `true`)  
     If true, ligatures are enabled.
