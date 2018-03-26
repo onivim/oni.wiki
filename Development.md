@@ -1,7 +1,7 @@
 - [Setup](#setup)
    - [Install Dependencies](#install-dependencies)
 - [Building](#building)
-    - [First Build](#first-build)
+    - [First build](#first-build)
     - [Debug build](#debug-build)
     - [Production build](#production-build)
     - [Hot-reload build](#hot-reload-build)
@@ -17,28 +17,29 @@
 
 ##### Windows
 - [node](https://nodejs.org/en/) v8 or higher
-- Run `npm install --global --production windows-build-tools` from an elevated PowerShell or CMD.exe (run as Administrator)
+- Run `npm install --global --production windows-build-tools` from an elevated PowerShell or cmd.exe (run as Administrator)
 
 ##### Linux
 - [node](https://nodejs.org/en/) v8 or higher
-- [Neovim](https://github.com/neovim/neovim) 0.2.1+ (neovim binaries are only included for Windows and OS X)
+- [Neovim](https://github.com/neovim/neovim) 0.2.1+ (neovim binaries are only included for Windows and macOS)
 - `python` (`v2.7` is required)
 - `make`
 - `sudo apt install libxkbfile-dev` (this is required for building the `keyboard-layout` module)
 
-##### OS X
+##### macOS
 - [node](https://nodejs.org/en/) v8 or higher
 - `python` (`v2.7` is required)
 - [XCode](https://developer.apple.com/xcode/download/)
    - You also need to install the Command Line Tools via Xcode. You can find this under the menu Xcode -> Preferences -> Downloads
-   - This step will install gcc and the related toolchain containing make
+   - This step will install GCC and the related toolchain containing make
 
 ## Building
 
 ### First build
-- Clone the repository: `git clone https://github.com/onivim/oni.git`
+
+- Clone the repository: `git clone --recursive https://github.com/onivim/oni.git`
+  - `--recursive` will also update submodules (which are required to build Oni)
 - `cd oni` to navigate to the root folder
-- Update submodules: `git submodule update --init --recursive`
 - `yarn install` to install the project dependencies (If `yarn` is not installed, use `npm install -g yarn`).
 - `npm run build` to build the project
 - `npm link` to register the `oni` command in the shell, against the local build.
@@ -53,13 +54,13 @@ In order to build a source-map enabled build, you can do the following:
 - `npm link` (only needed the first time)
 - `oni`
 
-Debugging in [VSCode](https://github.com/Microsoft/vscode)?  Default launch configurations are provided for debugging both the Electron main process and Oni application from VSCode.
+Debugging in [Visual Studio Code](https://github.com/Microsoft/vscode)?  Default launch configurations are provided for debugging both the Electron main process and Oni application from Visual Studio Code.
 
 > __NOTE:__ You can also launch Oni via `npm run launch`.
 
 ### Production build
 
-A production build removes sourcemaps and applies minification, so it's worth testing in this config:
+A production build removes source maps and applies minification, so it's worth testing in this configuration:
 
 - `npm run build`
 - `npm link` (only needed the first time)
@@ -75,9 +76,9 @@ The optimal way to debug Oni is to use:
 npm run start
 ```
 
-This enables hot-reload of CSS styles, React components, and will automatically reload Oni when other javascript has changed. Also, the hot-reload webpack config has source maps enabled.
+This enables hot reloading of CSS styles, React components, and will automatically reload Oni when other JavaScript files have changed. Also, the hot-reload Webpack configuration has source maps enabled.
 
-If you use the hot-reload build of Oni to make changes - you'll end up reloading your editor every time you make a javascript change. For that reason, I recommend keeping two instances open - one for development and one to see the changes.
+If you use the hot-reload build of Oni to make changes - you'll end up reloading your editor every time you make a JavaScript change. For that reason, I recommend keeping two instances open - one for development and one to see the changes.
 
 #### Coding instance
 
@@ -91,7 +92,7 @@ If you use the hot-reload build of Oni to make changes - you'll end up reloading
 
 Then, the flow is to make the code changes in the "coding" instance, and see them reflected immediately in the "running instance".
 
-Here's an example of using hot-reloading to edit the cursor (albeit in not very useful ways) in real time:
+Here's an example of using hot reloading to edit the cursor (albeit in not very useful ways) in real time:
 ![cursor-hot-reload](http://i.imgur.com/pabtP0H.gif)
 
 ## Debugging
@@ -128,9 +129,9 @@ At a high-level, Oni is essentially a window manager hosting one or more 'window
 
 An important consideration for Oni is to ensure that modules are as independent and orthogonal as possible. Most of the interesting work happens in our `Services` folder, which can be thought of as essentially plugins that are baked into Oni. In fact, many of these could simply be moved out to plugins with no ill effects.
 
-In addition, one major difference between developing for Oni vs a traditional web application is _performance_. Responsiveness and latency are incredibly important in an editor - we want to maintain '60fps' at all times. As we build new features, we need to ensure that they are not regressing performance.
+In addition, one major difference between developing for Oni vs a traditional Web application is _performance_. Responsiveness and latency are incredibly important in an editor - we want to maintain 60 FPS at all times. As we build new features, we need to ensure that they are not regressing performance.
 
-### Pre-reqs
+### Prerequisites
 
 There are a few pieces of technology that Oni relies on - getting familiar with these will help!
 - React
@@ -143,8 +144,8 @@ In addition, Oni is heavily inspired by the [flux](https://facebook.github.io/fl
 ## Running Tests
 
 Oni has two types of tests:
-- __CiTests__ - these are end-to-end integration tests, running in a live instance of Oni.
-- __Unit Tests__ - these are smaller tests run directly against a unit of code.
+- __CI tests__ - these are end-to-end integration tests, running in a live instance of Oni.
+- __Unit tests__ - these are smaller tests run directly against a unit of code.
 
 In general, unit tests should be preferred, as they are smaller, have less dependencies, and more stable. They help document the usage of code and also help act as a check in keeping our code modular and with a minimal set of dependencies.
 
@@ -156,7 +157,7 @@ Unit tests can be run via `npm run test:unit`. We also have an easy way to debug
 
 Integration tests can be found in `test/ci`, and can be run via `npm run test:integration`. 
 
-> __NOTE:__ Make sure to close _all running instance of Oni__ prior to running a ci test.
+> __NOTE:__ Make sure to close _all running instance of Oni__ prior to running a CI test.
 
 > __NOTE:__ Make sure you have run `npm run build` prior to running the tests, so that your changes are reflected in the test run! `npm run test:integration` only builds test files, and not the product build - so make sure to run `npm run build` beforehand.
 
