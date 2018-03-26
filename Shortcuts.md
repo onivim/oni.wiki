@@ -10,6 +10,18 @@
 | Ctrl-Pageup      | Cycle to next Oni process.                              |
 | Ctrl-Pagedown    | Cycle to previous Oni process.                          |
 
+## Navigation
+| Keypress         | Command                                                 |
+| ---------------- | ------------------------------------------------------- |
+| Ctrl-G   | Open 'sneak mode.'         |
+| Ctrl-W, Ctrl-V    | Open vertical split. |
+| Ctrl-W, Ctrl-S    | Open horizontal split.                                          |
+| Ctrl-W, Ctrl-H | Move left a window.           |
+| Ctrl-W, Ctrl-L     | Move right a window.                       |
+| Ctrl-W, Ctrl-J   | Move down a window.                     |
+| Ctrl-W, Ctrl-K   | Move up a window.                     |
+
+
 ## Language Server Interaction
 | Keypress                        | Command                                                                                    |
 | ------------------------------- | ------------------------------------------------------------------------------------------ |
