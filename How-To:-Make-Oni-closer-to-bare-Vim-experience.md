@@ -16,7 +16,8 @@ module.exports = {
   "autoClosingPairs.enabled": false, // disable autoclosing pairs
   "editor.quickOpen.filterStrategy": "regex", // A strategy for the fuzzy finder closer to CtrlP
   'commandline.mode': false, // Do not override commandline UI
-  'wildmenu.mode': false // Do not override wildmenu UI
+  'wildmenu.mode': false, // Do not override wildmenu UI,
+  "learning.enabled": false, // Turn off learning pane 
 }
 ```
 
