@@ -55,7 +55,13 @@
         - Elm
 - Snippets
   - Compatibility with UltiSnips snippets
+- Plugin examples
+  - GitHub plugin
 - Version control integration
+  - Diffing / merging buffer layers
+  - Sidebar pane (conflicts)
+  - Explorer integration - files with modifications / staged
+  - Markers in editor window
 - Debug protocol support
 - Project configuration support
 - Project templates
