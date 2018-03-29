@@ -1,20 +1,27 @@
 # Upcoming
 
 
-- 0.3.2 - ETA 3/26 - Goals:
+- 0.3.3 - ETA 4/2 - Goals:
     - Embedded browser window
         - Sneak integration
-    - Generalized preview
+    - Learning mode
+        - Achievements
+        - Tutor pane / interactive tutor
+
+- 0.3.4 - ETA 8/2 - Goals:
+    - Preview work
+        - Generalized preview
         - Generalize preview API
         - JS live preview
         - React live preview
         - Unit testing live preview
-
-- 0.4.0 - ??
-    - Enhanced tutorial experience
-        - Achievements
-        - Tutor pane / interactive tutor
-        - Coach / 'vimlint'
+    - Plugin Management
+       - Install plugins via `plugins` configuration setting
+         - Oni plugins from NPM
+         - Vim plugins from Github
+       - Template for creating a plugin
+       - Youtube video on plugin creation
+       - Enabling / disabling plugins from the sidebar
 
 # On-deck
 
