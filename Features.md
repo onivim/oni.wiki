@@ -41,7 +41,7 @@ If a [language support](https://github.com/onivim/oni/wiki/Language-Support) is 
 Fuzzy Finder is a quick and easy way to switch between files. It's similar in goal to the Ctrl-P plugin, and the built-in functionality editors like VSCode and Atom provide.
 
 ### Entry point
-- `<C-p>` - show the Fuzzy Finder menu
+- `<C-p>` - show the Fuzzy Finder menu (`<Command-p>` on mac)
 
 ### Commands
 - `<C-n>` - navigate to next entry in the Fuzzy Finder menu
@@ -59,7 +59,7 @@ The Fuzzy Finder strategy can be configured by the `editor.quickOpen.execCommand
 The Command Palette offers another command-line based interface to Oni. 
 
 ### Entry point 
- - `<C-P>`
+ - `<C-P>` (`<Command-P>` on mac)
 
 ### Commands
 - `<C-n>` - navigate to next entry in the Command Palette menu
