@@ -130,8 +130,8 @@ Go language support depends on the [go-langserver](https://github.com/sourcegrap
 #### Example Golang configuration:
 ```
 // language server configuration
-    "language.go.languageServer.rootFiles": [".git"],
-    "language.go.languageServer.command": ["go-langserver"],
+    "language.go.languageServer.rootFiles": [".git"], // In a git repository
+    "language.go.languageServer.command": "go-langserver",
     "language.go.languageServer.arguments": ["--gocodecompletion", "--freeosmemory", "false"],
 ```
 
