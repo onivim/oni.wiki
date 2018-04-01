@@ -163,7 +163,7 @@ Oni features a buffer tab bar, like many common IDEs. VIM has its own definition
 
 ### Options
 
-- `tabs.mode` - If set to `tabs`, shows vim tabs. If set to `buffers`, shows open buffers. If set to `native` show the native vim tab bar. Finally, if set to `hidden`, show no tab bar at all. (Default: `buffers`. Requires Neovim 0.2.1+)
+- `tabs.mode` - If set to `tabs`, shows vim tabs. If set to `buffers`, shows open buffers. If set to `native` show the native vim tab bar. Finally, if set to `hidden`, show no tab bar at all. (Default: `tabs`. Requires Neovim 0.2.1+)
 
 ## TextMate Highlighting
 
