@@ -156,10 +156,10 @@ Oni provides a `StatusBar` API for adding new items to the status bar.
 
 ## Tabs
 
-Oni features a buffer tab bar, like many common IDEs. VIM has its own definition of a "Tab", which is really a set of windows and buffers. By default, the tabs in Oni correspond to open files (buffers). You can override this, and show vim-defined tabs, by setting the `tabs.mode` setting to `tabs`
+Oni features a buffer tab bar, like many common IDEs. VIM has its own definition of a "Tab", which is really a set of windows and buffers. By default, the tabs in Oni correspond to vim-defined tabs. You can override this, and show open files (buffers), by setting the `tabs.mode` setting to `buffers`
 
 ### Commands
-- `[b` and `]b` will cycle through buffers, which has the effect of moving through the tabs.
+- `[b` and `]b` will cycle through tabs.
 
 ### Options
 
