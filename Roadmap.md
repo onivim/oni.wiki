@@ -26,25 +26,23 @@
 # On-deck
 
 - Additional tutorials
+    - 'Challenges'
+    - Split-window tutorial
+    - Sneak-mode tutorial
+    - Auto completion tutorial
+    - Menu tutorial
 - Embedded browser
     - Neovim as editor
 - Markdown LSP
 - Additional LSP support
     - Go automation
-    - Reason automation
+
 - Support yode integration
 - Documentation / Education
     - youtube videos for customization
 
 # Backlog
 
-- Plugin manager
-    - installer
-        - npm strategy
-        - vscode compatibility
-        - vim / github
-    - discovery
-    - template for creating plugins
 - Additional LSP support
     - Refactoring / code action support
     - Code lens support
@@ -69,10 +67,14 @@
 - Remote support (#247)
 - Localization
 - Additional UI improvements
+  - Mouse integration - 
   - Smooth scroll in editor window
   - Minimap scrollbar
 
 # Completed
+
+- 0.3.2
+    - [x] Reason automation
 
 - 0.3.1
     - [x] TypeScript configuration
