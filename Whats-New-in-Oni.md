@@ -1,5 +1,135 @@
 # What's New in Oni
 
+## v0.3.2 - 4/3/2018
+
+### Breaking changes
+
+- __OSX / Linux__ The path for configuration files has moved from `~/.oni` to `~/.config/oni` - #1478. Make sure to move your configuration files by running `TODO`
+- The filter strategy for our 'fuzzy finder' has switched from `fuse` to `regex` - #1793. If you prefer the old behavior, make sure to set the `editor.quickOpen.filterStrategy` to `'fuse'`.
+- Some opinionated defaults were removed from our `init.vim` in #1811. If you prefer the old behavior, you can bring them back in your `init.vim`.
+- `vim-surround` is added as a default plugin.
+
+> NOTE: The embedded browser is enabled by default now, but it is still a WIP and an alpha-quality feature - please do NOT use it for anything security critical!
+
+### All changes
+
+- __Enhancements__
+    - QuickOpen: Add refinement capability (#1727 - thanks @CrossR!)
+    - QuickOpen: Use `regex` as the default filter strategy (#1793)
+    - Configuration: Use XDG compliant path for config files (Linux/Mac) (#1792 - thanks @rgehan!)
+    - Achievements: Implement achievements feature (#1797, #1827)
+    - Sidebar: Add learning pane (#1617, #1812, #1825, #1869, #1924)
+    - Tutorial: Implement interactive tutorial framework (#1805, #1832, #1868, #1881, #1878, #1880, #1898, #1909, #1900, #1986, #1996)
+    - Configuration: Open a split view with a reference of available configuration settings (#1795 - thanks @rgehan!)
+    - Achievements: Add 'Trophy Case' buffer layer (#1810)
+    - Achievements: Implement initial achievements set (#1891, #1908, #1911, #1976, #1981, #1982)
+    - Tidy up and remove options from default vim config (#1811 - thanks @CrossR!)
+    - Tutorial: Basic Movement (#1820, #1830)
+    - Tutorial: Delete Character (#1912, #1955)
+    - Tutorial: Beginnings and endings (#1963)
+    - Tutorial: Basic word motion (#1964)
+    - Tutorial: Delete operator (#1965)
+    - Tutorial: Move-and-insert (#1956)
+    - Clean up styling in Menu - remove underline, replace with colored highlights (#1814 - thanks @rgehan!)
+    - Update title bar background color for one-dark (#1858)
+    - Browser: Implement editable address bar (#1834)
+    - Browser: Make browser buttons sneakable (#1867)
+    - UX: Add particle system API for use with tutorials / sneak (#1876)
+    - Change navigateToProjectRoot to accept folders (#1866 - thanks @CrossR!)
+    - Initial implementation of chorded key presses (#1892)
+    - Add configuration setting / metadata API (#1896)
+    - Browser: Enable sneaking to text input boxes (#1895)
+    - Browser: Add 'browser.zoomFactor' configuration value (#1901)
+    - Sneak: Add subtle particle effect when selected sneak item (#1910)
+    - Support more file types (#1936 - thanks @mikl!)
+    - Notification: Add buttons to the notification UX (#1937)
+    - Add default configuration for Haskell LSP (#1918 - thanks @Tehnix!)
+    - Configuration: Add syntax highlighting to config reference (#1922 - thanks @Akin909!)
+    - Enable `learning` and `achievements` features by default (#1975)
+    - Extend `OniCommand` to allow passing arguments (#1984 - thanks @CrossR!)
+    - Windows: Update builds so that we have dedicated x64/x86 builds! (#1905 - thanks @CrossR!)
+    - Tutorial: Add notes column showing relevant keys to use (#1994)
+    - Add `vim-surround` as default plugin (#2003 - thanks @muream!)
+    - Tutorial: Find in buffer (#2006 - thanks @muream!)
+
+- __Bug Fixes__
+    - Fix tabs so that they use the correct id when closing / focusing (#1761 - thanks @rgehan!)
+    - Statusbar: Add truncation to working directory path (#1775 - thanks @Akin909!)
+    - Fix jerkiness on adding a new tab (#1782)
+    - Fix GitHub brand typo (#1784 - thanks @montogeek!)
+    - Snippets: Placeholder highlighting not rendering on initial insert (#1790)
+    - Token colors not being overridden by `editor.tokenColors` setting (#1791)
+    - Fix #1578 - regression in `editor.textMateHighlighting.debugScopes` (#1794)
+    - Fix #1799 - crash with heavy macro usage (#1801)
+    - Hide commandline overlay when editor is disposed (#1803)
+    - Fix #1798 - Error on load (#1800)
+    - Fix regression in `autoread` workaround (#1819 - thanks @CrossR!)
+    - Fix menu empty item selection (#1816 - thanks @CrossR!)
+    - Bug fix: Check if linecontent before executing getTokenAt (#1697 - thanks @Akin909!)
+    - Fix highlighting of differently cased words in QuickOpen (#1831 - thanks @rgehan!)
+    - Highlight text crash fix (#1852 - thanks @CrossR!)
+    - Configuration: Handle reload from any editor (#1855)
+    - Command Palette: Crop command details when too long (#1879)
+    - Fix drag-and-drop of files onto Oni (#1882 - thanks @CrossR!)
+    - Sneak: Don't show sneak hints for elements outside the window (#1884)
+    - Fix issue where input would be swallowed when switching between multiplexed editors (#1893)
+    - Fix regression in auto-closing pairs due to chorded input logic (#1902)
+    - Tutorial: Fix null goals showing up (#1904)
+    - Tutorial: Don't load init.vim for tutorial experiences (#1966)
+    - Tutorial: Improve responsiveness of tutorial completion screen (#1967)
+    - Configuration: Fix bug with setting a default value (#1977)
+    - Fix #1924 - Tutorial: Swapping tutorials does not work (#1983)
+    - Fix accelerator key in Exit menu entry (#2001 - thanks @tom-james-watson!)
+    - Fix broken OSX builds (#2014)
+    
+- __Dependencies__
+    - Upgrade `electron` to `1.8.4` (#1843)
+    - Upgrade `oni-api` to `0.0.41` (#1779)
+    - Upgrade `electron-builder` to `20.5.1` (#1844)
+    - Upgrade `spectron` to `3.8.0` (#1845)
+    - Upgrade `rxjs` to `5.5.8`  (#1954)
+
+- __Refactoring__
+    - Refactor menu-item-click to use command (#1787)
+    - Refactor blur/focus handling to WindowManager (#1786)
+    - Remove unused `errors` class (#1788)
+    - Remove task registration from editor (#1789)
+    - Remove unused project configuration class (#1796)
+    - Improve editor disposal (#1807)
+    - Refactoring: Move flip animation to separate component (#1808)
+    - Refactor FileIcon to styled-components (#1980 - thanks @Cryza!)
+    - Refactor `HighlightText.tsx` to styled-components (#2000 - thanks @Cryza!)
+
+- __Developer Experience__
+    - We now have automation coverage for our `reason` language integration! (#1189)
+    - Dynamic file associations - consolidation of file assocations across platforms. (#1769 - thanks @mgbennett!)
+    - Automation - Stop tests if one fails (#1826)
+    - Add test case for autoread functionality (#1824, #1841)
+    - Automation: Log out window count prior to stopping (#1833)
+    - Automation: Update buffers test to use explicit buffers mode (#1835)
+    - Add enzyme testing infrastructure, so that we can now test React components! (#1552 - thanks @Akin909!)
+    - Add additional logging for main process, to debug issues with it closing (#1849)
+    - Add build script to uplaod builds to azure (#1850)
+    - Build: Increase timeout of dmg packing on OSX (#1861)
+    - Automation: Update 'stop' logic to retry (#1865, #1872)
+    - Build: Add debug logging to electron builder (#1848)
+    - Automation: Retry integration tests (#1863)
+    - Build: Split travis build steps to improve reliability (#1889)
+    - Build: Upload manifest file for successful builds (#1939)
+
+- __Experimental__
+    - Implement closing splits with `editor.splits.mode` set to `oni` (#1703)
+    - Focus previous editor on close with `oni` split mode (#1804)
+    - Fix exception when creating a new split after closing a split with `oni` split mode (#1854)
+    - Generalized Preview - scaffolding of API (#1871)
+    - Plugin management - add 'plugins' configuration setting (#1903)
+
+- __Documentation__
+    - Update `ISSUE_TEMPLATE.md` to point to insiders page
+    - Update `README.md` with link to Patreon
+    - Update `BACKERS.md` with our new backers!
+
+
 ## v0.3.1 - 3/12/2018
 
 ![screenshot-darwin](https://user-images.githubusercontent.com/13532591/37300119-704800a0-25e2-11e8-9876-d137f4d6eccd.png)
