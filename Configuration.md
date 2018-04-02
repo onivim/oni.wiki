@@ -152,6 +152,11 @@ Available options are:
     Font family. There is a problem on MacOS when a font has multiple typefaces. If you want
     to select a specific typeface instead of the default one, try using the filename containing
     the specific typeface, See [this issue](https://github.com/onivim/oni/issues/1059#event-1384056097)
+	**N.B.**: For `macOS` users to find the PostScript font name for a font, you can open up the Font Book app,
+	select the font you want to use, and type `command-i`
+
+	#### You should see:
+<img src="https://user-images.githubusercontent.com/78856/37809109-b58e876a-2e1b-11e8-91a3-e865d75011ae.png" alt="screenshot of font book" style="width: 100px;"/>
 
 - **editor.fontLigatures** (default: `true`)  
     If true, ligatures are enabled.
@@ -289,16 +294,20 @@ Enable a sidebar on the left side, containing a File Explorer and other useful f
 
 ### Externalised Command Line
 
-To use the externalised commandline set the following options, the commandline employs Icons to replace `/` and `?` for searching to use these icons set the icons options to true.
+The externalised commandline replaces the Vim default command line that lives at the bottom of the screen with one that
+has styling like that of the Quick Open and Command Palette windows.
+
 - **commandline.mode** (default: `true`)  
-    If the externalised commandline should be enabled or not. 
-- **commandline.icons** (default: `true`)  
-    If the externalised commandline should have icons for different operations or not. 
+    If the externalised commandline should be enabled or not. Setting this to false will revert to the standard Vim commandline at the bottom of the screen.
+- **commandline.icons** (default: `true`)
+    The commandline employs Icons to replace `/` and `?` for searching, which default to on. Setting this to `false` will remove the search icons when using `/` or `?`.
 
 #### Externalised Wild Menu
 
+The externalised wildmenu replaces the vim default wildmenu, that is the menu that appears when pressing tab for the auto completion of options. It is stylised to look more like the Quick Open and Command Palette drop downs. This is only enabled if the externalised commandline is enabled.
+
 - **wildmenu.mode** (default: `true`)  
-    If the externalised wild menu should be enabled or not.  
+    If the externalised wild menu should be enabled or not. Set this to `false` to revert to the vim default.
 
 ### `experimental`
 

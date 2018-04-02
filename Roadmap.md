@@ -1,50 +1,48 @@
 # Upcoming
 
-- 0.3.1 - ETA 3/9 - Goals:
-    - TypeScript configuration
-    - Snippet support
-      - Compatibility with VSCode snippets
-      - Compatibility with UltiSnips snippets
-    - Textmate themes enabled by default
-    - Achievements
 
-- 0.3.2 - ETA 3/26 - Goals:
+- 0.3.3 - ETA 4/2 - Goals:
     - Embedded browser window
         - Sneak integration
-    - Generalized preview
+    - Learning mode
+        - Achievements
+        - Tutor pane / interactive tutor
+
+- 0.3.4 - ETA 8/2 - Goals:
+    - Preview work
+        - Generalized preview
         - Generalize preview API
         - JS live preview
         - React live preview
         - Unit testing live preview
-
-- 0.4.0 - ??
-    - Enhanced tutorial experience
-        - Achievements
-        - Tutor pane / interactive tutor
-        - Coach / 'vimlint'
+    - Plugin Management
+       - Install plugins via `plugins` configuration setting
+         - Oni plugins from NPM
+         - Vim plugins from Github
+       - Template for creating a plugin
+       - Youtube video on plugin creation
+       - Enabling / disabling plugins from the sidebar
 
 # On-deck
 
 - Additional tutorials
+    - 'Challenges'
+    - Split-window tutorial
+    - Sneak-mode tutorial
+    - Auto completion tutorial
+    - Menu tutorial
 - Embedded browser
     - Neovim as editor
 - Markdown LSP
 - Additional LSP support
     - Go automation
-    - Reason automation
+
 - Support yode integration
 - Documentation / Education
     - youtube videos for customization
 
 # Backlog
 
-- Plugin manager
-    - installer
-        - npm strategy
-        - vscode compatibility
-        - vim / github
-    - discovery
-    - template for creating plugins
 - Additional LSP support
     - Refactoring / code action support
     - Code lens support
@@ -53,15 +51,36 @@
         - Flow
         - Vue
         - Elm
+- Snippets
+  - Compatibility with UltiSnips snippets
+- Plugin examples
+  - GitHub plugin
 - Version control integration
+  - Diffing / merging buffer layers
+  - Sidebar pane (conflicts)
+  - Explorer integration - files with modifications / staged
+  - Markers in editor window
 - Debug protocol support
 - Project configuration support
 - Project templates
 - Enhanced vimtutor
 - Remote support (#247)
 - Localization
+- Additional UI improvements
+  - Mouse integration - 
+  - Smooth scroll in editor window
+  - Minimap scrollbar
 
 # Completed
+
+- 0.3.2
+    - [x] Reason automation
+
+- 0.3.1
+    - [x] TypeScript configuration
+    - [x] Snippet support
+      - [x] Compatibility with VSCode snippets
+    - [x] Textmate themes enabled by default
 
 - 0.3
     - [x] Externalize wildmenu + cmdline enabled

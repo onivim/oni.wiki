@@ -36,6 +36,8 @@ defaults write com.extropy.oni ApplePressAndHoldEnabled -bool false
 
 > If you do not have Neovim, follow the instructions to [Install Neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim) and ensure the 'nvim' binary is available. Version `0.2.1` is required..
 
+> Information on setting the optional `ONI_NEOVIM_PATH` environment variable can be found [here](https://github.com/onivim/oni/wiki/FAQ#why-isnt-oni-loading-neovim-for-me).
+
 - Download the [.deb package (64-bit)](https://github.com/onivim/oni/releases/download/v0.3.1/Oni-0.3.1-amd64-linux.deb)
 - Install the package with `sudo dpkg -i <file>.deb`
 
@@ -44,6 +46,8 @@ A [tar.gz](https://github.com/onivim/oni/releases/download/v0.3.1/Oni-0.3.1-x64-
 ### Red Hat based distributions (Fedora, CentOS)
 
 > If you do not have Neovim, follow the instructions to [Install Neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim) and ensure the 'nvim' binary is available. Version `0.2.1` is required..
+
+> Information on setting the optional `ONI_NEOVIM_PATH` environment variable can be found [here](https://github.com/onivim/oni/wiki/FAQ#why-isnt-oni-loading-neovim-for-me).
 
 - Download the [.rpm package](https://github.com/onivim/oni/releases/download/v0.3.1/Oni-0.3.1-x86_64-linux.rpm)
 - Install the package with `sudo dnf install <file>.rpm`
@@ -56,3 +60,4 @@ A [tar.gz](https://github.com/onivim/oni/releases/download/v0.3.1/Oni-0.3.1-x64-
 - Install the package with `yaourt -S oni`
 
 A [tar.gz](https://github.com/onivim/oni/releases/download/v0.3.1/Oni-0.3.1-x64-linux.tar.gz) is also available.
+

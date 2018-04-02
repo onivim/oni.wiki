@@ -1,7 +1,7 @@
 Oni by default overrides some configurations to provide an IDE-like experience, here follows a method to strip Oni to make it behave more like vim:
 
 ```js
-// .oni/config.js
+// .config/oni/config.js
 
 const activate = (oni) => {
   oni.input.unbind("<c-g>") // make C-g work as expected in vim
@@ -14,8 +14,11 @@ module.exports = {
   "oni.loadInitVim": true, // Load user's init.vim
   "oni.useDefaultConfig": false, // Do not load Oni's init.vim
   "autoClosingPairs.enabled": false, // disable autoclosing pairs
+  "editor.quickOpen.filterStrategy": "regex", // A strategy for the fuzzy finder closer to CtrlP
   'commandline.mode': false, // Do not override commandline UI
-  'wildmenu.mode': false // Do not override wildmenu UI
+  'wildmenu.mode': false, // Do not override wildmenu UI,
+  "learning.enabled": false, // Turn off learning pane
+  "achievements.enabled": false, // Turn off achievements tracking / UX
 }
 ```
 
@@ -42,4 +45,13 @@ set mouse=a
 
 set list
 set listchars=trail:·
+```
+
+If you share a config file between vim versions, you may use the following to check if you are in Oni or not.
+This will allow you to enable or disable features in Oni specifically.
+
+```viml
+if exists('g:gui_oni')
+    " Statements here
+endif
 ```

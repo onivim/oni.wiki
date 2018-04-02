@@ -41,7 +41,7 @@ If a [language support](https://github.com/onivim/oni/wiki/Language-Support) is 
 Fuzzy Finder is a quick and easy way to switch between files. It's similar in goal to the Ctrl-P plugin, and the built-in functionality editors like VSCode and Atom provide.
 
 ### Entry point
-- `<C-p>` - show the Fuzzy Finder menu
+- `<C-p>` - show the Fuzzy Finder menu (`<Command-p>` on mac)
 
 ### Commands
 - `<C-n>` - navigate to next entry in the Fuzzy Finder menu
@@ -59,7 +59,7 @@ The Fuzzy Finder strategy can be configured by the `editor.quickOpen.execCommand
 The Command Palette offers another command-line based interface to Oni. 
 
 ### Entry point 
- - `<C-P>`
+ - `<C-P>` (`<Command-P>` on mac)
 
 ### Commands
 - `<C-n>` - navigate to next entry in the Command Palette menu
@@ -105,7 +105,37 @@ You can quickly edit snippets for the current file type using the command palett
 
 Per-user snippets are stored in the user's configuration directory, in a `snippets` folder. Each language has an associated file, for example, the `typescript` snippets would be stored in `snippets/typescript.json`.
 
-The snippet format is the same as VSCode's [snippet format](https://code.visualstudio.com/docs/editor/userdefinedsnippets), and we support the same set of snippet variables.
+The snippet format is the same as VSCode's [snippet format](https://code.visualstudio.com/docs/editor/userdefinedsnippets), and we support the same set of snippet variables. Because of this, a lot of the time
+adding snippets can be as easy as copying them from an existing VSCode extension.
+
+One thing to look out for is that the snippets are of the format outlined below, otherwise they will not load
+correctly. This may not be the case if the VSCode extension processes the snippets somewhat before loading 
+them fully.
+
+```
+{
+    "name": {
+        "prefix": "The trigger of the snippet",
+        "body": [
+          "Contents of the snippet",
+          "Where each element is each line of the snippet",
+          "Input parameters are added with ${1:id}",
+          "Where the id can be used to duplicate text"
+          "Elements are 1 indexed",
+        ],
+        "description": "A given description"
+    },
+    "For_Loop": {
+        "prefix": "for",
+        "body": [
+          "for (const ${2:element} of ${1:array}) {",
+          "\t$0",
+          "}"
+        ],
+        "description": "For Loop"
+    }
+}
+```
 
 ## Status Bar
 
@@ -126,14 +156,15 @@ Oni provides a `StatusBar` API for adding new items to the status bar.
 
 ## Tabs
 
-Oni features a buffer tab bar, like many common IDEs. VIM has its own definition of a "Tab", which is really a set of windows and buffers. By default, the tabs in Oni correspond to open files (buffers). You can override this, and show vim-defined tabs, by setting the `tabs.mode` setting to `tabs`
+Oni features a buffer tab bar, like many common IDEs. VIM has its own definition of a "Tab", which is really a set of windows and buffers. By default, the tabs in Oni correspond to vim-defined tabs. You can override this, and show open files (buffers), by setting the `tabs.mode` setting to `buffers`
 
 ### Commands
-- `[b` and `]b` will cycle through buffers, which has the effect of moving through the tabs.
+- With `tabs.mode` set to `tabs`, you can use `gt` and `gT` to cycle through tabs
+- With `tabs.mode` set to `buffers`, `[b` and `]b` will cycle through buffers, which has the effect of moving through tabs.
 
 ### Options
 
-- `tabs.mode` - If set to `tabs`, shows vim tabs. If set to `buffers`, shows open buffers. If set to `native` show the native vim tab bar. Finally, if set to `hidden`, show no tab bar at all. (Default: `buffers`. Requires Neovim 0.2.1+)
+- `tabs.mode` - If set to `tabs`, shows vim tabs. If set to `buffers`, shows open buffers. If set to `native` show the native vim tab bar. Finally, if set to `hidden`, show no tab bar at all. (Default: `tabs`. Requires Neovim 0.2.1+)
 
 ## TextMate Highlighting
 
