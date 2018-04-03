@@ -9,7 +9,7 @@
         - Tutor pane / interactive tutor
 
 - 0.3.4 - ??? - Goals:
-    - Improved on-boarding
+    - Improved on-boarding (#2020)
     - Plugin Management
        - Install plugins via `plugins` configuration setting
          - Oni plugins from NPM
@@ -17,8 +17,6 @@
        - Template for creating a plugin
        - Youtube video on plugin creation
        - Enabling / disabling plugins from the sidebar
-
-
 
 # On-deck
 
