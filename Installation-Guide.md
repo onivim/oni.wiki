@@ -16,7 +16,7 @@ A [zip archive](https://github.com/onivim/oni/releases/download/v0.3.1/Oni-0.3.1
 
 > You may want to add Oni to your `%PATH%`, so that from the console, you can open Oni via `oni`
 
-The default shell for windows is the command prompt. If you want to use `bash` instead add `set shell="bash"` to your `init.vim`.
+The default shell for windows is the command prompt. If you have a Linux sub-system installed and want to use `bash` instead add `set shell="bash"` to your `init.vim`.
 
 ## Mac
 
