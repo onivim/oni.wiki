@@ -9,6 +9,7 @@
         - Tutor pane / interactive tutor
 
 - 0.3.4 - ??? - Goals:
+    - Improved on-boarding
     - Preview work
         - Generalized preview
         - Generalize preview API
