@@ -1,11 +1,14 @@
 - [config.js](#configjs) format
     - [Workspace Configuration](#workspace-configuration)
 - [Options](#options)
+   - [`achievements`](#achievements)
    - [`autoClosingPairs`](#autoclosingpairs)
    - [`autoUpdate`](#autoupdate)
+   - [`browser`](#browser)
    - [`colors`](#colors)
    - [`oni`](#oni)
    - [`editor`](#editor)
+   - [`learning`](#learning)
    - [`ui`](#ui)
    - [`statusbar`](#statusbar)
    - [`tabs`](#tabs)
@@ -63,6 +66,11 @@ The workspace configuration takes precedence over per-user configuration.
 
 Config options are organized by namespaces.  The full default configuration can be found [here](https://github.com/onivim/oni/blob/master/browser/src/Services/Configuration/DefaultConfiguration.ts).
 
+### `achievements`
+
+- **achievements.enabled** (default: `true`)
+    Set whether or not the achievements feature is enabled.
+
 ### `autoClosingPairs`
 
 See [Auto-Closing Pairs](https://github.com/onivim/oni/wiki/Language-Support#auto-closing-pairs) in the [Language Support](https://github.com/onivim/oni/wiki/Language-Support) section.
@@ -70,6 +78,17 @@ See [Auto-Closing Pairs](https://github.com/onivim/oni/wiki/Language-Support#aut
 ### `autoUpdate`
 - **autoUpdate.enabled** (default: `true`)  
     Set whether or not Oni should check for updates on startup.
+
+## `browser`
+
+- **browser.defaultUrl** (default: `https://github.com/oni/onivim`)  
+    Set the default url that the browser window opens to when selecting `Browser: Vertical Split` or `Browser: Horizontal Split` from the command palette
+
+- **browser.enabled** (default: `true`)
+    Set whether or not the embedded browser is enabled.
+
+- **browser.zoomFactor** (default: `1.0`)
+    Set the 'zoomFactor' of the window. A zoom of `1.0` equals 100%, a zoom of `0.5` equals 50%, `2.0` is 200%.
 
 ### `colors`
 
@@ -201,6 +220,11 @@ Available options are:
 
 - **editor.cursorColumnOpacity** (default: `0.1`)  
     Defines opacity of cursor column highlight.  Only valid when `editor.cursorColumn: true`.
+
+### `learning`
+
+- **learning.enabled** (default: `true`)
+    Sets whether or not the learning feature is enabled (this includes the learning sidebar and the interactive tutorials)
 
 ### `ui`
 
