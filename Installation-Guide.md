@@ -8,11 +8,14 @@
 
 ## Windows
 
-- Download the [Oni installer](https://github.com/onivim/oni/releases/download/v0.3.1/Oni-0.3.1-ia32-win.exe) for Windows
+- Download the [Oni installer (x64)](https://github.com/onivim/oni/releases/download/v0.3.2/Oni-0.3.2-win.exe) for Windows
 - Once it is downloaded, run the installer. This will only take a minute.
-- By default, Oni is installed under `C:\Program Files (x86)\Oni` for a 64-bit machine.
+- By default, Oni is installed under `C:\Program Files\Oni`
 
-A [zip archive](https://github.com/onivim/oni/releases/download/v0.3.1/Oni-0.3.1-ia32-win.zip) is also available.
+There are also other formats available:
+- [zip (x64)](https://github.com/onivim/oni/releases/download/v0.3.2/Oni-0.3.2-win.zip)
+- [exe (x86)](https://github.com/onivim/oni/releases/download/v0.3.2/Oni-0.3.2-ia32-win.exe)
+- [zip (x86)](https://github.com/onivim/oni/releases/download/v0.3.2/Oni-0.3.2-ia32-win.zip)
 
 > You may want to add Oni to your `%PATH%`, so that from the console, you can open Oni via `oni`
 
@@ -20,7 +23,7 @@ The default shell for windows is the command prompt. If you have a Linux sub-sys
 
 ## Mac
 
-- Download [Oni](https://github.com/onivim/oni/releases/download/v0.3.1/Oni-0.3.1-osx.dmg) for Mac
+- Download [Oni](https://github.com/onivim/oni/releases/download/v0.3.2/Oni-0.3.2-osx.dmg) for Mac
 - Double-click on the archive to expand
 - Drag `Oni.app` to the `Applications` folder
 
@@ -40,10 +43,10 @@ defaults write com.extropy.oni ApplePressAndHoldEnabled -bool false
 
 > Information on setting the optional `ONI_NEOVIM_PATH` environment variable can be found [here](https://github.com/onivim/oni/wiki/FAQ#why-isnt-oni-loading-neovim-for-me).
 
-- Download the [.deb package (64-bit)](https://github.com/onivim/oni/releases/download/v0.3.1/Oni-0.3.1-amd64-linux.deb)
+- Download the [.deb package (64-bit)](https://github.com/onivim/oni/releases/download/v0.3.2/Oni-0.3.2-amd64-linux.deb)
 - Install the package with `sudo dpkg -i <file>.deb`
 
-A [tar.gz](https://github.com/onivim/oni/releases/download/v0.3.1/Oni-0.3.1-x64-linux.tar.gz) is also available.
+A [tar.gz](https://github.com/onivim/oni/releases/download/v0.3.2/Oni-0.3.2-x64-linux.tar.gz) is also available.
 
 ### Red Hat based distributions (Fedora, CentOS)
 
@@ -51,15 +54,15 @@ A [tar.gz](https://github.com/onivim/oni/releases/download/v0.3.1/Oni-0.3.1-x64-
 
 > Information on setting the optional `ONI_NEOVIM_PATH` environment variable can be found [here](https://github.com/onivim/oni/wiki/FAQ#why-isnt-oni-loading-neovim-for-me).
 
-- Download the [.rpm package](https://github.com/onivim/oni/releases/download/v0.3.1/Oni-0.3.1-x86_64-linux.rpm)
+- Download the [.rpm package](https://github.com/onivim/oni/releases/download/v0.3.2/Oni-0.3.2-x86_64-linux.rpm)
 - Install the package with `sudo dnf install <file>.rpm`
 
-A [tar.gz](https://github.com/onivim/oni/releases/download/v0.3.1/Oni-0.3.1-x64-linux.tar.gz) is also available.
+A [tar.gz](https://github.com/onivim/oni/releases/download/v0.3.2/Oni-0.3.2-x64-linux.tar.gz) is also available.
 
 ### Arch based distributions
 
 - Available via the [AUR](https://aur.archlinux.org/packages/oni/)
 - Install the package with `yaourt -S oni`
 
-A [tar.gz](https://github.com/onivim/oni/releases/download/v0.3.1/Oni-0.3.1-x64-linux.tar.gz) is also available.
+A [tar.gz](https://github.com/onivim/oni/releases/download/v0.3.2/Oni-0.3.2-x64-linux.tar.gz) is also available.
 
