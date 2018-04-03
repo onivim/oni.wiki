@@ -1,6 +1,7 @@
 - [Code Completion](#code-completion)
 - [Fuzzy Finder](#fuzzy-finder)
 - [Command Palette](#command-palette)
+- [Embedded Browser](#embedded-browser)
 - [Quick Info](#quick-info)
 - [Snippets](#snippets)
 - [Status Bar](#status-bar)
@@ -73,6 +74,21 @@ Currently, the Command Palette includes items from:
   - Plugin commands
   - Launch parameters from the `.oni` folder
 
+## Embedded Browser
+
+![embedded-browser](https://user-images.githubusercontent.com/13532591/38274487-c4b28120-3743-11e8-9a54-7cfd4126f054.gif)
+
+The embedded browser lets you browse and navigate websites from within Oni, acting like another type of Vim buffer.
+
+> __NOTE:__ The embedded browser is still an _alpha quality_ feature. Please do not use it for security-critical work.
+
+### Entry point
+
+Open the [Command Palette](#command-palette) and use the `Browser: Open Vertical` or `Browser: Open Horizontal` commands.
+
+### Navigating
+
+The browser works great with "Sneak Mode" (accessible by `Control-G`) in order to navigate the UI without needing the mouse.
 
 ## Quick Info
 
