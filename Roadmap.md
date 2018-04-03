@@ -8,7 +8,7 @@
         - Achievements
         - Tutor pane / interactive tutor
 
-- 0.3.4 - ??? - Goals:
+- 0.4.0 - ??? - Goals:
     - Improved on-boarding (#2020)
     - Plugin Management
        - Install plugins via `plugins` configuration setting
