@@ -8,6 +8,7 @@
 - [Tabs](#tabs)
 - [TextMate Highlighting](#textmate-highlighting)
 - [Syntax / Compilation Errors](#syntax--compilation-errors)
+- [Interactive Tutorial](#interactive-tutorial)
 
 ## Code Completion
 
@@ -200,3 +201,11 @@ This feature is automatically enabled when Oni detects a filetype supported by o
 
 - `editor.errors.slideOnFocus` (default: `true`)  
 Enables / disables showing details when cursor is over an error.
+
+## Interactive Tutorial
+
+![tutorial-update](https://user-images.githubusercontent.com/13532591/38274659-41fa1aa8-3744-11e8-953d-4d763e64606b.gif)
+
+### Entry point
+
+The tutorials are available via the sidebar - the 'trophy' icon.
