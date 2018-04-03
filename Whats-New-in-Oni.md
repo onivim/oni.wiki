@@ -1,6 +1,6 @@
 # What's New in Oni
 
-## v0.3.2 - 4/3/2018
+## v0.3.2 - 4/2/2018
 
 ### Breaking changes
 
