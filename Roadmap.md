@@ -8,7 +8,7 @@
         - Achievements
         - Tutor pane / interactive tutor
 
-- 0.3.4 - ETA 8/2 - Goals:
+- 0.3.4 - ??? - Goals:
     - Preview work
         - Generalized preview
         - Generalize preview API
