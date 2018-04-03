@@ -15,10 +15,11 @@ module.exports = {
   "oni.useDefaultConfig": false, // Do not load Oni's init.vim
   "autoClosingPairs.enabled": false, // disable autoclosing pairs
   "editor.quickOpen.filterStrategy": "regex", // A strategy for the fuzzy finder closer to CtrlP
-  'commandline.mode': false, // Do not override commandline UI
-  'wildmenu.mode': false, // Do not override wildmenu UI,
+  "commandline.mode": false, // Do not override commandline UI
+  "wildmenu.mode": false, // Do not override wildmenu UI,
   "learning.enabled": false, // Turn off learning pane
   "achievements.enabled": false, // Turn off achievements tracking / UX
+  "editor.textMateHighlighting.enabled": false // Use vim syntax highlighting
 }
 ```
 
