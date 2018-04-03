@@ -51,6 +51,7 @@
     - Tutorial: Add notes column showing relevant keys to use (#1994)
     - Add `vim-surround` as default plugin (#2003 - thanks @muream!)
     - Tutorial: Find in buffer (#2006 - thanks @muream!)
+    - Browser: Auto-prefix URL if needed (#2016 - thanks @Akin909!)
 
 - __Bug Fixes__
     - Fix tabs so that they use the correct id when closing / focusing (#1761 - thanks @rgehan!)
@@ -81,7 +82,7 @@
     - Fix #1924 - Tutorial: Swapping tutorials does not work (#1983)
     - Fix accelerator key in Exit menu entry (#2001 - thanks @tom-james-watson!)
     - Fix broken OSX builds (#2014)
-    
+
 - __Dependencies__
     - Upgrade `electron` to `1.8.4` (#1843)
     - Upgrade `oni-api` to `0.0.41` (#1779)
