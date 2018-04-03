@@ -1,7 +1,7 @@
 # Upcoming
 
 
-- 0.3.3 - ETA 4/2 - Goals:
+- 0.3.2 - ETA 4/2 - Goals:
     - Embedded browser window
         - Sneak integration
     - Learning mode
