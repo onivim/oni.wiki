@@ -10,12 +10,6 @@
 
 - 0.3.4 - ??? - Goals:
     - Improved on-boarding
-    - Preview work
-        - Generalized preview
-        - Generalize preview API
-        - JS live preview
-        - React live preview
-        - Unit testing live preview
     - Plugin Management
        - Install plugins via `plugins` configuration setting
          - Oni plugins from NPM
@@ -23,6 +17,8 @@
        - Template for creating a plugin
        - Youtube video on plugin creation
        - Enabling / disabling plugins from the sidebar
+
+
 
 # On-deck
 
@@ -32,6 +28,12 @@
     - Sneak-mode tutorial
     - Auto completion tutorial
     - Menu tutorial
+- Preview work
+    - Generalized preview
+    - Generalize preview API
+    - JS live preview
+    - React live preview
+    - Unit testing live preview
 - Embedded browser
     - Neovim as editor
 - Markdown LSP
