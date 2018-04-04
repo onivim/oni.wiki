@@ -40,6 +40,7 @@
 
 # Backlog
 
+- Refactor core functionality to plugins
 - Additional LSP support
     - Refactoring / code action support
     - Code lens support
