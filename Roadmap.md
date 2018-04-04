@@ -71,7 +71,7 @@
 
 # Completed
 
-- 0.3.2
+- 0.3.2 - Released 4/2
     - [x] Embedded browser window
         - Sneak integration
     - [x] Learning mode
