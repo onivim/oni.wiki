@@ -1,12 +1,7 @@
 # Upcoming
 
 
-- 0.3.2 - ETA 4/2 - Goals:
-    - Embedded browser window
-        - Sneak integration
-    - Learning mode
-        - Achievements
-        - Tutor pane / interactive tutor
+
 
 - 0.4.0 - ??? - Goals:
     - Improved on-boarding (#2020)
@@ -75,6 +70,11 @@
 # Completed
 
 - 0.3.2
+    - [x] Embedded browser window
+        - Sneak integration
+    - [x] Learning mode
+        - Achievements
+        - Tutor pane / interactive tutor
     - [x] Reason automation
 
 - 0.3.1
