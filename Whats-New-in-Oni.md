@@ -7,8 +7,8 @@
 - __OSX / Linux__ The path for configuration files has moved from `~/.oni` to `~/.config/oni` - #1478. Make sure to move your configuration files by running:
 
 ```
-mkdir -p ~/config/.oni
-cp -r ~/.oni ~/config/.oni
+mkdir -p ~/.config/oni
+cp -r ~/.oni ~/.config/oni
 ```
 > NOTE: Double-check and make sure you don't already have a config file at `~/.config/oni` - you may want to back-up your config just to be safe! This will overwrite any existing configuration at `~/.config/oni`.
 
