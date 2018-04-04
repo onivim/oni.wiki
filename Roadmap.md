@@ -3,7 +3,7 @@
 
 
 
-- 0.4.0 - [???](https://www.patreon.com/onivim) - Goals:
+- 0.4.0 - [10/2](https://www.patreon.com/onivim) - Goals:
     - Improved on-boarding (#2020)
        - Minimal config
     - Plugin Management
