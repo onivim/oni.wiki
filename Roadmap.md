@@ -5,6 +5,7 @@
 
 - 0.4.0 - [???](https://www.patreon.com/onivim) - Goals:
     - Improved on-boarding (#2020)
+       - Minimal config
     - Plugin Management
        - Install plugins via `plugins` configuration setting
          - Oni plugins from NPM
