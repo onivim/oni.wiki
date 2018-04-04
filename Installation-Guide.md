@@ -27,7 +27,7 @@ The default shell for windows is the command prompt. If you have a Linux sub-sys
 - Double-click on the archive to expand
 - Drag `Oni.app` to the `Applications` folder
 
-Alternatively, Oni can be installed via Homebrew Cask:
+Alternatively, Oni can be installed via [Homebrew](https://caskroom.github.io/):
 
 ```sh
 brew update
