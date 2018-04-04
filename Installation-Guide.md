@@ -27,13 +27,20 @@ The default shell for windows is the command prompt. If you have a Linux sub-sys
 - Double-click on the archive to expand
 - Drag `Oni.app` to the `Applications` folder
 
+Alternatively, Oni can be installed via Homebrew Cask:
+
+```sh
+brew update
+brew cask install oni
+```
+
 To enable key repeat when pressing & holding a key in Oni, write the following in your terminal:
 
 ```sh
 defaults write com.extropy.oni ApplePressAndHoldEnabled -bool false
 ```
 
-> You can invoke `oni` from your terminal after adding it to your PATH, through CMD-Shift-P > Add to Path
+> You can invoke `oni` from your terminal after adding it to your PATH, by invoking the Command Menu (CMD-Shift-P) > Add to Path
 
 ## Linux
 
