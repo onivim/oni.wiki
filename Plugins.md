@@ -1,4 +1,4 @@
-Oni does not require the use of a plugin-manager such as pathogen or vundle (although you may use one if you wish, and this will be necessary if you are sharing a configuration between Neovim and Oni).  Oni will attempt to load all plugins found in the `$HOME/.oni/plugins` directory.  
+Oni does not require the use of a plugin-manager such as pathogen or vundle (although you may use one if you wish, and this will be necessary if you are sharing a configuration between Neovim and Oni).  Oni will attempt to load all plugins found in the `$HOME/.config/oni/plugins` directory.  
 
 - [Installing a Vim Plugin](#installing-a-vim-plugin)
   - [Included Vim Plugins](#included-vim-plugins)
@@ -8,7 +8,7 @@ Oni does not require the use of a plugin-manager such as pathogen or vundle (alt
 
 ### Installing a Vim Plugin
 
-To install a Vim plugin, you just need to create a directory inside `$HOME/.oni/plugins`.
+To install a Vim plugin, you just need to create a directory inside `$HOME/.config/oni/plugins`.
 
 `git clone` will usually do this for you, so for example, if you wanted to install this [Solarized Theme](https://github.com/lifepillar/vim-solarized8) by lifepillar, you'd run:
 
@@ -19,7 +19,7 @@ To install a Vim plugin, you just need to create a directory inside `$HOME/.oni/
 - `cd plugins`
 - `git clone https://github.com/lifepillar/vim-solarized8`
 
-This will clone the `vim-solarized8` plugin and create an `~/.oni/plugins/vim-solarized8` folder.
+This will clone the `vim-solarized8` plugin and create an `~/.config/oni/plugins/vim-solarized8` folder.
 
 Restart Oni, and execute `:colorscheme solarized8_light`, and enjoy your new theme!
 
@@ -64,7 +64,7 @@ Oni currently has the following plugins:
 
 As above, you just need to create a folder hosting the plugin, and install the dependencies. As an example, here's how you'd install the [oni-plugin-tslint](https://github.com/extr0py/oni-plugin-tslint) extension.
 
-- `cd ~/.oni`
+- `cd ~/.config/oni`
 - `mkdir -p plugins`
 - `cd plugins`
 - `git clone https://github.com/extr0py/oni-plugin-tslint`
