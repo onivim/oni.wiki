@@ -14,7 +14,7 @@ To install a Vim plugin, you just need to create a directory inside `$HOME/.conf
 
 > NOTE: On Windows, use your home directory (ie, `C:/users/<your username`) instead of `~`
 
-- `cd ~/.oni`
+- `cd ~/.config/oni`
 - `mkdir -p plugins`
 - `cd plugins`
 - `git clone https://github.com/lifepillar/vim-solarized8`
