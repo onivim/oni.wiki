@@ -21,7 +21,7 @@
      - [Markdown Preview](#markdown-preview)
    - [TextMate Highlighting](#textmate-highlighting)
    - [Clipboard Integration](#clipboard-integration)
-- [Key Bindings](https://github.com/onivim/oni/wiki/API#input)
+- [Key Bindings](https://github.com/onivim/oni/wiki/API-Examples#input)
 - [Programmability](#programmability)
    - [Examples](#examples)
 - [init.vim](#initvim) support
