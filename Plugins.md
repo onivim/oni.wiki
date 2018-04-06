@@ -5,6 +5,8 @@ Oni does not require the use of a plugin-manager such as pathogen or vundle (alt
   - [Incompatible Vim Plugins](#incompatible-vim-plugins)
 - [Installing an Oni Plugin](#installing-an-oni-plugin)
 - [API](#api)
+- [Available Plugins](#available-plugins)
+	- [Prettier Plugin](#prettier-plugin)
 
 ### Installing a Vim Plugin
 
@@ -95,3 +97,43 @@ You can explore the Oni API during runtime by doing the following:
 - Press `<C-P>` (open Command Palette)
 - Select "Open Dev Tools"
 - You can access the Oni object directly, ie:
+
+### Available Plugins
+Plugins bundled with Oni include: Prettier autoformatting plugin
+
+#### Prettier Plugin
+
+[Prettier](https://prettier.io/) is:
+* An opinionated code formatter
+* Supports many languages
+* Integrates with most editors
+* Has few options
+
+To use the prettier plugin in oni some default options must first be set
+``` js
+//The default config Oni ships with
+    "oni.plugins.prettier": {
+        settings: {
+            semi: false,
+            tabWidth: 2,
+            useTabs: false,
+            singleQuote: false,
+            trailingComma: "es5",
+            bracketSpacing: true,
+            jsxBracketSameLine: false,
+            arrowParens: "avoid",
+            printWidth: 80,
+        },
+		// TODO: Set this to true to enable formatting on save
+        formatOnSave: false,
+
+		// TODO: Set this to true to enable the plugin
+        enabled: false,
+    },
+```
+
+A list of the available configuration options can be found [here](https://prettier.io/docs/en/options.html).
+
+Once enabled a prettier statusbar item should appear in *compatible files*, if not compatible the plugin does not run and the icon disappears. Once formatted the icon will briefly change to indicate success or failure of the formatting and will also save the buffer.
+
+A format can also be manually triggered by clicking the statubar icon or selecting the `Autoformat with Prettier` option in the command pallette
