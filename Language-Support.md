@@ -14,6 +14,7 @@ Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/l
     - [C/C++](#cc)
     - [C#](#c)
     - [Go](#go)
+	- [Rust](#rust)
     - [Python](#python)
     - [Reason and OCaml](#reason-and-ocaml)
 
@@ -134,6 +135,18 @@ Go language support depends on the [go-langserver](https://github.com/sourcegrap
     "language.go.languageServer.command": "go-langserver",
     "language.go.languageServer.arguments": ["--gocodecompletion", "--freeosmemory", "false"],
 ```
+
+### Rust
+
+Rust language support is provided via the `rls`
+an example configuration is
+```json
+// Language Support - Rust
+"language.rust.languageServer.command": "rustup",
+"language.rust.languageServer.arguments": ["run", "stable", "rls"],
+"language.rust.languageServer.rootFiles": ["Cargo.toml"],
+```
+
 
 ### Python
 
