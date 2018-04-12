@@ -14,7 +14,7 @@ To install a Vim plugin, you just need to create a directory inside `$HOME/.conf
 
 `git clone` will usually do this for you, so for example, if you wanted to install this [Solarized Theme](https://github.com/lifepillar/vim-solarized8) by lifepillar, you'd run:
 
-> NOTE: On Windows, use your home directory (ie, `C:/users/<your username`) instead of `~`
+> NOTE: On Windows, use your AppData folder (ie, `%APPDATA%/oni`) instead of `~/.config/oni`
 
 - `cd ~/.config/oni`
 - `mkdir -p plugins`
