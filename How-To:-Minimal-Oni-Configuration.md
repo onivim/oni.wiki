@@ -42,9 +42,6 @@ set noshowcmd
 
 " Enable GUI mouse behavior
 set mouse=a
-
-set list
-set listchars=trail:·
 ```
 
 If you share a config file between vim versions, you may use the following to check if you are in Oni or not.
