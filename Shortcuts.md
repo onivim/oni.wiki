@@ -48,7 +48,7 @@
 ## Auto Completion
 | Keypress      | Command                     |
 | ------------- | --------------------------- |
-| Enter, Tab    | Select completion option.   |
+| Enter         | Select completion option.   |
 | Down, Ctrl-N  | Next completion option.     |
 | Up, Ctrl-P    | Previous completion option. |
 | Esc           | Close completion menu.      |
