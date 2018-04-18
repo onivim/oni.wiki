@@ -19,7 +19,7 @@
 - [node](https://nodejs.org/en/) v8 or higher
 - Run `npm install --global --production windows-build-tools` from an elevated PowerShell or cmd.exe (run as Administrator)
   - Amongst others, this will install Python2.7 in %USERPROFILE%\.windows-build-tools\python27
-If you have no other versions of python installed on your machine, it is OK to add this directory to your %PATH% environment variables. If other versions are installed, make sure to use a v2.7.
+If you have no other versions of python installed on your machine, it is OK to add this directory to your %PATH% environment variables. If other versions _are_ installed on your machine, make sure to use a v2.7 in the build steps below.
 
 ##### Linux
 - [node](https://nodejs.org/en/) v8 or higher
