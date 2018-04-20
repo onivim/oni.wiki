@@ -92,6 +92,16 @@ You can explore the Oni API during runtime by doing the following:
 - Press `<C-P>` (open Command Palette)
 - Select "Open Dev Tools"
 - You can access the Oni object directly, ie:
+```
+const helloMenu = Oni.menu.create();
+const menuItems = [{
+  icon: 'bookmark',
+  detail: 'You created a menu!',
+  label: 'Hello, menu!',
+}]
+helloMenu.show();
+helloMenu.setItems(menuItems);
+```
 
 ### Available Plugins
 Plugins bundled with Oni include: Prettier autoformatting plugin
