@@ -18,7 +18,8 @@ module.exports = {
   "wildmenu.mode": false, // Do not override wildmenu UI,
   "learning.enabled": false, // Turn off learning pane
   "achievements.enabled": false, // Turn off achievements tracking / UX
-  "editor.textMateHighlighting.enabled": false // Use vim syntax highlighting
+  "editor.textMateHighlighting.enabled": false, // Use vim syntax highlighting
+  "editor.typingPrediction": false // Wait for vim's confirmed typed characters, avoid edge cases
 }
 ```
 
