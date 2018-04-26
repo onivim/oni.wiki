@@ -157,3 +157,19 @@ Python language support depends on [pyls](https://github.com/palantir/python-lan
 ### Reason and OCaml
 
 Oni comes with `ocaml-language-server` out-of-the-box, however, make sure you have the other [pre-requisites installed](https://reasonml.github.io/docs/en/global-installation.html#recommended-through-npm-yarn) and that merlin is configured properly.
+
+### Java
+
+Java language support is provided via the [eclipse.jdt.ls](https://github.com/eclipse/eclipse.jdt.ls).
+The lastest version can be found on this [link](http://download.eclipse.org/jdtls/snapshots/jdt-language-server-latest.tar.gz). Decompress the file and put the folder on the PATH (for example `C:\jdt-language-server-latest`). Create a file called `java-language-server.bat` on the folder with (using Java 8):
+
+```
+cd C:\jdt-language-server-latest & java -Declipse.application=org.eclipse.jdt.ls.core.id1 -Dosgi.bundles.defaultStartLevel=4 -Declipse.product=org.eclipse.jdt.ls.core.product -Dlog.protocol=true -Dlog.level=NONE -noverify -Xmx1G -jar ./plugins/org.eclipse.equinox.launcher_1.5.0.v20180207-1446.jar -configuration ./config_win -data %1
+```
+
+On Oni an example configuration is:
+
+```json
+"language.java.languageServer.command": "java-language-server.bat",
+"language.java.languageServer.rootFiles": ["pom.xml"],
+```
