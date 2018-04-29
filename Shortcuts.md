@@ -21,6 +21,15 @@
 | Ctrl-W, Ctrl-J   | Move down a window.                     |
 | Ctrl-W, Ctrl-K   | Move up a window.                     |
 
+## Tab navigation
+| keypress            | command              | mode            |
+| ------------------- | -------------------- | --------------- |
+| gt                  | move to next tab     | normal          |
+| Ctrl-Shift-Up       | move to next tab     | normal + insert |
+| Ctrl-Shift-PageDown | move to next tab     | normal + insert |
+| gT                  | move to previous tab | normal          |
+| Ctrl-Shift-Down     | move to previous tab | normal + insert |
+| Ctrl-Shift-PageUp   | move to previous tab | normal + insert |
 
 ## Language Server Interaction
 | Keypress                        | Command                                                                                    |
