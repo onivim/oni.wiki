@@ -22,13 +22,23 @@
 | Ctrl-W, Ctrl-K   | Move up a window.                     |
 
 ## Tab navigation
-| keypress            | command              | mode            |
+| Keypress            | Command              | mode            |
 | ------------------- | -------------------- | --------------- |
 | gt                  | move to next tab     | normal          |
-| Ctrl-Shift-Up       | move to next tab     | normal + insert |
-| Ctrl-Shift-PageDown | move to next tab     | normal + insert |
 | gT                  | move to previous tab | normal          |
+
+same as:
+
+| Keypress            | Command              | mode            |
+| ------------------- | -------------------- | --------------- |
+| Ctrl-Shift-Up       | move to next tab     | normal + insert |
 | Ctrl-Shift-Down     | move to previous tab | normal + insert |
+
+same as:
+
+| Keypress            | Command              | mode            |
+| ------------------- | -------------------- | --------------- |
+| Ctrl-Shift-PageDown | move to next tab     | normal + insert |
 | Ctrl-Shift-PageUp   | move to previous tab | normal + insert |
 
 ## Language Server Interaction
