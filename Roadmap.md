@@ -13,6 +13,8 @@
        - Template for creating a plugin
        - Youtube video on plugin creation
        - Enabling / disabling plugins from the sidebar
+       - Plugin information available via buffer layer
+       - Refactor 'default' functionality to plugins
 
 # On-deck
 
