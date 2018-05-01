@@ -61,7 +61,7 @@ The Fuzzy Finder strategy can be configured by the `editor.quickOpen.execCommand
 The Command Palette offers another command-line based interface to Oni. 
 
 ### Entry point 
- - `<C-P>` (`<Command-P>` on mac)
+ - `<C-P>` (`<Shift-Command-P>` on mac)
 
 ### Commands
 - `<C-n>` - navigate to next entry in the Command Palette menu
