@@ -1,5 +1,50 @@
 # What's New in Oni
 
+## v0.3.4 - 5/4/2018
+
+- __Enhancements__
+    - Add menu command to open new window (#2034 - thanks @Akin909!)
+    - Improve default configuration (#1933 - thanks @Himura2la!)
+    - Add copy-and-paste tutorial (#2045 - thanks @keforbes!)
+    - Prettier plugin (#1540 - thanks @Akin909!)
+    - QuickOpen: Leverage VSCode sorting/scoring strategy (#2009, #2126 - thanks @CrossR!)
+    - Add config option to have sidebar open by default or not (#2049 - thanks @Akin909!)
+    - Add config option for showing reference buffer (#2048 - thanks @CrossR!)
+    - Several language grammars added (#2061, #2068 - thanks @Akin909!)
+    - Use notification API instead of alerts for recording actions (#2072 - thanks @katakonst!)
+    - Add prompt to use `init.vim` if one is found (#1942 - thanks @Akin909!)
+    - Remove sync calls in `ExplorerFileSystem` (#2077 - thanks @DeltaEvo!)
+    - Add optional `baseVimBackground` for themes (#2083)
+    - CanvasRenderer: Align text rendering to vertical pixel boundary (#2090)
+    - Themes: Add Hybrid and Gruvbox themes (#2088 - thanks @parkerault!)
+    - Use Vim shell option as default value for terminal.shellCommand (#2098 - thanks @DeltaEvo!)
+    - Explorer: Add file / folder manipualtion commands to explorer (#1839 - thanks @Akin909!)
+    - Explorer: Add FileSystemWatcher (#2116, #2121, #2149 - thanks @Akin909!)
+    - Explorer: Add rename file functionality (#2115)
+    - Add experimental WebGL renderer (#2120 - thanks @Cryza!)
+    - Explorer: Add new file (#2130 - thanks @Akin909!)
+
+- __Bug Fixes__
+    - Implement scroll delta threshold to improve MacOS scrolling experience (#2042 - thanks @samdoiron!)
+    - Use max width for tab names (#2074 - thanks @Akin909!)
+    - Stop propogation of event in File Explorer to avoid multiple click events (#2078 - thanks @DeltaEvo!)
+    - Markdown Preview: Fix issue with it opening horizontally instead of vertically (#2079)
+    - Fix null event when sneak navigation is used (#2099 - thanks @DeltaEvo!)
+    - Fix version check to recognize Neovim 0.3.0 (#2103)
+    - Add check to ensure there is an error event obj (#2122 - thanks @Akin909!)
+    - Fix fs event overload (#2124 - thanks @Akin909!)
+    - Fix #2050 - Add a 'game loop' for tutorials (#2128)
+    - Fix delete binding to use the `isExplorerActive` filter (#2162)
+
+- __Developer Experience__
+    - Build: Add back minimal caching for AppVeyor (#2052)
+    - Build: Add commit id when uploading builds (#2053)
+    - Build: Upgrade to webpack 4 (#2109 - thanks @DeltaEvo!)
+
+- __Documentation__
+    - Fix link in README for minimal configuration (#2040 - thanks @rmehner!)
+    - Fix typo (#2095 - thanks @tbroadley!)
+
 ## v0.3.2 - 4/2/2018
 
 ### Breaking changes
