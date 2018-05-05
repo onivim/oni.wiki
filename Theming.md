@@ -6,7 +6,7 @@ However, for those who want further customization, we support a JSON-based schem
 
 Themes are specified by a JSON file with the following schema:
    - `name` (string): The name of the colorscheme
-   - `baseVimTheme` (string, optional): The vim theme to be used as the base for the theme.
+   - `baseVimTheme` (string, optional): The vim theme to be used as the base for the theme. _(Despite this beeing optional you should set a Vim theme as the basis for your Oni theme, otherwise neovim will just apply a default theme and that might not go well with your Oni theme)_
    - `colors`: A dictionary of a _color setting_ to the _hex color_ value, ie:
 
 You can find an example of a theme here - [onedark.json](https://github.com/onivim/oni/blob/master/extensions/theme-onedark/colors/onedark.json)

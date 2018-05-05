@@ -14,6 +14,7 @@ Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/l
     - [C/C++](#cc)
     - [C#](#c)
     - [Go](#go)
+	- [Rust](#rust)
     - [Python](#python)
     - [Reason and OCaml](#reason-and-ocaml)
 
@@ -135,6 +136,18 @@ Go language support depends on the [go-langserver](https://github.com/sourcegrap
     "language.go.languageServer.arguments": ["--gocodecompletion", "--freeosmemory", "false"],
 ```
 
+### Rust
+
+Rust language support is provided via the `rls`
+an example configuration is
+```json
+// Language Support - Rust
+"language.rust.languageServer.command": "rustup",
+"language.rust.languageServer.arguments": ["run", "stable", "rls"],
+"language.rust.languageServer.rootFiles": ["Cargo.toml"],
+```
+
+
 ### Python
 
 Python language support depends on [pyls](https://github.com/palantir/python-language-server) by [Palantir](https://www.palantir.com/), which provides language support for Python. Follow their installation instructions as this language server is not bundled out-of-the-box with Oni.
@@ -144,3 +157,19 @@ Python language support depends on [pyls](https://github.com/palantir/python-lan
 ### Reason and OCaml
 
 Oni comes with `ocaml-language-server` out-of-the-box, however, make sure you have the other [pre-requisites installed](https://reasonml.github.io/docs/en/global-installation.html#recommended-through-npm-yarn) and that merlin is configured properly.
+
+### Java
+
+Java language support is provided via the [eclipse.jdt.ls](https://github.com/eclipse/eclipse.jdt.ls).
+The lastest version can be found on this [link](http://download.eclipse.org/jdtls/snapshots/jdt-language-server-latest.tar.gz). Decompress the file and put the folder on the PATH (for example `C:\jdt-language-server-latest`). Create a file called `java-language-server.bat` on the folder with (using Java 8):
+
+```
+cd C:\jdt-language-server-latest & java -Declipse.application=org.eclipse.jdt.ls.core.id1 -Dosgi.bundles.defaultStartLevel=4 -Declipse.product=org.eclipse.jdt.ls.core.product -Dlog.protocol=true -Dlog.level=NONE -noverify -Xmx1G -jar ./plugins/org.eclipse.equinox.launcher_1.5.0.v20180207-1446.jar -configuration ./config_win -data %1
+```
+
+On Oni an example configuration is:
+
+```json
+"language.java.languageServer.command": "java-language-server.bat",
+"language.java.languageServer.rootFiles": ["pom.xml"],
+```

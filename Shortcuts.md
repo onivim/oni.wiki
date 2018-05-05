@@ -16,11 +16,43 @@
 | Ctrl-G   | Open 'sneak mode.'         |
 | Ctrl-W, Ctrl-V    | Open vertical split. |
 | Ctrl-W, Ctrl-S    | Open horizontal split.                                          |
+
+| Keypress         | Command                                                 |
+| ---------------- | ------------------------------------------------------- |
 | Ctrl-W, Ctrl-H | Move left a window.           |
 | Ctrl-W, Ctrl-L     | Move right a window.                       |
 | Ctrl-W, Ctrl-J   | Move down a window.                     |
 | Ctrl-W, Ctrl-K   | Move up a window.                     |
 
+same as:
+
+| Keypress         | Command                                                 |
+| ---------------- | ------------------------------------------------------- |
+| Ctrl-W, h | Move left a window.           |
+| Ctrl-W, l     | Move right a window.                       |
+| Ctrl-W, j   | Move down a window.                     |
+| Ctrl-W, k   | Move up a window.                     |
+
+
+## Tab navigation
+| Keypress            | Command              | mode            |
+| ------------------- | -------------------- | --------------- |
+| gt                  | move to next tab     | normal          |
+| gT                  | move to previous tab | normal          |
+
+same as:
+
+| Keypress            | Command              | mode            |
+| ------------------- | -------------------- | --------------- |
+| Ctrl-Shift-Up       | move to next tab     | normal + insert |
+| Ctrl-Shift-Down     | move to previous tab | normal + insert |
+
+same as:
+
+| Keypress            | Command              | mode            |
+| ------------------- | -------------------- | --------------- |
+| Ctrl-Shift-PageDown | move to next tab     | normal + insert |
+| Ctrl-Shift-PageUp   | move to previous tab | normal + insert |
 
 ## Language Server Interaction
 | Keypress                        | Command                                                                                    |
@@ -48,7 +80,7 @@
 ## Auto Completion
 | Keypress      | Command                     |
 | ------------- | --------------------------- |
-| Enter, Tab    | Select completion option.   |
+| Enter         | Select completion option.   |
 | Down, Ctrl-N  | Next completion option.     |
 | Up, Ctrl-P    | Previous completion option. |
 | Esc           | Close completion menu.      |

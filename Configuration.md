@@ -21,7 +21,7 @@
      - [Markdown Preview](#markdown-preview)
    - [TextMate Highlighting](#textmate-highlighting)
    - [Clipboard Integration](#clipboard-integration)
-- [Key Bindings](https://github.com/onivim/oni/wiki/API#input)
+- [Key Bindings](https://github.com/onivim/oni/wiki/API-Examples#input)
 - [Programmability](#programmability)
    - [Examples](#examples)
 - [init.vim](#initvim) support
@@ -29,7 +29,7 @@
 
 ## config.js
 
-> ONI is configurable via a `config.js` located in `$HOME/.oni` on Mac & Linux, and `%APPDATA%/oni` on Windows.
+> ONI is configurable via a `config.js` located in `$HOME/.config/oni` on Mac & Linux, and `%APPDATA%/oni` on Windows.
 
 Here's an example config.js:
 ```

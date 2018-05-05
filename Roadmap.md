@@ -1,15 +1,11 @@
 # Upcoming
 
 
-- 0.3.2 - ETA 4/2 - Goals:
-    - Embedded browser window
-        - Sneak integration
-    - Learning mode
-        - Achievements
-        - Tutor pane / interactive tutor
 
-- 0.4.0 - ??? - Goals:
+
+- 0.4.0 - [10/2](https://www.patreon.com/onivim) - Goals:
     - Improved on-boarding (#2020)
+       - Minimal config
     - Plugin Management
        - Install plugins via `plugins` configuration setting
          - Oni plugins from NPM
@@ -17,6 +13,8 @@
        - Template for creating a plugin
        - Youtube video on plugin creation
        - Enabling / disabling plugins from the sidebar
+       - Plugin information available via buffer layer
+       - Refactor 'default' functionality to plugins
 
 # On-deck
 
@@ -44,6 +42,7 @@
 
 # Backlog
 
+- Refactor core functionality to plugins
 - Additional LSP support
     - Refactoring / code action support
     - Code lens support
@@ -74,7 +73,12 @@
 
 # Completed
 
-- 0.3.2
+- 0.3.2 - Released 4/2
+    - [x] Embedded browser window
+        - Sneak integration
+    - [x] Learning mode
+        - Achievements
+        - Tutor pane / interactive tutor
     - [x] Reason automation
 
 - 0.3.1

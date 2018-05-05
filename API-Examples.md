@@ -8,7 +8,7 @@
   - [Toggle `relativenumber` depending on mode](#toggle-relativenumber-depending-on-mode)
   - [Load per-workspace `init.vim`](#load-initvim-in-a-workspace-if-it-exists)
   - [Create a clock in the statusbar](#create-a-clock-in-the-statusbar)
-
+- [List of Commands and Defaults](#list-of-commands-and-defaults)
 
 ## Introduction
 
@@ -182,3 +182,8 @@ updateClock()
 // Not recommended to leave this in your config!
 window.setInterval(updateClock, 1000 /* Every second */)
 ```
+
+
+## List of Commands and Defaults
+
+The actual default bindings are presented in the [browser/src/Input/KeyBindings.ts](https://github.com/onivim/oni/blob/master/browser/src/Input/KeyBindings.ts) file. 
