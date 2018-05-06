@@ -209,6 +209,12 @@ Available options are:
 - **editor.quickOpen.execCommand** (default: `null`)  
     If specified, executes a custom command to populate the fuzzy finder.  For example, `fzf` or `ls`.  Value should contain a placeholder `${search}` which will be replaced with user's input to fuzzy finder.
 
+- **editor.quickOpen.defaultOpenMode** (default: `Oni.FileOpenMode.Edit`)  
+Sets the default action for what to do when hitting `Enter` in the QuickOpen menu. By default will open a new tab for users using `tabs.mode` as `tabs`, or open a new buffer for `buffer` users. To swap the default action to opening the selected file in the current buffer, swap to `Oni.FileOpenMode.ExistingTab`. Other options can be seen using the built in auto-complete, or [by looking at the API docs](https://onivim.github.io/oni-api/enums/fileopenmode.html).
+
+- **editor.quickOpen.alternativeOpenMode** (default: `Oni.FileOpenMode.ExistingTab`)  
+    Sets the alt action for what to do when hitting `Ctrl-Enter` in the QuickOpen menu. By default will open a new buffer.  Other options can be seen using the built in auto-complete, or [by looking at the API docs](https://onivim.github.io/oni-api/enums/fileopenmode.html).
+
 - **editor.cursorLine** (default: `true`)  
     Enables / disables cursor line highlight.
 
