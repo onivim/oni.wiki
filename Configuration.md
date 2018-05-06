@@ -29,7 +29,7 @@
 
 ## config.js
 
-> ONI is configurable via a `config.js` located in `$HOME/.config/oni` on Mac & Linux, and `%APPDATA%/oni` on Windows.
+> ONI is configurable via a `config.js` located in `$HOME/.config/oni` on Mac & Linux, and `%APPDATA%/Roaming/oni` on Windows.
 
 Here's an example config.js:
 ```
