@@ -17,6 +17,7 @@ Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/l
 	- [Rust](#rust)
     - [Python](#python)
     - [Reason and OCaml](#reason-and-ocaml)
+    - [Java](#java)
 
 ## Included Language Servers
 
