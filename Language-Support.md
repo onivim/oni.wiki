@@ -11,6 +11,7 @@ Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/l
     - [Bash](#bash)
     - [C/C++](#cc)
     - [C#](#c)
+    - [Dart](#dart)
     - [Docker](#docker)
     - [Go](#go)
     - [Java](#java)
@@ -115,6 +116,16 @@ For information on setting it up, please refer to the [clangd documentation](htt
 C# language support is not configured by default, and requires the [oni-language-csharp](https://github.com/bryphe/oni-language-csharp) plugin, which provides language capabilities for both .NET and Mono.
 
 Follow the [installation instructions](https://github.com/bryphe/oni-language-csharp#usage) to get started.
+
+### Dart
+
+Dart language support is provided via the [dart_language_server](https://github.com/natebosch/dart_language_server).
+
+#### Example Dart configuration:
+
+```
+"language.dart.languageServer.command": "dart_language_server",
+```
 
 ### Docker
 
