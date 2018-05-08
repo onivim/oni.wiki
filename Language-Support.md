@@ -14,6 +14,7 @@ Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/l
     - [Dart](#dart)
     - [Docker](#docker)
     - [Go](#go)
+    - [Haskell](#haskell)
     - [Java](#java)
     - [JavaScript and TypeScript](#javascript-and-typescript)
         - [JavaScript and Flow](#javascript-and-flow)
@@ -148,9 +149,21 @@ Go language support depends on the [go-langserver](https://github.com/sourcegrap
 
 ```
 // language server configuration
-    "language.go.languageServer.rootFiles": [".git"], // In a git repository
-    "language.go.languageServer.command": "go-langserver",
-    "language.go.languageServer.arguments": ["--gocodecompletion", "--freeosmemory", "false"],
+"language.go.languageServer.rootFiles": [".git"], // In a git repository
+"language.go.languageServer.command": "go-langserver",
+"language.go.languageServer.arguments": ["--gocodecompletion", "--freeosmemory", "false"],
+```
+
+### Haskell
+
+Haskell language support is provided via the [haskell-ide-engine](https://github.com/haskell/haskell-ide-engine).
+
+#### Example Haskell configuration:
+
+```
+"language.haskell.languageServer.command": "hi",
+"language.haskell.languageServer.arguments": ["--lsp"],
+"language.haskell.languageServer.rootFiles": [".git"],
 ```
 
 ### Java
