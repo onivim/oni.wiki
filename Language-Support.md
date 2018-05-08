@@ -163,18 +163,6 @@ Go language support depends on the [go-langserver](https://github.com/sourcegrap
     "language.go.languageServer.arguments": ["--gocodecompletion", "--freeosmemory", "false"],
 ```
 
-### Rust
-
-Rust language support is provided via the `rls`
-an example configuration is
-```json
-// Language Support - Rust
-"language.rust.languageServer.command": "rustup",
-"language.rust.languageServer.arguments": ["run", "stable", "rls"],
-"language.rust.languageServer.rootFiles": ["Cargo.toml"],
-```
-
-
 ### Python
 
 Python language support depends on [pyls](https://github.com/palantir/python-language-server) by [Palantir](https://www.palantir.com/), which provides language support for Python. Follow their installation instructions as this language server is not bundled out-of-the-box with Oni.
@@ -185,3 +173,13 @@ Python language support depends on [pyls](https://github.com/palantir/python-lan
 
 Oni comes with `ocaml-language-server` out-of-the-box, however, make sure you have the other [pre-requisites installed](https://reasonml.github.io/docs/en/global-installation.html#recommended-through-npm-yarn) and that merlin is configured properly.
 
+### Rust
+
+Rust language support is provided via the `rls`
+an example configuration is
+```json
+// Language Support - Rust
+"language.rust.languageServer.command": "rustup",
+"language.rust.languageServer.arguments": ["run", "stable", "rls"],
+"language.rust.languageServer.rootFiles": ["Cargo.toml"],
+```
