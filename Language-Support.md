@@ -11,6 +11,7 @@ Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/l
     - [Bash](#bash)
     - [C/C++](#cc)
     - [C#](#c)
+    - [Docker](#docker)
     - [Go](#go)
     - [Java](#java)
     - [JavaScript and TypeScript](#javascript-and-typescript)
@@ -112,6 +113,17 @@ For information on setting it up, please refer to the [clangd documentation](htt
 C# language support is not configured by default, and requires the [oni-language-csharp](https://github.com/bryphe/oni-language-csharp) plugin, which provides language capabilities for both .NET and Mono.
 
 Follow the [installation instructions](https://github.com/bryphe/oni-language-csharp#usage) to get started.
+
+### Docker
+
+Docker language support is provided via the [dockerfile-language-server-nodejs](https://github.com/rcjsuen/dockerfile-language-server-nodejs).
+
+#### Example Docker configuration:
+
+```
+"language.dockerfile.languageServer.command": "docker-langserver",
+"language.dockerfile.languageServer.arguments": ["--stdio"],
+```
 
 ### Java
 
