@@ -10,14 +10,14 @@ Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/l
 - [Language Notes](#language-notes)
     - [C/C++](#cc)
     - [C#](#c)
+    - [Go](#go)
     - [Java](#java)
     - [JavaScript and TypeScript](#javascript-and-typescript)
         - [JavaScript and Flow](#javascript-and-flow)
         - [Javascript and Vue](#javascript-and-vue)
-    - [Go](#go)
-	- [Rust](#rust)
     - [Python](#python)
     - [Reason and OCaml](#reason-and-ocaml)
+    - [Rust](#rust)
 
 ## Included Language Servers
 
