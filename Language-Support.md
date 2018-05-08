@@ -17,6 +17,7 @@ Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/l
     - [JavaScript and TypeScript](#javascript-and-typescript)
         - [JavaScript and Flow](#javascript-and-flow)
         - [Javascript and Vue](#javascript-and-vue)
+    - [Lua](#lua)
     - [Python](#python)
     - [Reason and OCaml](#reason-and-ocaml)
     - [Ruby](#ruby)
@@ -126,6 +127,21 @@ Docker language support is provided via the [dockerfile-language-server-nodejs](
 "language.dockerfile.languageServer.arguments": ["--stdio"],
 ```
 
+### Go
+
+Go language support depends on the [go-langserver](https://github.com/sourcegraph/go-langserver) by [SourceGraph](https://sourcegraph.com), which provides language support for Go. Follow their installation instructions as this language server is not bundled out-of-the-box with Oni.
+
+> `go-langserver` must be available in your PATH. You can override this by setting the `language.go.languageServer.command` configuration value.
+
+#### Example Golang configuration:
+
+```
+// language server configuration
+    "language.go.languageServer.rootFiles": [".git"], // In a git repository
+    "language.go.languageServer.command": "go-langserver",
+    "language.go.languageServer.arguments": ["--gocodecompletion", "--freeosmemory", "false"],
+```
+
 ### Java
 
 Java language support is provided via the [eclipse.jdt.ls](https://github.com/eclipse/eclipse.jdt.ls).
@@ -174,19 +190,15 @@ you will need to complete the following steps.
  'language.vue.languageServer.command':'vls'
 ```
 
-### Go
+### Lua
 
-Go language support depends on the [go-langserver](https://github.com/sourcegraph/go-langserver) by [SourceGraph](https://sourcegraph.com), which provides language support for Go. Follow their installation instructions as this language server is not bundled out-of-the-box with Oni.
+Lua language support is provided via the [lua-lsp](https://github.com/Alloyed/lua-lsp).
 
-> `go-langserver` must be available in your PATH. You can override this by setting the `language.go.languageServer.command` configuration value.
-
-#### Example Golang configuration:
+#### Example Lua configuration:
 
 ```
-// language server configuration
-    "language.go.languageServer.rootFiles": [".git"], // In a git repository
-    "language.go.languageServer.command": "go-langserver",
-    "language.go.languageServer.arguments": ["--gocodecompletion", "--freeosmemory", "false"],
+"language.lua.languageServer.command": "lua-ls",
+"language.lua.languageServer.rootFiles": [".git"],
 ```
 
 ### Python
