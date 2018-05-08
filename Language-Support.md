@@ -19,6 +19,7 @@ Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/l
         - [Javascript and Vue](#javascript-and-vue)
     - [Python](#python)
     - [Reason and OCaml](#reason-and-ocaml)
+    - [Ruby](#ruby)
     - [Rust](#rust)
 
 ## Included Language Servers
@@ -197,6 +198,20 @@ Python language support depends on [pyls](https://github.com/palantir/python-lan
 ### Reason and OCaml
 
 Oni comes with `ocaml-language-server` out-of-the-box, however, make sure you have the other [pre-requisites installed](https://reasonml.github.io/docs/en/global-installation.html#recommended-through-npm-yarn) and that merlin is configured properly.
+
+### Ruby
+
+Ruby language support is provided via the [language_server-ruby](https://github.com/mtsmfm/language_server-ruby).
+
+#### Example Ruby configuration:
+
+```
+"language.ruby.languageServer.command": "docker",
+"language.ruby.languageServer.arguments": [
+  "run",
+  "mtsmfm/language_server-ruby",
+],
+```
 
 ### Rust
 
