@@ -8,6 +8,7 @@ Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/l
     - [Language Servers](#language-servers)
     - [Other Settings](#other-settings)
 - [Language Notes](#language-notes)
+    - [Bash](#bash)
     - [C/C++](#cc)
     - [C#](#c)
     - [Go](#go)
@@ -86,6 +87,17 @@ Aside from language servers, there are other settings available for customizing 
 
 ## Language Notes
 
+### Bash
+
+Bash language support is provided via the [bash-language-server](https://github.com/mads-hartmann/bash-language-server).
+
+#### Example Bash configuration:
+
+```
+"language.bash.languageServer.command": "bash-language-server",
+"language.bash.languageServer.arguments": ["start"],
+```
+
 ### C/C++
 
 C and C++ language support is set up by default to use `clangd`, and expects `clangd` available in your path.
@@ -156,6 +168,7 @@ Go language support depends on the [go-langserver](https://github.com/sourcegrap
 > `go-langserver` must be available in your PATH. You can override this by setting the `language.go.languageServer.command` configuration value.
 
 #### Example Golang configuration:
+
 ```
 // language server configuration
     "language.go.languageServer.rootFiles": [".git"], // In a git repository
