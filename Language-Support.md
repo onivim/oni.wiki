@@ -162,15 +162,25 @@ Oni comes with `ocaml-language-server` out-of-the-box, however, make sure you ha
 ### Java
 
 Java language support is provided via the [eclipse.jdt.ls](https://github.com/eclipse/eclipse.jdt.ls).
-The lastest version can be found on this [link](http://download.eclipse.org/jdtls/snapshots/jdt-language-server-latest.tar.gz). Decompress the file and put the folder on the PATH (for example `C:\jdt-language-server-latest`). Create a file called `java-language-server.bat` on the folder with (using Java 8):
+The lastest version can be found on this [link](http://download.eclipse.org/jdtls/snapshots/jdt-language-server-latest.tar.gz). Decompress the file and put the folder on the PATH (for example `C:\dev\jdt-language-server-latest`).
 
-```
-cd C:\jdt-language-server-latest & java -Declipse.application=org.eclipse.jdt.ls.core.id1 -Dosgi.bundles.defaultStartLevel=4 -Declipse.product=org.eclipse.jdt.ls.core.product -Dlog.protocol=true -Dlog.level=NONE -noverify -Xmx1G -jar ./plugins/org.eclipse.equinox.launcher_1.5.0.v20180207-1446.jar -configuration ./config_win -data %1
-```
-
-On Oni an example configuration is:
+Configuration for Oni on Windows using Java 8:
 
 ```json
-"language.java.languageServer.command": "java-language-server.bat",
+"language.java.languageServer.command": "C:\\dev\\java\\jdk1.8.0_161_i586\\bin\\java",
+"language.java.languageServer.arguments": [
+    "-Declipse.application=org.eclipse.jdt.ls.core.id1",
+    "-Dosgi.bundles.defaultStartLevel=4",
+    "-Declipse.product=org.eclipse.jdt.ls.core.product",
+    "-Dlog.protocol=true",
+    "-Dlog.level=NONE",
+    "-noverify",
+    "-Xmx1G",
+    "-jar",
+    "C:\\dev\\jdt-language-server-latest\\plugins\\org.eclipse.equinox.launcher_1.5.0.v20180207-1446.jar",
+    "-configuration",
+    "C:\\dev\\jdt-language-server-latest\\config_win",
+    "-data"
+],
 "language.java.languageServer.rootFiles": ["pom.xml"],
 ```
