@@ -8,16 +8,16 @@ Oni utilizes the [Language Server Protocol (LSP)](https://github.com/Microsoft/l
     - [Language Servers](#language-servers)
     - [Other Settings](#other-settings)
 - [Language Notes](#language-notes)
+    - [C/C++](#cc)
+    - [C#](#c)
+    - [Java](#java)
     - [JavaScript and TypeScript](#javascript-and-typescript)
         - [JavaScript and Flow](#javascript-and-flow)
         - [Javascript and Vue](#javascript-and-vue)
-    - [C/C++](#cc)
-    - [C#](#c)
     - [Go](#go)
 	- [Rust](#rust)
     - [Python](#python)
     - [Reason and OCaml](#reason-and-ocaml)
-    - [Java](#java)
 
 ## Included Language Servers
 
@@ -86,6 +86,47 @@ Aside from language servers, there are other settings available for customizing 
 
 ## Language Notes
 
+### C/C++
+
+C and C++ language support is set up by default to use `clangd`, and expects `clangd` available in your path.
+
+- Get a working `clangd` (both code and executables are available [here](http://releases.llvm.org/download.html))
+- Make sure that `clangd` is available globally (for instance, by adding it to an environment variable)
+
+For information on setting it up, please refer to the [clangd documentation](https://clang.llvm.org/extra/clangd.html).
+
+### C#
+
+C# language support is not configured by default, and requires the [oni-language-csharp](https://github.com/bryphe/oni-language-csharp) plugin, which provides language capabilities for both .NET and Mono.
+
+Follow the [installation instructions](https://github.com/bryphe/oni-language-csharp#usage) to get started.
+
+### Java
+
+Java language support is provided via the [eclipse.jdt.ls](https://github.com/eclipse/eclipse.jdt.ls).
+The lastest version can be found on this [link](http://download.eclipse.org/jdtls/snapshots/jdt-language-server-latest.tar.gz). Decompress the file and put the folder on the PATH (for example `C:\dev\jdt-language-server-latest`).
+
+Configuration for Oni on Windows using Java 8:
+
+```json
+"language.java.languageServer.command": "C:\\dev\\java\\jdk1.8.0_161_i586\\bin\\java",
+"language.java.languageServer.arguments": [
+    "-Declipse.application=org.eclipse.jdt.ls.core.id1",
+    "-Dosgi.bundles.defaultStartLevel=4",
+    "-Declipse.product=org.eclipse.jdt.ls.core.product",
+    "-Dlog.protocol=true",
+    "-Dlog.level=NONE",
+    "-noverify",
+    "-Xmx1G",
+    "-jar",
+    "C:\\dev\\jdt-language-server-latest\\plugins\\org.eclipse.equinox.launcher_1.5.0.v20180207-1446.jar",
+    "-configuration",
+    "C:\\dev\\jdt-language-server-latest\\config_win",
+    "-data"
+],
+"language.java.languageServer.rootFiles": ["pom.xml"],
+```
+
 ### JavaScript and TypeScript
 
 JavaScript and TypeScript support is enabled out-of-the-box using the [TypeScript Standalone Server](https://github.com/Microsoft/TypeScript/wiki/Standalone-Server-(tsserver)). No setup and configuration is necessary, however, you will get better results if you use a `tsconfig.json` or a `jsconfig.json` to structure your project.
@@ -107,21 +148,6 @@ you will need to complete the following steps.
 ```js
  'language.vue.languageServer.command':'vls'
 ```
-
-### C/C++
-
-C and C++ language support is set up by default to use `clangd`, and expects `clangd` available in your path.
-
-- Get a working `clangd` (both code and executables are available [here](http://releases.llvm.org/download.html))
-- Make sure that `clangd` is available globally (for instance, by adding it to an environment variable)
-
-For information on setting it up, please refer to the [clangd documentation](https://clang.llvm.org/extra/clangd.html).
-
-### C#
-
-C# language support is not configured by default, and requires the [oni-language-csharp](https://github.com/bryphe/oni-language-csharp) plugin, which provides language capabilities for both .NET and Mono.
-
-Follow the [installation instructions](https://github.com/bryphe/oni-language-csharp#usage) to get started.
 
 ### Go
 
@@ -159,28 +185,3 @@ Python language support depends on [pyls](https://github.com/palantir/python-lan
 
 Oni comes with `ocaml-language-server` out-of-the-box, however, make sure you have the other [pre-requisites installed](https://reasonml.github.io/docs/en/global-installation.html#recommended-through-npm-yarn) and that merlin is configured properly.
 
-### Java
-
-Java language support is provided via the [eclipse.jdt.ls](https://github.com/eclipse/eclipse.jdt.ls).
-The lastest version can be found on this [link](http://download.eclipse.org/jdtls/snapshots/jdt-language-server-latest.tar.gz). Decompress the file and put the folder on the PATH (for example `C:\dev\jdt-language-server-latest`).
-
-Configuration for Oni on Windows using Java 8:
-
-```json
-"language.java.languageServer.command": "C:\\dev\\java\\jdk1.8.0_161_i586\\bin\\java",
-"language.java.languageServer.arguments": [
-    "-Declipse.application=org.eclipse.jdt.ls.core.id1",
-    "-Dosgi.bundles.defaultStartLevel=4",
-    "-Declipse.product=org.eclipse.jdt.ls.core.product",
-    "-Dlog.protocol=true",
-    "-Dlog.level=NONE",
-    "-noverify",
-    "-Xmx1G",
-    "-jar",
-    "C:\\dev\\jdt-language-server-latest\\plugins\\org.eclipse.equinox.launcher_1.5.0.v20180207-1446.jar",
-    "-configuration",
-    "C:\\dev\\jdt-language-server-latest\\config_win",
-    "-data"
-],
-"language.java.languageServer.rootFiles": ["pom.xml"],
-```
