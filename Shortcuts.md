@@ -105,3 +105,4 @@ same as:
 | l               		| Expand directory    |
 | j               		| Move Down One	      |
 | k               		| Move Up One         |
+| Enter               	| Open File	          |
