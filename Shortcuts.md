@@ -92,3 +92,16 @@ same as:
 | Down, Ctrl-N          | Next menu item.     |
 | Up, Ctrl-P            | Previous menu item. |
 | Esc, Ctrl-[, Ctrl-C   | Close menu.         |
+
+
+## Explorer
+| Keypress              | Command             |
+| --------------------- | ------------------- |
+| Ctrl-E                | Create new File.    |
+| Ctrl-F          		| Create new Folder.  |
+| Ctrl-d                | Permanent delete    |
+| d          			| Undoable delete 	  |
+| h		                | Collapse directory  |
+| l               		| Expand directory    |
+| j               		| Move Down One	      |
+| k               		| Move Up One         |
