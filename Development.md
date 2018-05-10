@@ -11,7 +11,7 @@
 - [Running Tests](#running-tests)
 - [Tips](#tips)
 
-## Setup#2177
+## Setup
 
 ### Install Dependencies
 
