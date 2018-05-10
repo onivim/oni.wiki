@@ -11,12 +11,13 @@
 - [Running Tests](#running-tests)
 - [Tips](#tips)
 
-## Setup
+## Setup#2177
 
 ### Install Dependencies
 
 ##### Windows
 - [node](https://nodejs.org/en/) v8 or higher
+- [yarn](https://yarnpkg.com/en/docs/install#windows-stable)
 - Run `npm install --global --production windows-build-tools` from an elevated PowerShell or cmd.exe (run as Administrator)
   - Amongst others, this will install Python2.7 in `%USERPROFILE%\.windows-build-tools\python27`.
 If you have no other versions of python installed on your machine, it is OK to add this directory to your %PATH% environment variables. If other versions _are_ installed on your machine, make sure to use a v2.7 in the build steps below.
@@ -26,6 +27,7 @@ If you have no other versions of python installed on your machine, it is OK to a
 
 ##### Linux
 - [node](https://nodejs.org/en/) v8 or higher
+- [yarn](https://yarnpkg.com/en/docs/install#debian-stable)
 - [Neovim](https://github.com/neovim/neovim) 0.2.1+ (neovim binaries are only included for Windows and macOS)
 - `python` (`v2.7` is required)
 - `make`
@@ -33,6 +35,7 @@ If you have no other versions of python installed on your machine, it is OK to a
 
 ##### macOS
 - [node](https://nodejs.org/en/) v8 or higher
+- [yarn](https://yarnpkg.com/en/docs/install#mac-stable)
 - `python` (`v2.7` is required)
 - [XCode](https://developer.apple.com/xcode/download/)
    - You also need to install the Command Line Tools via Xcode. You can find this under the menu Xcode -> Preferences -> Downloads
@@ -45,9 +48,9 @@ If you have no other versions of python installed on your machine, it is OK to a
 - Clone the repository: `git clone --recursive https://github.com/onivim/oni.git`
   - `--recursive` will also update submodules (which are required to build Oni)
 - `cd oni` to navigate to the root folder
-- `yarn install` to install the project dependencies (If `yarn` is not installed, use `npm install -g yarn`).
-- `npm run build` to build the project
-- `npm link` to register the `oni` command in the shell, against the local build.
+- `yarn install` to install the project dependencies
+- `yarn run build` to build the project
+- `yarn link` to register the `oni` command in the shell, against the local build.
 
 Test it out by running `oni` at the command line.
 
@@ -55,30 +58,30 @@ Test it out by running `oni` at the command line.
 
 In order to build a source-map enabled build, you can do the following:
 
-- `npm run build-debug`
-- `npm link` (only needed the first time)
+- `yarn run build-debug`
+- `yarn link` (only needed the first time)
 - `oni`
 
 Debugging in [Visual Studio Code](https://github.com/Microsoft/vscode)?  Default launch configurations are provided for debugging both the Electron main process and Oni application from Visual Studio Code.
 
-> __NOTE:__ You can also launch Oni via `npm run launch`.
+> __NOTE:__ You can also launch Oni via `yarn run launch`.
 
 ### Production build
 
 A production build removes source maps and applies minification, so it's worth testing in this configuration:
 
-- `npm run build`
-- `npm link` (only needed the first time)
+- `yarn run build`
+- `yarn link` (only needed the first time)
 - `oni`
 
-> __NOTE:__ You can also launch Oni via `npm run launch`.
+> __NOTE:__ You can also launch Oni via `yarn run launch`.
 
 ### Hot-reload build
 
 The optimal way to debug Oni is to use:
 
 ```
-npm run start
+yarn run start
 ```
 
 This enables hot reloading of CSS styles, React components, and will automatically reload Oni when other JavaScript files have changed. Also, the hot-reload Webpack configuration has source maps enabled.
@@ -87,13 +90,13 @@ If you use the hot-reload build of Oni to make changes - you'll end up reloading
 
 #### Coding instance
 
-- `npm run build` - build latest source
-- `npm link` - (only needed the first time, but this enables the ONI command)
+- `yarn run build` - build latest source
+- `yarn link` - (only needed the first time, but this enables the ONI command)
 - `oni` - open the "coding" instance (optional: set a unique colorscheme to differentiate)
 
 #### Test instance
 
-- `npm run start` - start ONI against the webpack live-reload service - our "running" instance
+- `yarn run start` - start ONI against the webpack live-reload service - our "running" instance
 
 Then, the flow is to make the code changes in the "coding" instance, and see them reflected immediately in the "running instance".
 
@@ -156,23 +159,23 @@ In general, unit tests should be preferred, as they are smaller, have less depen
 
 ### Unit Tests
 
-Unit tests can be run via `npm run test:unit`. We also have an easy way to debug the browser unit tests - you can run `npm run debug:test:unit:browser`, and the test results will show in the console, with the full test source available in the debugger.
+Unit tests can be run via `yarn run test:unit`. We also have an easy way to debug the browser unit tests - you can run `yarn run debug:test:unit:browser`, and the test results will show in the console, with the full test source available in the debugger.
 
 ### Integration Tests
 
-Integration tests can be found in `test/ci`, and can be run via `npm run test:integration`. 
+Integration tests can be found in `test/ci`, and can be run via `yarn run test:integration`. 
 
 > __NOTE:__ Make sure to close _all running instance of Oni__ prior to running a CI test.
 
-> __NOTE:__ Make sure you have run `npm run build` prior to running the tests, so that your changes are reflected in the test run! `npm run test:integration` only builds test files, and not the product build - so make sure to run `npm run build` beforehand.
+> __NOTE:__ Make sure you have run `yarn run build` prior to running the tests, so that your changes are reflected in the test run! `yarn run test:integration` only builds test files, and not the product build - so make sure to run `yarn run build` beforehand.
 
-> __TIP:__ Instead of running all tests, use mocha's `--grep` option to run only the test you are interested in. Example: `npm run test:integration -- --grep QuickOpenTest`.
+> __TIP:__ Instead of running all tests, use mocha's `--grep` option to run only the test you are interested in. Example: `yarn run test:integration -- --grep QuickOpenTest`.
 
 You can also run the test by using the `Oni.automation.runTest` API from the console - you just need to pass in the built test path (ie, `oni/lib_test/test/ci/<your test>.js`) - this can be a faster way to iterate. However, some CiTests rely on specific configuration values.
 
 ## Tips
 
-- You can use `npm run fix-lint` to fix some lint issues automatically
+- You can use `yarn run fix-lint` to fix some lint issues automatically
 - From the developer console, you can access the `Oni` API directly (ie, `Oni.windows.split(1, null)`)
 - Keep PRs small, scoped, and atomic - it's safer and easier to review. Prefer multiple incremental PRs to one giant PR.
 
