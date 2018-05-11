@@ -100,6 +100,7 @@ same as:
 | Ctrl-E                | Create new File.    |
 | Ctrl-F          		| Create new Folder.  |
 | Ctrl-d                | Permanent delete    |
+| Ctrl-F          		| Undo previous reversible explorer operation |
 | d          			| Undoable delete 	  |
 | h		                | Collapse directory  |
 | l               		| Expand directory    |
