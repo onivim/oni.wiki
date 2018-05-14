@@ -81,24 +81,24 @@ same as:
 | Keypress      | Command                     |
 | ------------- | --------------------------- |
 | Enter         | Select completion option.   |
-| Down, Ctrl-N  | Next completion option.     |
-| Up, Ctrl-P    | Previous completion option. |
+| Down, Ctrl-n  | Next completion option.     |
+| Up, Ctrl-c    | Previous completion option. |
 | Esc           | Close completion menu.      |
 
 ## Menu
 | Keypress              | Command             |
 | --------------------- | ------------------- |
 | Enter                 | Select menu item.   |
-| Down, Ctrl-N          | Next menu item.     |
-| Up, Ctrl-P            | Previous menu item. |
-| Esc, Ctrl-[, Ctrl-C   | Close menu.         |
+| Down, Ctrl-n          | Next menu item.     |
+| Up, Ctrl-p            | Previous menu item. |
+| Esc, Ctrl-[, Ctrl-c   | Close menu.         |
 
 
 ## Explorer
 | Keypress              | Command             |
 | --------------------- | ------------------- |
-| Ctrl-E                | Create new File.    |
-| Ctrl-F          		| Create new Folder.  |
+| Ctrl-e                | Create new File.    |
+| Ctrl-f          		| Create new Folder.  |
 | Ctrl-d                | Permanent delete    |
 | u         		| Undo previous reversible explorer operation |
 | d          			| Undoable delete 	  |
