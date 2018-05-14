@@ -8,6 +8,7 @@
   - [Toggle `relativenumber` depending on mode](#toggle-relativenumber-depending-on-mode)
   - [Load per-workspace `init.vim`](#load-initvim-in-a-workspace-if-it-exists)
   - [Create a clock in the statusbar](#create-a-clock-in-the-statusbar)
+  - [Load configuration from JSON](#load-configuration-from-json)
 - [List of Commands and Defaults](#list-of-commands-and-defaults)
 
 ## Introduction
@@ -183,6 +184,24 @@ updateClock()
 window.setInterval(updateClock, 1000 /* Every second */)
 ```
 
+### Load configuration from JSON
+
+This shows how you can dynamically load configuration settings from a `JSON` file. First, we'll create a `JSON` file to contain our settings - `test-config.json`:
+```
+{
+    "ui.colorscheme": "onedark"
+}
+```
+
+Save `test-config.json` where you'd like, and then add this to the bottom of your `activate` method:
+
+```
+   oni.configuration.setValues(require("/path/to/test-config.json"))
+```
+
+> The `require` method is built-in to Node/Electron, and will parse the `json` file and return an object. It's picky about proper JSON syntax, though!
+
+You'll need to reload Oni for the settings to take effect.
 
 ## List of Commands and Defaults
 
