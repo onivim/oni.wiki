@@ -322,6 +322,9 @@ Enable a sidebar on the left side, containing a File Explorer and other useful f
 - **sidebar.enabled** (default: `true`)  
     If the sidebar should be enabled or not.   
 
+- **sidebar.width** (default: `15em`)  
+    Width of the sidebar.   
+
 ### Externalised Command Line
 
 The externalised commandline replaces the Vim default command line that lives at the bottom of the screen with one that
