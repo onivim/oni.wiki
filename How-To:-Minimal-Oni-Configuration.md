@@ -13,6 +13,7 @@ module.exports = {
   "oni.hideMenu": true, // Hide default menu, can be opened with <alt>
   "oni.loadInitVim": true, // Load user's init.vim
   "oni.useDefaultConfig": false, // Do not load Oni's init.vim
+  "ui.colorscheme": "n/a", // Load init.vim colorscheme, remove this line if wants Oni's default
   "autoClosingPairs.enabled": false, // disable autoclosing pairs
   "commandline.mode": false, // Do not override commandline UI
   "wildmenu.mode": false, // Do not override wildmenu UI,
