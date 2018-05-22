@@ -322,6 +322,9 @@ Enable a sidebar on the left side, containing a File Explorer and other useful f
 - **sidebar.enabled** (default: `true`)  
     If the sidebar should be enabled or not.   
 
+- **sidebar.default.open** (default: `true`)  
+    If the sidebar should start opened or not
+
 - **sidebar.width** (default: `15em`)  
     Width of the sidebar.   
 
