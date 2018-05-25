@@ -141,7 +141,7 @@ Docker language support is provided via the [dockerfile-language-server-nodejs](
 
 ### Go
 
-Go language support depends on the [go-langserver](https://github.com/sourcegraph/go-langserver) by [SourceGraph](https://sourcegraph.com), which provides language support for Go. Follow their installation instructions as this language server is not bundled out-of-the-box with Oni.
+Go language support depends on the [go-langserver](https://github.com/sourcegraph/go-langserver), which provides language support for Go. Follow their installation instructions as this language server is not bundled out-of-the-box with Oni.
 
 > `go-langserver` must be available in your PATH. You can override this by setting the `language.go.languageServer.command` configuration value.
 
@@ -227,7 +227,7 @@ Lua language support is provided via the [lua-lsp](https://github.com/Alloyed/lu
 
 ### Python
 
-Python language support depends on [pyls](https://github.com/palantir/python-language-server) by [Palantir](https://www.palantir.com/), which provides language support for Python. Follow their installation instructions as this language server is not bundled out-of-the-box with Oni.
+Python language support depends on [pyls](https://github.com/palantir/python-language-server), which provides language support for Python. Follow their installation instructions as this language server is not bundled out-of-the-box with Oni.
 
 > `pyls` must be available in your PATH. You can override this by setting the `language.python.languageServer.command` configuration value.
 
