@@ -180,6 +180,9 @@ Available options are:
 - **editor.fontLigatures** (default: `true`)  
     If true, ligatures are enabled.
 
+- **editor.fontWeight** (default: `normal`)  
+    Font weight (currently only valid with canvas renderer)
+
 - **editor.fullScreenOnStart** (default: `false`)  
     If `true`, launch Oni in fullscreen mode by default.
 
