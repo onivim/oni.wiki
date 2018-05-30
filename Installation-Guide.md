@@ -53,6 +53,7 @@ defaults write com.extropy.oni ApplePressAndHoldEnabled -bool false
 - Download the [.deb package (64-bit)](https://github.com/onivim/oni/releases/download/v0.3.4/Oni-0.3.4-amd64-linux.deb)
 - Install the package with `sudo dpkg -i <file>.deb`
 - If dpkg complains (e.g., `dpkg: dependency problems...`), these will likely be fixed by `sudo apt install -f`
+- ` libcanberra-gtk-module` warnings are addressed by `sudo apt install libcanberra-gtk-module`
 
 A [tar.gz](https://github.com/onivim/oni/releases/download/v0.3.4/Oni-0.3.4-x64-linux.tar.gz) is also available.
 
