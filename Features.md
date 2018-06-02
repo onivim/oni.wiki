@@ -22,7 +22,7 @@ These are all great plugins - but they all have the same fundamental issue that 
 
 If a [language support](https://github.com/onivim/oni/wiki/Language-Support) is available for a language, then that language service will be queried as you type, and if there are completions available, those will be presented automatically.
 
-> Out of the box, the supported languages for rich completion are JavaScript & TypeScript. There is no special setup required for JavaScript & TypeScript language completion, but you will get best results by having a `jsconfig.json` or `tsconfig.json` at the root of your project.. You can use an empty json file with `{}` to get the rich completion.
+> Out of the box, the supported languages for rich completion are JavaScript & TypeScript. There is no special setup required for JavaScript & TypeScript language completion, but you will get best results by having a `jsconfig.json` or `tsconfig.json` at the root of your project.. You can use an empty JSON file with `{}` to get the rich completion.
 
 ### Commands
 
@@ -43,7 +43,7 @@ If a [language support](https://github.com/onivim/oni/wiki/Language-Support) is 
 Fuzzy Finder is a quick and easy way to switch between files. It's similar in goal to the Ctrl-P plugin, and the built-in functionality editors like VSCode and Atom provide.
 
 ### Entry point
-- `<C-p>` - show the Fuzzy Finder menu (`<Command-p>` on mac)
+- `<C-p>` - show the Fuzzy Finder menu (`<⌘-p>` on mac)
 
 ### Commands
 - `<C-n>` - navigate to next entry in the Fuzzy Finder menu
@@ -51,10 +51,9 @@ Fuzzy Finder is a quick and easy way to switch between files. It's similar in go
 - `<Enter>` - select a Fuzzy Finder item
 - `<Esc>` - close the Fuzzy Finder menu
 
-By default, Fuzzy Finder uses `git ls-files` to get the available files in the directory, but if git is not present, it will fallback to a non-git strategy.
+By default, Fuzzy Finder uses `git ls-files` to get the available files in the directory, but if Git is not present, it will fallback to a non-Git strategy.
 
 The Fuzzy Finder strategy can be configured by the `editor.quickOpen.execCommand`, and must be a shell command that returns a list of files, separated by newlines.
-
 
 ## Command Palette
 
@@ -185,9 +184,9 @@ Oni features a buffer tab bar, like many common IDEs. VIM has its own definition
 
 ## TextMate Highlighting
 
-Oni feature's enhanced syntax highlighting based on [TextMate Grammars](https://manual.macromates.com/en/language_grammars). These offer additional 'smarts' about language keywords, versus what Vim syntax regions can provide.
+Oni features enhanced syntax highlighting based on [TextMate Grammars](https://manual.macromates.com/en/language_grammars). These offer additional 'smarts' about language keywords, versus what Vim syntax regions can provide.
 
-Oni comes included with several textmate grammars, but you can also supply your own. See the [configuration](https://github.com/onivim/oni/wiki/Configuration#textmate-highlighting)
+Oni comes included with several TextMate Grammars, but you can also supply your own. See the [configuration](https://github.com/onivim/oni/wiki/Configuration#textmate-highlighting)
 
 ## Syntax / Compilation Errors
 
@@ -195,7 +194,7 @@ Oni comes included with several textmate grammars, but you can also supply your 
 
 ### Entry point
 
-This feature is automatically enabled when Oni detects a filetype supported by one of its [Language Server](https://github.com/onivim/oni/wiki/Language-Support) plugins.
+This feature is automatically enabled when Oni detects a file type supported by one of its [Language Server](https://github.com/onivim/oni/wiki/Language-Support) plugins.
 
 ### Options
 
@@ -208,4 +207,4 @@ Enables / disables showing details when cursor is over an error.
 
 ### Entry point
 
-The tutorials are available via the sidebar - the 'trophy' icon.
+The tutorials are available via the sidebar - the 'Trophy' icon.
