@@ -4,7 +4,7 @@
 - [Mac](#mac)
 - [Linux](#linux)
 
-> NOTE: Windows & OSX releases come with a bundled neovim release, so you do not need a neovim install on those platforms.
+> NOTE: Windows & macOS releases come with a bundled neovim release, so you do not need a neovim install on those platforms.
 
 ## Windows
 
