@@ -164,7 +164,7 @@ Available options are:
 - **editor.formatting.formatOnSwitchToNormalMode** (default: `false`)  
     Perform language-specific "formatting" operation when returning to Normal mode
 
-- **editor.fontSize** (default: Windows `11px`, OSX `10px`, Linux `11px`)  
+- **editor.fontSize** (default: Windows `11px`, OSX `12px`, Linux `11px`)  
     Font size
 
 - **editor.fontFamily** (default: Windows `Consolas`, OSX `Menlo`, Linux `DejaVu Sans Mono`)  
