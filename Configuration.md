@@ -164,11 +164,11 @@ Available options are:
 - **editor.formatting.formatOnSwitchToNormalMode** (default: `false`)  
     Perform language-specific "formatting" operation when returning to Normal mode
 
-- **editor.fontSize** (default: Windows `11px`, MacOS `12px`, Linux `11px`)  
+- **editor.fontSize** (default: Windows `11px`, macOS `12px`, Linux `11px`)  
     Font size
 
-- **editor.fontFamily** (default: Windows `Consolas`, MacOS `Menlo`, Linux `DejaVu Sans Mono`)  
-    Font family. There is a problem on MacOS when a font has multiple typefaces. If you want
+- **editor.fontFamily** (default: Windows `Consolas`, macOS `Menlo`, Linux `DejaVu Sans Mono`)  
+    Font family. There is a problem on macOS when a font has multiple typefaces. If you want
     to select a specific typeface instead of the default one, try using the filename containing
     the specific typeface, See [this issue](https://github.com/onivim/oni/issues/1059#event-1384056097)
 	**N.B.**: For `macOS` users to find the PostScript font name for a font, you can open up the Font Book app,
@@ -247,7 +247,7 @@ Sets the default action for what to do when hitting `Enter` in the QuickOpen men
 - **ui.fontFamily** (default: `"BlinkMacSystemFont, 'Lucida Grande', 'Segoe UI', Ubuntu, Cantarell, sans-serif"`)  
     Font family used by the UI. This currently includes the tab bar font, the status bar font, and the popup menus.
 
-- **ui.fontSize** (default: Windows `11px`, MacOS `11px`, Linux `11px`)  
+- **ui.fontSize** (default: Windows `11px`, macOS `11px`, Linux `11px`)  
     Font size for Oni's UI. This currently includes the tab bar font, the status bar font, and the popup menus.
 
 - **ui.fontSmoothing** (default: `'auto'`)
@@ -261,7 +261,7 @@ Sets the default action for what to do when hitting `Enter` in the QuickOpen men
 - **statusbar.enabled** (default: `true`)  
     Enable / disable Oni's status bar to replace Neovim's.
 
-- **statusbar.fontSize** (default: Windows `11px`, MacOS `11px`, Linux `11px`)  
+- **statusbar.fontSize** (default: Windows `11px`, macOS `11px`, Linux `11px`)  
     Font size for Oni's status bar.  Only valid when `statusbar.enabled: true`.
 
 ### `tabs`
@@ -302,7 +302,7 @@ To change oni's workspace settings use the following option
 This option allows the user to specify which files are used to denote the project root.
 
 ### `environment`
-- **environment.additionalPaths** (default: `[]` on Windows, `['/usr/bin', '/usr/local/bin']` on MacOS and Linux) 
+- **environment.additionalPaths** (default: `[]` on Windows, `['/usr/bin', '/usr/local/bin']` on macOS and Linux) 
 
     Sets additional paths for binaries. This may be necessary to configure, if using plugins or a Language Server that is not in the default set of runtime paths. Note that depending on where you launch Oni, there may be a different set of runtime paths sent to it - you can always check by opening the developer tools and running `process.env.PATH` in the console.
 
@@ -377,10 +377,10 @@ Oni, by default, integrates with the system clipboard. This is controlled by the
 
 The behavior is as follows:
 - All `yanks` or `deletes` will be pushed to the system clipboard.
-- Pressing `<C-c>` on Windows/Linux (`<M-c>` on MacOS) in _visual mode_ will copy the selected text to the system clipboard.
-- Pressing `<C-v>` on Windows/Linux (`<M-v>` on MacOS) in _insert mode_ will paste the text from the system clipboard.
+- Pressing `<C-c>` on Windows/Linux (`<M-c>` on macOS) in _visual mode_ will copy the selected text to the system clipboard.
+- Pressing `<C-v>` on Windows/Linux (`<M-v>` on macOS) in _insert mode_ will paste the text from the system clipboard.
 
-If you have custom behavior or functionality bound to `<C-c>`, `<C-v>` (or `<M-c>`, `<M-v>` on MacOS), you may wish to disable this behavior by setting `editor.clipboard.enabled` to `false`.
+If you have custom behavior or functionality bound to `<C-c>`, `<C-v>` (or `<M-c>`, `<M-v>` on macOS), you may wish to disable this behavior by setting `editor.clipboard.enabled` to `false`.
 
 > NOTE: If you have set your `g:clipboard` to include `unnamedplus` you will have to disable this inside of `Oni` as this can lead to issues when pasting with new line characters.
 
