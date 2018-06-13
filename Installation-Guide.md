@@ -46,7 +46,7 @@ defaults write com.extropy.oni ApplePressAndHoldEnabled -bool false
 
 ### Debian and Ubuntu based distributions
 
-> If you do not have Neovim, follow the instructions to [Install Neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim) and ensure the 'nvim' binary is available. Version `0.2.1` is required..
+> If you do not have Neovim, follow the instructions to [Install Neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim) and ensure the 'nvim' binary is available. Version `0.2.1` or higher is required..
 
 > Information on setting the optional `ONI_NEOVIM_PATH` environment variable can be found [here](https://github.com/onivim/oni/wiki/FAQ#why-isnt-oni-loading-neovim-for-me).
 
@@ -59,7 +59,7 @@ A [tar.gz](https://github.com/onivim/oni/releases/download/v0.3.4/Oni-0.3.4-x64-
 
 ### Red Hat based distributions (Fedora, CentOS)
 
-> If you do not have Neovim, follow the instructions to [Install Neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim) and ensure the 'nvim' binary is available. Version `0.2.1` is required..
+> If you do not have Neovim, follow the instructions to [Install Neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim) and ensure the 'nvim' binary is available. Version `0.2.1` or higher is required..
 
 > Information on setting the optional `ONI_NEOVIM_PATH` environment variable can be found [here](https://github.com/onivim/oni/wiki/FAQ#why-isnt-oni-loading-neovim-for-me).
 
