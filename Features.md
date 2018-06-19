@@ -26,8 +26,8 @@ If a [language support](https://github.com/onivim/oni/wiki/Language-Support) is 
 
 ### Commands
 
-- `<C-n>` - navigate to next entry in the completion menu
-- `<C-p>` - navigate to previous entry in the completion menu
+- `<Ctrl-n>` - navigate to next entry in the completion menu
+- `<Ctrl-p>` - navigate to previous entry in the completion menu
 - `<Enter>` - selected completion item
 - `<Esc>` - close the completion menu
 
@@ -43,11 +43,11 @@ If a [language support](https://github.com/onivim/oni/wiki/Language-Support) is 
 Fuzzy Finder is a quick and easy way to switch between files. It's similar in goal to the Ctrl-P plugin, and the built-in functionality editors like VSCode and Atom provide.
 
 ### Entry point
-- `<C-p>` - show the Fuzzy Finder menu (`<⌘-p>` on mac)
+- `<Ctrl-p>` - show the Fuzzy Finder menu (`<⌘-p>` on mac)
 
 ### Commands
-- `<C-n>` - navigate to next entry in the Fuzzy Finder menu
-- `<C-p>` - navigate to previous entry in the Fuzzy Finder menu
+- `<Ctrl-n>` - navigate to next entry in the Fuzzy Finder menu
+- `<Ctrl-p>` - navigate to previous entry in the Fuzzy Finder menu
 - `<Enter>` - select a Fuzzy Finder item
 - `<Esc>` - close the Fuzzy Finder menu
 
@@ -60,11 +60,11 @@ The Fuzzy Finder strategy can be configured by the `editor.quickOpen.execCommand
 The Command Palette offers another command-line based interface to Oni. 
 
 ### Entry point 
- - `<C-P>` (`<Shift-Command-P>` on mac)
+ - `<Ctrl-P>` (`<⌘-P>` on mac)
 
 ### Commands
-- `<C-n>` - navigate to next entry in the Command Palette menu
-- `<C-p>` - navigate to previous entry in the Command Palette menu
+- `<Ctrl-n>` - navigate to next entry in the Command Palette menu
+- `<Ctrl-p>` - navigate to previous entry in the Command Palette menu
 - `<Enter>` - select a Command Palette item
 - `<Esc>` - close the Command Palette menu
 
@@ -88,7 +88,7 @@ Open the [Command Palette](#command-palette) and use the `Browser: Open Vertical
 
 ### Navigating
 
-The browser works great with "Sneak Mode" (accessible by `Control-G`) in order to navigate the UI without needing the mouse.
+The browser works great with "Sneak Mode" (accessible by `Ctrl-g`) in order to navigate the UI without needing the mouse.
 
 ## Quick Info
 
