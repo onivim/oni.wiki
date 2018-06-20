@@ -136,6 +136,7 @@ Available options are:
 
 - **oni.hideMenu** (default: `false`)  
     If true, hide menu bar.  When hidden, menu bar can still be displayed with `Alt`.
+    If `"hidden"`, remove the menu bar. This means the menu bar is entirely removed.
 
 - **oni.useExternalPopupMenu** (default: `true`)  
     Sets the `popupmenu_external` option in Neovim.  This will override the default UI to show a consistent popupmenu, whether using Oni's completion mechanisms or VIM's.  
