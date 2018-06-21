@@ -13,7 +13,7 @@ export const activate = (oni: Oni.Plugin.Api) => {
 
 export const configuration = {
     activate,
-    "oni.hideMenu": true, // Hide default menu, can be opened with <alt>
+    "oni.hideMenu": "hidden", // Hide top bar menu
     "oni.loadInitVim": true, // Load user's init.vim
     "oni.useDefaultConfig": false, // Do not load Oni's init.vim
     "ui.colorscheme": "n/a", // Load init.vim colorscheme, remove this line if wants Oni's default
