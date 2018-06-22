@@ -23,7 +23,7 @@ The default shell for windows is the command prompt. If you have a Linux sub-sys
 
 ## Mac
 
-- Download [Oni](https://github.com/onivim/oni/releases/download/v0.3.4/Oni-0.3.4-osx.dmg) for Mac
+- Download [Oni](https://github.com/onivim/oni/releases/download/v0.3.6/Oni-0.3.6-osx.dmg) for Mac
 - Double-click on the archive to expand
 - Drag `Oni.app` to the `Applications` folder
 
