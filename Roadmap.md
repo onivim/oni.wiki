@@ -1,8 +1,5 @@
 # Upcoming
 
-
-
-
 - 0.4.0 - [10/2](https://www.patreon.com/onivim) - Goals:
     - Improved on-boarding (#2020)
        - Minimal config
@@ -15,6 +12,7 @@
        - Enabling / disabling plugins from the sidebar
        - Plugin information available via buffer layer
        - Refactor 'default' functionality to plugins
+       - Refactor core functionality to plugins
 
 # On-deck
 
@@ -31,26 +29,23 @@
     - React live preview
     - Unit testing live preview
 - Embedded browser
-    - Neovim as editor
-- Markdown LSP
-- Additional LSP support
-    - Go automation
-
+    - Neovim as editor for `<textarea>` and `<input>` elements
 - Support yode integration
 - Documentation / Education
     - youtube videos for customization
 
 # Backlog
 
-- Refactor core functionality to plugins
 - Additional LSP support
     - Refactoring / code action support
     - Code lens support
     - Validated languages
+        - Go
         - Python
         - Flow
         - Vue
         - Elm
+- Markdown LSP
 - Snippets
   - Compatibility with UltiSnips snippets
 - Plugin examples
@@ -60,10 +55,9 @@
   - Sidebar pane (conflicts)
   - Explorer integration - files with modifications / staged
   - Markers in editor window
-- Debug protocol support
+- Debug protocol support (#85)
 - Project configuration support
 - Project templates
-- Enhanced vimtutor
 - Remote support (#247)
 - Localization
 - Additional UI improvements
@@ -72,6 +66,9 @@
   - Minimap scrollbar
 
 # Completed
+
+- 0.3.4 - Released 5/3
+   - [x] Enhanced vimtutor
 
 - 0.3.2 - Released 4/2
     - [x] Embedded browser window
