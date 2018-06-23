@@ -30,7 +30,7 @@
     - Fix regression in `editor.quickInfo.show` functionality (#2193)
     - Fix #2191 - Snippet loading issues (#2196)
     - Performance: Add selector for NeovimBufferLayerView (#2195)
-    - Performance: Remove accumulating error styles in document head (#2197)
+    - Performance: Remove accumulating error styles in document head (#2197 - thanks @Akin909!)
     - WebGL Renderer: Fix out of texture space issue (#2198 - thanks @Cryza!)
     - Fix regression in sneak mode for tabs (#2186 - thanks @Akin909!)
     - WebGL Renderer: Fix artifacts due to overlaps in rendered glyphs (#2207 - thanks @Cryza!)
