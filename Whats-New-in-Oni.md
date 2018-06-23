@@ -1,5 +1,88 @@
 # What's New in Oni
 
+## v0.3.6 - 6/22/2018
+
+- __Enhancements__
+    - Add config option for default action of QuickOpen (#2080 - thanks @CrossR!)
+    - Tutorial: Add visual mode tutorial (#2167 - thanks @keforbes!)
+    - WebGL Renderer: Add bold and italic rendering (#2199 - thanks @Cryza!)
+    - Add file drag/drop handler (#2179 - thanks @Akin909!)
+    - Tutorial: `f`, `F`, `t`, `T`, `,`, `;` (#2294 - thanks @brian-yu!)
+    - Tutorial: Targets.vim tutorial (#2192 - thanks @nwneisen!)
+    - Tutorial: Create text objects tutorial (#2319 - thanks @keforbes!)
+    - Tutorial: Cleanup, additional reinforcement & improvements (#2204, #2345 - thanks @keforbes!)
+    - Sidebar: Add `sidebar.width` configuration setting (#2210)
+    - Enable use of middle-click to close tabs (#2190 - thanks @texhnolyze!)
+    - Configuration: Add `editor.fontWeight` configuration setting (#2232)
+    - API: Add `setTextOptions` API on the editor (#2262)
+    - Notifications: Improve dimensions (#2244 - thanks @badosu!)
+    - Configuration: Add keyboard shortcut to edit configuration (#2280 - thanks @ayohan!)
+    - Sidebar: Toggle sidebar item on click (#2297 - thanks @CrossR!)
+    - Sidebar: Add key bindings to change sidebar width (#2236 - thanks @Akin909!)
+    - Menu Bar: Add hidden option (#2237 - thanks @CrossR!)
+    - KeyDisplayer: Show full modifier key names (#2340 - thanks @Speculative!)
+
+- __Bug Fixes__
+    - Fix #2147 - Closed splits use up window space with `editor.split.mode` set to `'oni'`
+    - Fix `scrollIntoView` logic for tabs (#2171)
+    - Fix #2060 - Improve responsiveness of tutorials on smaller screens (#2170)
+    - Fix #2047 - Canvas rendering improvement (#2187)
+    - Fix regression in `editor.quickInfo.show` functionality (#2193)
+    - Fix #2191 - Snippet loading issues (#2196)
+    - Performance: Add selector for NeovimBufferLayerView (#2195)
+    - Performance: Remove accumulating error styles in document head (#2197)
+    - WebGL Renderer: Fix out of texture space issue (#2198 - thanks @Cryza!)
+    - Fix regression in sneak mode for tabs (#2186 - thanks @Akin909!)
+    - WebGL Renderer: Fix artifacts due to overlaps in rendered glyphs (#2207 - thanks @Cryza!)
+    - Fix bug with `onScrolled` event not firing in all cases (#2143)
+    - Update intro video with latest features (#2019)
+    - Performance: Limit key chord evaluation (#2208)
+    - Fix bug with `oni.input.unbind` not handling arrays (#2216 - thanks @ackey!)
+    - WebGL Renderer: Lazily (re)initialize the glyph buffer w/ sufficient size (#2224 - thanks @Cryza!)
+    - Explorer: Remove call to clear the oni-backup dir on oni startup (#2227 - thanks @Akin909!)
+    - Fix #2185 - Remove call to set scrollbind (#2270 - thanks @Akin909!)
+    - Explorer: Change explorer file delete to `control+shift+d` (#2265 - thanks @nwneisen!)
+    - QuickOpen: Fix empty item (#2278 - thanks @Speculative!)
+    - Fix #2163 - Override persisted workspace if folder is passed in (#2264)
+    - Fix staggered cursor positioner rendering (#2285 - thanks @Akin909!)
+    - Explorer: Allow explorer root to toggle (#2290 - thanks @rhendric!)
+    - IME: Fix less-than sign problem in IME (#2296 - thanks @ackey!)
+    - Explorer: Make `readdir` more robust (#2301 - thanks @rhendric!)
+    - Clipboard: Fix issue with content being trimmed (#2298 - thanks @TalAmuyal!)
+    - Textmate Highlighting - GrammarLoader: Properly check if key is in cache (#2321 - thanks @GeorgeTG)
+    - Plugin: Fix handling of `--plugin-develop` argument (#2266 - thanks @nwneisen!)
+    - Browser: Fix scroll key binding conflict (#2239)
+    - Fix issue where `tabState` could cause crashes when null (#2335 - thanks @Akin909!)
+    - IME: Fix conflicts with `autoClosingPairs.enabled` (#2338, #2341 - thanks @ackey!)
+
+- __Documentation__
+    - Fix up contributors list (thanks @badosu!)
+
+- __Refactoring__
+    - Remove unused parser class (#2263)
+    - Convert quickinfo to use `styled-components` (#2277 - thanks @Akin909!)
+    - Move logging to `oni-core-logging` module (#2283)
+
+- __Developer Experience__
+    - Use yarn to run npm scripts (#2057, #2177 - thanks @texhnolyze!)
+    - Issue template improvements (#2203, #2212, 2309  - thanks @dkns, @CrossR, @TalAmuyal!)
+    - Fix build issue with `rxjs` (#2225 - thanks @Cryza!)
+    - Test Fix parsing issues in ui-test tabs (@2226 - thanks @Akin909!)
+    - Build: Skip commits that only contain markdown changes (#2303 - thanks @CrossR!)
+
+- __Dependencies__
+    - Upgrade `neovim` to 0.3.0 (#2304, - thanks @CrossR!)
+    - Upgrade `electron` to 2.0.2 (#2160)
+    - Upgrade `prettier` and `pretty-quick` (#2228 - thanks @Akin909!)
+    - Upgrade `react` to 16.3 (#2229 - thanks @Akin909!)
+    - Update all submodules (#2287 - thanks @CrossR!)
+
+- __Experimental__
+    - Markdown Preview: Several bug fixes (#2282 - thanks @CrossR!)
+    - Sidebar: Initial plugins pane (#2172)
+    - Add `--plugin-develop` flag (#2189))
+    
+
 ## v0.3.4 - 5/4/2018
 
 - __Enhancements__
