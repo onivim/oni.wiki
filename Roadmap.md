@@ -15,7 +15,7 @@
        - Refactor core functionality to plugins
 
 # On-deck
-
+- WebGL Renderer on-by-default
 - Additional tutorials
     - 'Challenges'
     - Split-window tutorial
