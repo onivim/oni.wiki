@@ -76,7 +76,7 @@ Config options are organized by namespaces.  The full default configuration can 
 See [Auto-Closing Pairs](https://github.com/onivim/oni/wiki/Language-Support#auto-closing-pairs) in the [Language Support](https://github.com/onivim/oni/wiki/Language-Support) section.
 
 ### `autoUpdate`
-- **autoUpdate.enabled** (default: `true`)  
+- **autoUpdate.enabled** (default: `false`)  
     Set whether or not Oni should check for updates on startup.
 
 ## `browser`
