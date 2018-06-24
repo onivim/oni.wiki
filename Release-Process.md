@@ -20,3 +20,4 @@ This is a checklist documenting our release process:
     - Update artifact links in `Release-Process.md` in the wiki
     - Update artifacts in our blob storage for the `community.json` build
 - Bring in the PR on master
+- Update site documents in oni-docs by pulling in the Wiki.
