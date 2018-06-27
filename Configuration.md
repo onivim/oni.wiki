@@ -374,6 +374,7 @@ const activate = (oni) => {
 ```
 
 #### Indent Guide Lines
+<img width="219" alt="screen shot 2018-06-24 at 13 56 13" src="https://user-images.githubusercontent.com/22454918/41820083-d38e835e-77c3-11e8-834d-c7a7c32439e0.png">
 
 To enable the experimental indent guide lines set `"experimental.indentLines.enabled": true`
 in your configuration.
