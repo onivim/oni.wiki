@@ -28,7 +28,7 @@ export const configuration = {
     "statusbar.enabled"                   : false, //Use vim's default statusline
     "sidebar.enabled"                     : true, //Keep the side bar, set to false if you want
     "sidebar.default.open"                : false, //Keep the side bar collapse by default}
-
+}
 ```
 
 Since we're not loading Oni's `init.vim` defaults, prepend and adjust these lines to your `init.vim`:
