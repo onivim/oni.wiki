@@ -20,7 +20,7 @@ export const configuration = {
     "autoClosingPairs.enabled" : false, // disable autoclosing pairs
     "commandline.mode"         : false, // Do not override commandline UI
     "wildmenu.mode"            : false, // Do not override wildmenu UI,
-    "tabs.mode"                : "native" // Use vim's tabline, need completely quit Oni and restart a few times
+    "tabs.mode"                : "native", // Use vim's tabline, need completely quit Oni and restart a few times
     "statusbar.enabled"        : false, //Use vim's default statusline
     "sidebar.enabled"          : true, //Keep the side bar, set to false if you want
     "sidebar.default.open"     : false, //Keep the side bar collapse by default}
