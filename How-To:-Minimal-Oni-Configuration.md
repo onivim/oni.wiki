@@ -43,14 +43,15 @@ set number
 set noswapfile
 set smartcase
 
-" Turn off statusbar, because it is externalized
+" Enable GUI mouse behavior
+set mouse=a
+
+" Turn off statusbar, if using Oni's externalized UI
 set noshowmode
 set noruler
 set laststatus=0
 set noshowcmd
 
-" Enable GUI mouse behavior
-set mouse=a
 ```
 
 If you share a config file between vim versions, you may use the following to check if you are in Oni or not.
