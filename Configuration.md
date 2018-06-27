@@ -19,6 +19,7 @@
    - [`externalised command line`](#externalised-command-line)
    - [`experimental`](#experimental)
      - [Markdown Preview](#markdown-preview)
+	 - [Indent guide lines](#indent-guide-lines)
    - [TextMate Highlighting](#textmate-highlighting)
    - [Clipboard Integration](#clipboard-integration)
 - [Key Bindings](https://github.com/onivim/oni/wiki/API-Examples#input)
@@ -371,6 +372,31 @@ const activate = (oni) => {
 ...
 };
 ```
+
+#### Indent Guide Lines
+
+To enable the experimental indent guide lines set `"experimental.indentLines.enabled": true`
+in your configuration.
+
+Currently the default set of file types that this feature works for are 
+   ```ts
+ 	"experimental.indentLines.filetypes": [
+        ".tsx",
+        ".ts",
+        ".jsx",
+        ".js",
+        ".go",
+        ".re",
+        ".py",
+        ".c",
+        ".cc",
+        ".lua",
+        ".java",
+    ],
+```
+You can expand this by setting this option and adding the filetype extension you would like to enable this functionality for more filetypes
+
+Finally you can change the color of the indent lines by setting `"experimental.indentLines.color": "myColor"`
 
 ### Clipboard Integration
 
