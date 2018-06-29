@@ -22,7 +22,7 @@ export const configuration = {
     "wildmenu.mode"            : false, // Do not override wildmenu UI,
     "tabs.mode"                : "native", // Use vim's tabline, need completely quit Oni and restart a few times
     "statusbar.enabled"        : false, //Use vim's default statusline
-    "sidebar.enabled"          : true, //Keep the side bar, set to false if you want
+    "sidebar.enabled"          : false, //Keep the side bar, set to false if you want
     "sidebar.default.open"     : false, //Keep the side bar collapse by default}
     "learning.enabled"         : false, // Turn off learning pane
     "achievements.enabled"     : false, // Turn off achievements tracking / UX
@@ -46,7 +46,7 @@ set smartcase
 " Enable GUI mouse behavior
 set mouse=a
 
-" Turn off statusbar, if using Oni's externalized UI
+" If using Oni's externalized statusline, hide vim's native statusline, 
 set noshowmode
 set noruler
 set laststatus=0
