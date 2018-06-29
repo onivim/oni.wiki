@@ -63,7 +63,7 @@ if exists('g:gui_oni')
 endif
 ```
 
-sym link the `.vimrc` to `init.vim`
+symlink the `.vimrc` to `init.vim`
 ```bash
 mkdir -p ~/.config
 ln -sf ~/.vim ~/.config/nvim
