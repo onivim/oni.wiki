@@ -50,17 +50,14 @@ If you have no other versions of python installed on your machine, it is OK to a
 - `cd oni` to navigate to the root folder
 - `yarn install` to install the project dependencies
 - `yarn run build` to build the project
-- `yarn link` to register the `oni` command in the shell, against the local build.
-
-Test it out by running `oni` at the command line.
+- `yarn launch` to launch the locally-built Oni
 
 ### Debug build
 
 In order to build a source-map enabled build, you can do the following:
 
 - `yarn run build-debug`
-- `yarn link` (only needed the first time)
-- `oni`
+- `yarn launch` (only needed the first time)
 
 Debugging in [Visual Studio Code](https://github.com/Microsoft/vscode)?  Default launch configurations are provided for debugging both the Electron main process and Oni application from Visual Studio Code.
 
@@ -71,7 +68,7 @@ Debugging in [Visual Studio Code](https://github.com/Microsoft/vscode)?  Default
 A production build removes source maps and applies minification, so it's worth testing in this configuration:
 
 - `yarn run build`
-- `yarn link` (only needed the first time)
+- `yarn launch` (only needed the first time)
 - `oni`
 
 > __NOTE:__ You can also launch Oni via `yarn run launch`.
@@ -91,8 +88,7 @@ If you use the hot-reload build of Oni to make changes - you'll end up reloading
 #### Coding instance
 
 - `yarn run build` - build latest source
-- `yarn link` - (only needed the first time, but this enables the ONI command)
-- `oni` - open the "coding" instance (optional: set a unique colorscheme to differentiate)
+- `yarn launch` - open the "coding" instance (optional: set a unique colorscheme to differentiate)
 
 #### Test instance
 
