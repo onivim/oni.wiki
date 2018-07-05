@@ -14,7 +14,7 @@
          - Icon / Themes
          - Language extensions
          - Debugger extension?
-       - Template for creating a plugin
+       - Template for creating an Oni plugin
        - Youtube video on plugin creation
        - Enabling / disabling plugins from the sidebar
        - Plugin information available via buffer layer
