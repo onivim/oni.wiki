@@ -7,7 +7,8 @@
        - Install plugins via `plugins` configuration setting
          - Oni plugins from NPM
          - Vim plugins from Github
-       - VSCode plugin support (subset)
+         - VSCode plugins from code marketplace
+       - Limited VSCode plugin support
          - Snippets
          - Textmate Grammars
          - Icon / Themes
