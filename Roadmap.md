@@ -7,6 +7,12 @@
        - Install plugins via `plugins` configuration setting
          - Oni plugins from NPM
          - Vim plugins from Github
+       - VSCode plugin support (subset)
+         - Snippets
+         - Textmate Grammars
+         - Icon / Themes
+         - Language extensions
+         - Debugger extension?
        - Template for creating a plugin
        - Youtube video on plugin creation
        - Enabling / disabling plugins from the sidebar
