@@ -60,7 +60,7 @@ The Fuzzy Finder strategy can be configured by the `editor.quickOpen.execCommand
 The Command Palette offers another command-line based interface to Oni. 
 
 ### Entry point 
- - `<Ctrl-P>` (`<⌘-P>` on mac)
+ - `<Ctrl-Shift-P>` (`<⌘-Shift-P>` on mac)
 
 ### Commands
 - `<Ctrl-n>` - navigate to next entry in the Command Palette menu
@@ -68,7 +68,8 @@ The Command Palette offers another command-line based interface to Oni.
 - `<Enter>` - select a Command Palette item
 - `<Esc>` - close the Command Palette menu
 
-Currently, the Command Palette includes items from: 
+Currently, the Command Palette includes items from:
+  - Lots of built in Oni commands, such as the browser, config editing, snippet editing and more.
   - a few commonly used menu items
   - NPM package.json `scripts`
   - Plugin commands
