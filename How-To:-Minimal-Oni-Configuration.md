@@ -8,6 +8,7 @@ import * as Oni from "oni-api"
 
 export const activate = (oni: Oni.Plugin.Api) => {
   oni.input.unbind("<c-g>") // make C-g work as expected in vim
+  oni.input.unbind("<c-v>") // make C-v work as expected in vim
   oni.input.bind("<s-c-g>", () => oni.commands.executeCommand("sneak.show")) // You can rebind Oni's behaviour to a new keybinding
 }
 
