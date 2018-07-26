@@ -373,29 +373,30 @@ const activate = (oni) => {
 };
 ```
 
+There is also built in syntax highlighting support, where the syntax highlights defaults configuration is as follows:
+
+```js
+"experimental.markdownPreview.syntaxHighlights": true,
+"experimental.markdownPreview.syntaxTheme": "atom-one-dark",
+```
+
+Themes are taken from https://highlightjs.org/static/demo/, though currently the background colour is not used to maintain consistency with the preview background. If this is something people want, raise an issue!
+
 #### Indent Guide Lines
 <img width="219" alt="screen shot 2018-06-24 at 13 56 13" src="https://user-images.githubusercontent.com/22454918/41820083-d38e835e-77c3-11e8-834d-c7a7c32439e0.png">
 
 To enable the experimental indent guide lines set `"experimental.indentLines.enabled": true`
 in your configuration.
 
-Currently the default set of file types that this feature works for are 
+Currently this is enabled for all file types, once `"experimental.indentLines.enabled": true` is set.
+You can disable it for specific filetypes using the following:
    ```ts
- 	"experimental.indentLines.filetypes": [
-        ".tsx",
+ 	"experimental.indentLines.bannedFiletypes": [
         ".ts",
-        ".jsx",
-        ".js",
-        ".go",
-        ".re",
-        ".py",
-        ".c",
-        ".cc",
-        ".lua",
-        ".java",
     ],
 ```
-You can expand this by setting this option and adding the filetype extension you would like to enable this functionality for more filetypes
+
+This is useful for disabling inside specific filetypes, or vim plugin windows.
 
 Finally you can change the color of the indent lines by setting `"experimental.indentLines.color": "myColor"`
 
