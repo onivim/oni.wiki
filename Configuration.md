@@ -19,7 +19,9 @@
     -   [`externalised command line`](#externalised-command-line)
     -   [`file explorer`](#file-explorer)
     -   [`experimental`](#experimental)
-        -   [Markdown Preview](#markdown-preview) - [Indent guide lines](#indent-guide-lines)
+        -   [Markdown Preview](#markdown-preview)
+		- 	[Indent guide lines](#indent-guide-lines)
+		-   [Version Control](#version-control)
     -   [TextMate Highlighting](#textmate-highlighting)
     -   [Clipboard Integration](#clipboard-integration)
 -   [Key Bindings](https://github.com/onivim/oni/wiki/API-Examples#input)
@@ -476,7 +478,16 @@ There are some settings to control this behavior:
 
 SublimeText also has a great overview of how TextMate [scopes](https://www.sublimetext.com/docs/3/scope_naming.html) work.
 
-### `version control`
+#### `version control`
+
+##### Sidebar plugin
+![uncommit](https://user-images.githubusercontent.com/22454918/43185345-8fcfebde-8fe3-11e8-8abf-9f21e601f1e9.gif)
+
+##### Help Section
+<img width="290" alt="screen shot 2018-07-25 at 17 07 42" src="https://user-images.githubusercontent.com/22454918/43212978-5183d508-902d-11e8-863b-3b08013869a5.png">
+
+##### Status bar changes
+<img width="249" alt="screen shot 2018-05-12 at 14 37 36" src="https://user-images.githubusercontent.com/22454918/39957871-0f65d42a-55f2-11e8-825b-58a0891a9dfd.png">
 
 Oni has recently added more support for version control providers, currently only `git` is supported.
 The Git Version control provider shows the users current branch in the status bar as well as the new additions and deletions on that branch.
@@ -496,7 +507,7 @@ e.g. move modified to staged select a file and press `enter`.
 To move from staged to committed hit enter this will open up an input which takes a commit message the file should then move into the
 recent commits showing details of the commit.
 
-Each action can be undone e.g. staged files can be unstaged and committed files _un-committed_ using `u` (this using git reset HEAD^) to
+Each action can be undone e.g. staged files can be unstaged and committed files _un-committed_ using `u` (this using `git reset HEAD^`) to
 undo the _last_ commit.
 
 Please keep in mind the vcs functionality is still experimental so if you encounter any issues please check the project board to see if it
