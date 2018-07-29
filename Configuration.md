@@ -20,7 +20,7 @@
     -   [`file explorer`](#file-explorer)
     -   [`experimental`](#experimental)
         -   [Markdown Preview](#markdown-preview)
-        -         [Indent guide lines](#indent-guide-lines)
+        -             [Indent guide lines](#indent-guide-lines)
         -   [Version Control](#version-control)
     -   [TextMate Highlighting](#textmate-highlighting)
     -   [Clipboard Integration](#clipboard-integration)
@@ -364,11 +364,14 @@ The externalised wildmenu replaces the vim default wildmenu, that is the menu th
 ### `file explorer`
 
 Oni has a File explorer in the side bar which allows a user access to the files in the current workspace.
-The file explorer can be interacted with exclusively via key bindings similar to `Nerdtree` or `Netrw` (not exactly the same bindings). To navigate to the explorer from the open buffer a user can into the sidebar using `<c-w-h>` and then `j` and `k`
+The file explorer can be interacted with exclusively via key bindings similar to `Nerdtree` or `Netrw` (not exactly the same bindings).
+
+To navigate to the explorer from the open buffer a user can into the sidebar using `<c-w-h>` and then `j` and `k`
 to find the correct sidebar icon.
-A quicker alternative is to is to use the command palette with
-`c-s-p` to and find the `File Explorer: toggle visibility`
+
+A quicker alternative is to is to use the command palette with `c-s-p` to and find the `File Explorer: toggle visibility`
 command.
+
 The explorer can be navigate around using `k` and `j` and to open a folder whilst over it you can use `enter` or whilst over a file
 use enter to to open the selected file and switch focus.
 
