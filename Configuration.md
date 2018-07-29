@@ -184,7 +184,7 @@ Available options are:
     **N.B.**: For `macOS` users to find the PostScript font name for a font, you can open up the Font Book app,
     select the font you want to use, and type `command-i`
 
-#### You should see:
+    You should see:
 
     <img src="https://user-images.githubusercontent.com/78856/37809109-b58e876a-2e1b-11e8-91a3-e865d75011ae.png" alt="screenshot of font book" style="width: 100px;"/>
 
