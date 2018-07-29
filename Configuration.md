@@ -17,7 +17,7 @@
     -   [`language`](#language)
     -   [`sidebar`](#sidebar)
     -   [`externalised command line`](#externalised-command-line)
-    -   `File Explorer`
+    -   [`file explorer`](#file-explorer)
     -   [`experimental`](#experimental)
         -   [Markdown Preview](#markdown-preview) - [Indent guide lines](#indent-guide-lines)
     -   [TextMate Highlighting](#textmate-highlighting)
@@ -359,7 +359,7 @@ The externalised wildmenu replaces the vim default wildmenu, that is the menu th
 -   **wildmenu.mode** (default: `true`)  
      If the externalised wild menu should be enabled or not. Set this to `false` to revert to the vim default.
 
-#### File Explorer
+#### file explorer
 
 Oni has a File explorer in the side bar which allows a user access to the files in the current workspace.
 The file explorer can be interacted with exclusively via key bindings similar to `Nerdtree` or `Netrw` (not exactly the same bindings). To navigate to the explorer from the open buffer a user can into the sidebar using `<c-w-h>` and then `j` and `k`
