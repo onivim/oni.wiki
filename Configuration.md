@@ -20,7 +20,7 @@
     -   [`file explorer`](#file-explorer)
     -   [`experimental`](#experimental)
         -   [Markdown Preview](#markdown-preview)
-        -         [Indent guide lines](#indent-guide-lines)
+        -   [Indent guide lines](#indent-guide-lines)
         -   [Version Control](#version-control)
     -   [TextMate Highlighting](#textmate-highlighting)
     -   [Clipboard Integration](#clipboard-integration)
