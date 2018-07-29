@@ -476,6 +476,32 @@ There are some settings to control this behavior:
 
 SublimeText also has a great overview of how TextMate [scopes](https://www.sublimetext.com/docs/3/scope_naming.html) work.
 
+### `version control`
+
+Oni has recently added more support for version control providers, currently only `git` is supported.
+The Git Version control provider shows the users current branch in the status bar as well as the new additions and deletions on that branch.
+A User can switch the active branch by binding the `vcs.branches` command this will open a quick open menu that allows the user
+to switch their current branch.
+
+Oni also has a version control sidebar pane which can be enabled by setting `"experimental.vcs.sidebar": true,`
+this will require a restart of oni. once that is done the user should now have a new sidebar item with a code fork symbol.
+You can immediately navigate to this pane by using the `Version Control: Toggle Visibility` command in the command palette.
+This can bound to a key for easier access using `oni.input.bind(<binding>, "vcs.sidebar.toggle")`.
+Currently this pane allows a user to see the state of changed file on their branch _if_ in a git repository.
+
+It comprises 4 sections currently `modified`, `staged`, `untracked` and `recent commits`
+each section can be toggled open and closed using the enter key. Within each section is an altered file to move it to the next stage
+e.g. move modified to staged select a file and press `enter`.
+
+To move from staged to committed hit enter this will open up an input which takes a commit message the file should then move into the
+recent commits showing details of the commit.
+
+Each action can be undone e.g. staged files can be unstaged and committed files _un-committed_ using `u` (this using git reset HEAD^) to
+undo the _last_ commit.
+
+Please keep in mind the vcs functionality is still experimental so if you encounter any issues please check the project board to see if it
+is in progress or in todo otherwise please raise an issue, thanks.
+
 ## Programmability
 
 You can use the [API](https://github.com/onivim/oni/wiki/API) surface area exposed by the `oni` object in your configuration.
