@@ -20,8 +20,8 @@
     -   [`file explorer`](#file-explorer)
     -   [`experimental`](#experimental)
         -   [Markdown Preview](#markdown-preview)
-		- 	[Indent guide lines](#indent-guide-lines)
-		-   [Version Control](#version-control)
+        -         [Indent guide lines](#indent-guide-lines)
+        -   [Version Control](#version-control)
     -   [TextMate Highlighting](#textmate-highlighting)
     -   [Clipboard Integration](#clipboard-integration)
 -   [Key Bindings](https://github.com/onivim/oni/wiki/API-Examples#input)
@@ -184,7 +184,7 @@ Available options are:
     **N.B.**: For `macOS` users to find the PostScript font name for a font, you can open up the Font Book app,
     select the font you want to use, and type `command-i`
 
-        #### You should see:
+#### You should see:
 
     <img src="https://user-images.githubusercontent.com/78856/37809109-b58e876a-2e1b-11e8-91a3-e865d75011ae.png" alt="screenshot of font book" style="width: 100px;"/>
 
@@ -481,12 +481,15 @@ SublimeText also has a great overview of how TextMate [scopes](https://www.subli
 #### `version control`
 
 ##### Sidebar plugin
+
 ![uncommit](https://user-images.githubusercontent.com/22454918/43185345-8fcfebde-8fe3-11e8-8abf-9f21e601f1e9.gif)
 
 ##### Help Section
+
 <img width="290" alt="screen shot 2018-07-25 at 17 07 42" src="https://user-images.githubusercontent.com/22454918/43212978-5183d508-902d-11e8-863b-3b08013869a5.png">
 
 ##### Status bar changes
+
 <img width="249" alt="screen shot 2018-05-12 at 14 37 36" src="https://user-images.githubusercontent.com/22454918/39957871-0f65d42a-55f2-11e8-825b-58a0891a9dfd.png">
 
 Oni has recently added more support for version control providers, currently only `git` is supported.
