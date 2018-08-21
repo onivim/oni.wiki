@@ -97,8 +97,12 @@ same as:
 ## Explorer
 | Keypress              | Command             |
 | --------------------- | ------------------- |
+| Ctrl-Shift-b          | Toggle File Explorer |
 | Ctrl-e                | Create new File.    |
 | Ctrl-f          		| Create new Folder.  |
+| Ctrl-d                | Permanent delete    |
+| Ctrl-w,Ctrl-h         | Go to sidebar/file explorer left pane |
+| Ctrl-w,Ctrl-l         | Go to sidebar/file explorer right pane |
 | Ctrl-d                | Permanent delete    |
 | u         		| Undo previous reversible explorer operation |
 | d          			| Undoable delete 	  |
