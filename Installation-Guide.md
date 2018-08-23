@@ -21,6 +21,15 @@ There are also other formats available:
 
 The default shell for windows is the command prompt. If you have a Linux sub-system installed and want to use `bash` instead add `set shell="bash"` to your `init.vim`.
 
+Alternatively, Oni can be installed via [Scoop](https://github.com/lukesampson/scoop):
+
+```sh
+scoop bucket add extras
+scoop install oni
+```
+
+In this case, a shim will be added by Scoop that makes the `oni` command available from the console without having to update the `%PATH%` variable.
+
 ## Mac
 
 - Download [Oni](https://github.com/onivim/oni/releases/download/v0.3.6/Oni-0.3.6-osx.dmg) for Mac
