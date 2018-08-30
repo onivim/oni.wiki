@@ -1,4 +1,4 @@
--   [config.js](#configjs) format
+-   [config.tsx](#configtsx) format
     -   [Workspace Configuration](#workspace-configuration)
 -   [Options](#options)
     -   [`achievements`](#achievements)
