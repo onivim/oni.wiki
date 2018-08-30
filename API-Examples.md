@@ -101,7 +101,7 @@ oni.input.bind("<c-space>", createMenu)
 
 Bonus points: Try something more interesting by populating the menu from a shell process... @CrossR has some great examples of more interesting menus in his config [here](https://github.com/CrossR/dotfiles/blob/2b613c014e5b3705a846d9ec407db5eee2a5d874/oni/config.tsx#L39)
 
-#### Bind a key to take a screenshot
+### Bind a key to take a screenshot
 
 ```
 const activate = (oni) => {
