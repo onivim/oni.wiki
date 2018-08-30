@@ -24,17 +24,15 @@
         -   [Version Control](#version-control)
     -   [TextMate Highlighting](#textmate-highlighting)
     -   [Clipboard Integration](#clipboard-integration)
--   [Key Bindings](https://github.com/onivim/oni/wiki/API-Examples#input)
 -   [Programmability](#programmability)
-    -   [Examples](#examples)
 -   [init.vim](#initvim) support
     -   [Oni Commands](#oni-commands)
 
-## config.js
+## config.tsx
 
-> ONI is configurable via a `config.js` located in `$HOME/.config/oni` on Mac & Linux, and `%APPDATA%/oni` on Windows.
+> ONI is configurable via a `config.tsx` located in `$HOME/.config/oni` on Mac & Linux, and `%APPDATA%/oni` on Windows.
 
-Here's an example config.js:
+Here's an example config.tsx:
 
 ```
 const activate = (oni) => {
@@ -42,6 +40,11 @@ const activate = (oni) => {
 
    // for example, unbind the default `<c-p>` action:
    oni.input.unbind("<c-p>")
+
+   // bind to some provided commands
+   oni.input.bind("<c-space>", "quickOpen.show")                 // ctrl-space to jump to a file
+   oni.input.bind("<s-f8>", "oni.editor.previousError")          // shift-F8 to jump to the previous error in the buffer
+   oni.input.bind("<f8>", "oni.editor.nextError")                // F8 to jump to the next error in the buffer
 
    // or bind a new action:
    oni.input.bind("<c-enter>", () => alert("Pressed control enter"));
@@ -527,20 +530,7 @@ You can use the [API](https://github.com/onivim/oni/wiki/API) surface area expos
 
 The `oni` object is exposed in the `activate` method, so all calls must be within that method.
 
-### Examples
-
-#### Bind a key to take a screenshot
-
-```
-const activate = (oni) => {
-   // access the Oni plugin API here
-...
-   oni.input.bind("<c-enter>", () => oni.recorder.takeScreenshot())
-...
-};
-```
-
-This binds the `<c-enter>` key to run the `oni.recorder.takeScreenshot` method, which takes a screenshot of Oni and saves to `recorder.outputPath`.
+See [API-Examples](https://github.com/onivim/oni/wiki/API-Examples) for some common examples.
 
 ## init.vim
 
