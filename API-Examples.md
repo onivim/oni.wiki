@@ -3,6 +3,7 @@
   - [Bind a key to a command](#bind-a-key-to-a-command)
   - [Bind a key to insert a snippet](#bind-a-key-to-insert-a-snippet)
   - [Bind a key to create a file](#bind-a-key-to-open-a-file-and-set-contents)
+  - [Bind a key to toggle take a screenshot](#bind-a-key-to-take-a-screenshot)
   - [Bind a key to toggle recording a video](#bind-a-key-to-toggle-recording-a-video)
   - [Bind a key to a simple menu](#bind-a-key-to-a-simple-menu)
   - [Toggle `relativenumber` depending on mode](#toggle-relativenumber-depending-on-mode)
@@ -99,6 +100,19 @@ oni.input.bind("<c-space>", createMenu)
 ```
 
 Bonus points: Try something more interesting by populating the menu from a shell process... @CrossR has some great examples of more interesting menus in his config [here](https://github.com/CrossR/dotfiles/blob/2b613c014e5b3705a846d9ec407db5eee2a5d874/oni/config.tsx#L39)
+
+#### Bind a key to take a screenshot
+
+```
+const activate = (oni) => {
+   // access the Oni plugin API here
+...
+   oni.input.bind("<c-enter>", () => oni.recorder.takeScreenshot())
+...
+};
+```
+
+This binds the `<c-enter>` key to run the `oni.recorder.takeScreenshot` method, which takes a screenshot of Oni and saves to `recorder.outputPath`.
 
 ### Bind a key to toggle recording a video
 
