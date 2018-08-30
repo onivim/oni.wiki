@@ -24,6 +24,7 @@
         -   [Version Control](#version-control)
     -   [TextMate Highlighting](#textmate-highlighting)
     -   [Clipboard Integration](#clipboard-integration)
+-   [Key Bindings](#key-bindings)
 -   [Programmability](#programmability)
 -   [init.vim](#initvim) support
     -   [Oni Commands](#oni-commands)
@@ -523,6 +524,22 @@ undo the _last_ commit.
 
 Please keep in mind the vcs functionality is still experimental so if you encounter any issues please check the project board to see if it
 is in progress or in todo otherwise please raise an issue, thanks.
+
+## Key Bindings
+
+You can bind Oni commands to custom keyboard shortcuts:
+
+`oni.input.bind("<m-s-n>", "oni.process.openWindow")`
+
+This will bind the "oni.process.openWindow" command to the Alt-⇧-N (or ⌘-⇧-N on a Mac) key combination. Here is a list of common commands with example bindings:
+
+|command|description|example binding|
+|--------|------------|----------------|
+|oni.editor.previousError|Jump to the previous highlighted error in the current buffer|`oni.input.bind("<s-f8>", "oni.editor.previousError")`|
+|oni.editor.nextError|Jump to the next highlighted error in the current buffer|`oni.input.bind("<f8>", "oni.editor.nextError")`|
+|language.findAllReferences|Find all references using a language service|`oni.input.bind("<s-f12>", "language.findAllReferences")`|
+|oni.process.openWindow|Open a new Oni window|`oni.input.bind("<m-s-n>", "oni.process.openWindow")`|
+|workspace.openFolder|Change the current workspace directory|`oni.input.bind("<m-s-o>", "workspace.openFolder")`|
 
 ## Programmability
 
