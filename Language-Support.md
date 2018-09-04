@@ -237,15 +237,14 @@ Oni comes with `ocaml-language-server` out-of-the-box, however, make sure you ha
 
 ### Ruby
 
-Ruby language support is provided via the [language_server-ruby](https://github.com/mtsmfm/language_server-ruby).
+Ruby language support is provided via the [solargraph](https://github.com/castwide/solargraph).
 
 #### Example Ruby configuration:
 
 ```
-"language.ruby.languageServer.command": "docker",
+"language.ruby.languageServer.command": "solargraph",
 "language.ruby.languageServer.arguments": [
-  "run",
-  "mtsmfm/language_server-ruby",
+  "stdio",
 ],
 ```
 
