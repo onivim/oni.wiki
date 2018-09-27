@@ -233,6 +233,10 @@ Available options are:
 -   **editor.quickOpen.alternativeOpenMode** (default: `Oni.FileOpenMode.ExistingTab`)  
      Sets the alt action for what to do when hitting `Ctrl-Enter` in the QuickOpen menu. By default will open a new buffer. Other options can be seen using the built in auto-complete, or [by looking at the API docs](https://onivim.github.io/oni-api/enums/fileopenmode.html).
 
+
+-   **editor.quickOpen.showHidden** (default: `true`)  
+     This controls if hidden files and folders should be shown in the QuickOpen menu. Hidden in this context refers to files and folders starting with `.`, i.e. `.vimrc` etc. This option does not change ripgrep's behaviour of ignoring git-ignored files.
+
 -   **editor.cursorLine** (default: `true`)  
      Enables / disables cursor line highlight.
 
