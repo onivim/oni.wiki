@@ -3,12 +3,14 @@ This is a checklist documenting our release process:
 - Get latest master:
     - `git checkout master`
     - `git pull origin master`
-- Checkout the `stable` branch
-- Merge `master` to `stable`
+- Checkout the `staging` branch
+    - `git checkout staging`
+- Merge `master` to `staging`
+    - `git merge master`
 - Create release branch (`release/x.x.x`) off of stable
     - Version needs to match the `package.json` version
 - Draft release notes to a file
-- Push `stable` and the `release/x.x.x` branches
+- Push `staging` and the `release/x.x.x` branches
 - In the GitHub UI, Create a new release, based on the `release/x.x.x` branch
 - While the release is building, create a PR on master:
     - Bump `package.json` master
@@ -21,3 +23,5 @@ This is a checklist documenting our release process:
     - Update artifacts in our blob storage for the `community.json` build
 - Bring in the PR on master
 - Update site documents in oni-docs by pulling in the Wiki.
+
+- Once we are OK with the release, merge the `release/x.x.x` branch into `stable`.
