@@ -112,6 +112,16 @@ C and C++ language support is set up by default to use `clangd`, and expects `cl
 
 For information on setting it up, please refer to the [clangd documentation](https://clang.llvm.org/extra/clangd.html).
 
+#### ccls / cquery
+
+[ccls](https://github.com/MaskRay/ccls/wiki) can be used as an alternative to clangd.  Similar configuration may work for [cquery](https://github.com/cquery-project/cquery/wiki).
+
+```
+"language.cpp.languageServer.command": "/path/to/ccls",
+"language.cpp.languageServer.arguments": ["--log-file=/tmp/cc.log"], // Optional, but handy.
+"language.cpp.languageServer.rootFiles": ["compile_commands.json"]
+```
+
 ### C#
 
 C# language support is not configured by default, and requires the [oni-language-csharp](https://github.com/bryphe/oni-language-csharp) plugin, which provides language capabilities for both .NET and Mono.
