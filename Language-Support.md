@@ -112,6 +112,12 @@ C and C++ language support is set up by default to use `clangd`, and expects `cl
 
 For information on setting it up, please refer to the [clangd documentation](https://clang.llvm.org/extra/clangd.html).
 
+If you want code completion popups to appear when typing `->` and `::`, you can add the following to your Oni config
+```
+"language.cpp.completionTriggerCharacters": [".", ">", ":"],
+```
+Note that Oni only supports single trigger characters at the time of writing, so you may get spurious popups.
+
 #### cquery
 
 NOTE: at time of writing code completion does not function correctly with cquery in Oni.
