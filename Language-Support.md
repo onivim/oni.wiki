@@ -115,6 +115,7 @@ For information on setting it up, please refer to the [clangd documentation](htt
 #### cquery
 
 NOTE: at time of writing code completion does not function correctly with cquery in Oni.
+
 [cquery](https://github.com/cquery-project/cquery/wiki) is an alternative to clangd that supports more of the language server specification (at time of writing).  You must pass a cache directory for it to use in the initialisation arguments.
 ```
 "language.cpp.languageServer.command": "/path/to/cquery",
@@ -127,6 +128,7 @@ NOTE: at time of writing code completion does not function correctly with cquery
 #### ccls
 
 NOTE: at time of writing code completion does not function correctly with ccls in Oni.
+
 [ccls](https://github.com/MaskRay/ccls/wiki) is a fork of cquery that promises to be more lightweight.
 ```
 "language.cpp.languageServer.command": "/path/to/ccls",
