@@ -112,13 +112,24 @@ C and C++ language support is set up by default to use `clangd`, and expects `cl
 
 For information on setting it up, please refer to the [clangd documentation](https://clang.llvm.org/extra/clangd.html).
 
-#### ccls / cquery
+#### cquery
 
-[ccls](https://github.com/MaskRay/ccls/wiki) can be used as an alternative to clangd.  Similar configuration may work for [cquery](https://github.com/cquery-project/cquery/wiki).
+NOTE: at time of writing code completion does not function correctly with cquery in Oni.
+[cquery](https://github.com/cquery-project/cquery/wiki) is an alternative to clangd that supports more of the language server specification (at time of writing).  You must pass a cache directory for it to use in the initialisation arguments.
+```
+"language.cpp.languageServer.command": "/path/to/cquery",
+"language.cpp.languageServer.arguments": [
+    `--init={"cacheDirectory": "/tmp/cquery.cache"}`
+],
+"language.cpp.languageServer.rootFiles": ["compile_commands.json"]
+```
 
+#### ccls
+
+NOTE: at time of writing code completion does not function correctly with ccls in Oni.
+[ccls](https://github.com/MaskRay/ccls/wiki) is a fork of cquery that promises to be more lightweight.
 ```
 "language.cpp.languageServer.command": "/path/to/ccls",
-"language.cpp.languageServer.arguments": ["--log-file=/tmp/cc.log"], // Optional, but handy.
 "language.cpp.languageServer.rootFiles": ["compile_commands.json"]
 ```
 
