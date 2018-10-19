@@ -5,6 +5,7 @@
     - [Debug build](#debug-build)
     - [Production build](#production-build)
     - [Hot-reload build](#hot-reload-build)
+- [Packaging](#packaging)
 - [Debugging](#debugging)
     - [Open DevTools](#open-devtools)
 - [Architecture](#architecture)
@@ -98,6 +99,15 @@ Then, the flow is to make the code changes in the "coding" instance, and see the
 
 Here's an example of using hot reloading to edit the cursor (albeit in not very useful ways) in real time:
 ![cursor-hot-reload](http://i.imgur.com/pabtP0H.gif)
+
+## Packaging
+You might want to use a package to install **oni** on your system. Run
+
+    yarn run pack
+
+after having run `yarn install` and `yarn run build` as usual.
+
+This command generates packages in `dist` folder, namely, a *.rpm*, a *.deb*, and *.tar.gz* when run on *linux*. May be a *.zip* and an *.exe* on *windows*
 
 ## Debugging
 
