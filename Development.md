@@ -107,7 +107,11 @@ You might want to use a package to install **oni** on your system. Run
 
 after having run `yarn install` and `yarn run build` as usual.
 
-This command generates packages in `dist` folder, namely, a *.rpm*, a *.deb*, and *.tar.gz* when run on *linux*. May be a *.zip* and an *.exe* on *windows*
+⚠️ Make sure to run `yarn run pack` and not `yarn pack` as these are two entirely different commands!
+
+This command generates packages in `dist` folder, namely, a *.rpm*, a *.deb*, and *.tar.gz* when run on *linux*. May be a *.zip* and an *.exe* on *windows* or an *.app* on macOS.
+
+**Currently packaging on macOS won't work because the signing certificate is private.**
 
 ## Debugging
 
