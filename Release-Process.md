@@ -7,7 +7,7 @@ This is a checklist documenting our release process:
     - `git checkout staging`
 - Merge `master` to `staging`
     - `git merge master`
-- Create release branch (`release/x.x.x`) off of stable
+- Create release branch (`release/x.x.x`) off of staging
     - Version needs to match the `package.json` version
 - Draft release notes to a file
 - Push `staging` and the `release/x.x.x` branches
