@@ -37,9 +37,6 @@ Since we're not loading Oni's `init.vim` defaults, prepend and adjust these line
 ```viml
 " init.vim
 
-set nocompatible              " be iMproved, required
-filetype off                  " required
-
 set number
 set noswapfile
 set smartcase
