@@ -59,7 +59,7 @@ defaults write com.extropy.oni ApplePressAndHoldEnabled -bool false
 
 > Information on setting the optional `ONI_NEOVIM_PATH` environment variable can be found [here](https://github.com/onivim/oni/wiki/FAQ#why-isnt-oni-loading-neovim-for-me).
 
-- Download the [.deb package (64-bit)](https://github.com/onivim/oni/releases/download/v0.3.6/Oni-0.3.6-amd64-linux.deb)
+- Download the [.deb package (64-bit)](https://github.com/onivim/oni/releases/download/v0.3.9/Oni-0.3.9-amd64-linux.deb)
 - Install the package with `sudo dpkg -i <file>.deb`
 - If dpkg complains (e.g., `dpkg: dependency problems...`), these will likely be fixed by `sudo apt install -f`
 - ` libcanberra-gtk-module` warnings are addressed by `sudo apt install libcanberra-gtk-module`
