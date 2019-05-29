@@ -204,7 +204,6 @@ Configuration for Oni on Windows using Java 8:
     "-Declipse.application=org.eclipse.jdt.ls.core.id1",
     "-Dosgi.bundles.defaultStartLevel=4",
     "-Declipse.product=org.eclipse.jdt.ls.core.product",
-    "-Dlog.protocol=true",
     "-Dlog.level=NONE",
     "-noverify",
     "-Xmx1G",
